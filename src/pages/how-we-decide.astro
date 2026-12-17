@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Wrong from '../components/Wrong.astro';
+import site from '../data/site.json';
+import { CATS, dot, url } from '../lib/site.js';
+const sep = 'https://plato.stanford.edu/entries/socialism/';
+---
+<Base title="How we decide what counts as socialism or capitalism" description="The two questions behind every label on this site, the five categories, why chart positions are judgment calls, and how to report a mistake.">
+  <section class="band sea">
+    <div class="wrap narrow">
+      <h1>How we decide</h1>
+      <p class="lede">This is a political topic, so here's the method in the open. If you think we got one wrong, we want to hear it.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow art" style="grid-template-columns:minmax(0,1fr)">
+      <div>
+        <h2>The two questions</h2>
+        <p>Every example gets the same two questions. Who owns it? And who pays for it? The first one comes straight from the standard definitions: capitalism means private owners hold the means of production, and socialism means society does. <a class="cite" href={sep} rel="noopener" aria-label="Source: Stanford Encyclopedia of Philosophy, Socialism">[source]</a> The second question separates a government-owned business from a tax-funded benefit, which is where most arguments get tangled.</p>
+
+        <h2>The five categories</h2>
+        <ul class="says">
+          {Object.entries(CATS).map(([k, c]) => <li><b><span class={`chip ${dot(k)}`}>{c.name}</span></b>{c.short}</li>)}
+        </ul>
+        <p style="margin-top:1em">Member-owned co-ops go in the last group. Nobody from the government is involved, but scholars of socialism count worker and member ownership as a form of social ownership, so that's where they fit best. <a class="cite" href={sep} rel="noopener" aria-label="Source: Stanford Encyclopedia of Philosophy, Socialism">[source]</a> Each co-op page says so plainly.</p>
+
+        <h2>The chart positions are judgment calls</h2>
+        <p>The dots show order more than measurement. There's no formula that puts Medicare at 42 and Medicaid at 44. We place each example by how much of it is publicly owned and how much public money is involved, then compare it with its neighbors. Reasonable people could move most dots a little in either direction. When an example has two fair labels, the page and the game both say so.</p>
+        <p>Public services like schools, roads and fire departments sit toward the public side because government owns and runs them. We still don't label them socialism, because they aren't businesses and every market economy has them. Some people disagree with that line, and the pages note it.</p>
+
+        <h2>How we keep it balanced</h2>
+        <ul class="rules">
+          <li>The site doesn't say which system is better. It only sorts things by the definitions.</li>
+          <li>The myths section has the same number of cards for the right and the left, in the same format, and each one includes the strongest version of the argument.</li>
+          <li>When we describe what a politician or party said, we link to where they said it or where it was reported.</li>
+          <li>Contested cases, like China or the Soviet Union, are marked as contested and give each camp's reading.</li>
+          <li>Facts have a source link next to them. Quotes are short and attributed.</li>
+        </ul>
+
+        <h2>What this site can't tell you</h2>
+        <p>Where something sits on the scale says nothing about whether it works, whether it's fair or whether there should be more of it. Those are the real political questions. We just think they go better when everyone means the same thing by the words.</p>
+
+        <h2>Found a mistake?</h2>
+        <p>Open a <a href={site.issues} rel="noopener">correction request on GitHub</a>. Tell us which page, what's wrong and, if you can, a source. You can suggest new examples the same way. Everything on the site lives in a handful of plain data files, so fixes are quick.</p>
+        <Wrong />
+        <p><a class="btn" href={url('/sources/')}>See every source</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

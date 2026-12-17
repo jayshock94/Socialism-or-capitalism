@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Sources from '../../components/Sources.astro';
+import Wrong from '../../components/Wrong.astro';
+import myths from '../../data/myths.json';
+import { rich, plain, url } from '../../lib/site.js';
+export function getStaticPaths() {
+  return myths.map((m, i) => ({ params: { slug: m.slug }, props: { m, prev: myths[i - 1], next: myths[i + 1] } }));
+}
+const { m, prev, next } = Astro.props;
+const who = m.side === 'right' ? 'Heard on the right' : 'Heard on the left';
+const parts = [['What people say', m.say], ['What it actually is', m.is], ['The best case for saying it', m.best], ['Where they have a point', m.point]];
+---
+<Base title={plain(m.claim).replace(/[“”]/g, '') + '? A fair look'} description={plain(m.is)}>
+  <section class="band sea">
+    <div class="wrap">
+      <p class="crumb"><a href={url('/myths/')}>← All myths</a></p>
+      <p class="kick">{who}</p>
+      <h1>{m.claim}</h1>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap art">
+      <div>
+        {parts.map(([h, t]) => (<><h2>{h}</h2><p set:html={rich(t, m.sources)} /></>))}
+      </div>
+      <aside class="side">
+        <Sources sources={m.sources} />
+        <Wrong />
+      </aside>
+    </div>
+    <div class="wrap pager">
+      {prev ? <a class="btn ghost" href={url(`/myths/${prev.slug}/`)}>← Previous</a> : <span></span>}
+      {next ? <a class="btn ghost" href={url(`/myths/${next.slug}/`)}>Next →</a> : <span></span>}
+    </div>
+  </section>
+</Base>

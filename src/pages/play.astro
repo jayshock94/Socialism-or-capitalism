@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import Wrong from '../components/Wrong.astro';
+import examples from '../data/examples.json';
+import site from '../data/site.json';
+import { url } from '../lib/site.js';
+const items = examples.filter((x) => x.game).map((x) => ({ n: x.game.name, h: x.game.hint, a: x.game.answers, w: x.game.why, u: url(`/explore/${x.slug}/`) }));
+const shareUrl = new URL(url('/play/'), Astro.site).href;
+---
+<Base title="Play: sort it into socialism, capitalism or in between" description="A quick sorting game. Put real American examples where you think they go, check the reasoning, and share your score.">
+  <section class="band">
+    <div class="wrap">
+      <h1>Sort it</h1>
+      <p class="lede">Put each one where you think it goes, then check the reasoning. A few have two fair answers. The order changes every round.</p>
+      <div class="game">
+        <div class="gcard" id="game" data-items={JSON.stringify(items)} data-share={shareUrl} data-site={site.name}>
+          <noscript><p>The game needs JavaScript. You can still <a href={url('/explore/')}>browse every example</a>.</p></noscript>
+        </div>
+        <aside class="cheat">
+          <h2 style="font-size:20px">Cheat sheet</h2>
+          <dl>
+            <dt><i class="cap"></i>Capitalism</dt><dd>Private owners, selling things for profit.</dd>
+            <dt><i class="soc"></i>Socialism</dt><dd>The government, the workers or the members own a business.</dd>
+            <dt><i></i>Government pays or provides</dt><dd>Taxes fund it, but nobody new owns anything.</dd>
+            <dt><i class="mix"></i>Mixed</dt><dd>Some of each.</dd>
+          </dl>
+          <p class="note" style="margin:16px 0 0">Want the two questions behind these? Try <a href={url('/learn/#label')}>Label it yourself</a>.</p>
+        </aside>
+      </div>
+      <div style="margin-top:20px"><Wrong /></div>
+    </div>
+  </section>
+</Base>
+<script>
+  const el = document.getElementById('game');
+  const ALL = JSON.parse(el.dataset.items);
+  const BINS = [['cap', 'Capitalism'], ['soc', 'Socialism'], ['wel', 'Government pays or provides'], ['mix', 'Mixed']];
+  const binName = (k) => BINS.find((b) => b[0] === k)[1];
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  let S = { stage: 'start', round: [], i: 0, picks: [] };
+
+  const resultText = () => `I sorted ${S.picks.filter((p) => p.ok).length} of ${S.round.length} on ${el.dataset.site} ${el.dataset.share}`;
+
+  function draw() {
+    if (S.stage === 'start') {
+      el.innerHTML = `<div class="item" style="margin-top:0">Pick a round</div><p class="hint">Quick takes about two minutes. The full set covers every example on the site.</p><div class="gacts"><button class="btn" data-len="8">Quick round (8)</button><button class="btn ghost" data-len="${ALL.length}">Full set (${ALL.length})</button></div>`;
+      return;
+    }
+    const total = S.round.length, ok = S.picks.filter((p) => p.ok).length;
+    const prog = `<div class="prog" aria-hidden="true">${S.round.map((_, i) => { const p = S.picks[i]; return `<i class="${p ? (p.ok ? 'ok' : 'no') : i === S.i ? 'now' : ''}"></i>`; }).join('')}</div>`;
+    if (S.stage === 'done') {
+      el.innerHTML = `<div class="count"><span>Done</span><span>${ok} right</span></div>${prog}<div class="item" tabindex="-1" id="score">You got ${ok} of ${total}.</div><p class="hint">The usual mix-up is between the government paying for something and the government owning it.</p><canvas id="card" width="1200" height="630" role="img" aria-label="Score card: ${ok} of ${total} sorted correctly on ${esc(el.dataset.site)}"></canvas><div class="gacts"><button class="btn" id="copy">Copy result</button><a class="btn ghost" id="dl" download="who-owns-it-score.png" href="#">Download score card</a><button class="btn ghost" id="again">Play again</button></div><p class="note" id="copied" aria-live="polite" style="margin:10px 0 0"></p>`;
+      paint(ok, total);
+      document.getElementById('score').focus();
+      return;
+    }
+    const it = S.round[S.i], pick = S.picks[S.i];
+    el.innerHTML = `<div class="count"><span>${S.i + 1} of ${total}</span><span>${ok} right</span></div>${prog}<h2 class="item">${esc(it.n)}</h2><p class="hint">${esc(it.h)}</p><div class="bins">${BINS.map((b) => `<button class="${b[0]}${pick && pick.b === b[0] ? ' picked' : ''}${pick && it.a.includes(b[0]) ? ' ans' : ''}" data-b="${b[0]}" ${pick ? 'disabled' : ''}>${b[1]}</button>`).join('')}</div>${pick ? `<div class="fb" aria-live="polite"><div class="v ${pick.ok ? 'ok' : 'no'}">${pick.ok ? 'Right.' : 'Not quite. Best answer: ' + it.a.map(binName).join(' or ')}</div><p>${esc(it.w)} <a href="${it.u}">Read more</a></p><div class="gacts"><button class="btn" id="next">${S.i + 1 < total ? 'Next' : 'See your score'}</button></div></div>` : ''}`;
+  }
+
+  function paint(ok, total) {
+    const c = document.getElementById('card'), x = c.getContext('2d');
+    const css = getComputedStyle(document.documentElement);
+    const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
+    const col = dark ? { bg: '#0d1c24', ink: '#e8eef0', sea: '#12323e', pri: '#e7975e', pub: '#5ec6df', acc: '#ff63b3' } : { bg: '#fbfbf2', ink: '#13242e', sea: '#bfe3ee', pri: '#a8551b', pub: '#0f6f86', acc: '#d6127e' };
+    const font = css.getPropertyValue('--font') || 'sans-serif';
+    x.fillStyle = col.sea; x.fillRect(0, 0, 1200, 630);
+    x.fillStyle = col.bg; x.beginPath(); x.roundRect(60, 60, 1080, 510, 28); x.fill();
+    x.fillStyle = col.pri; x.beginPath(); x.arc(140, 150, 34, Math.PI / 2, Math.PI * 1.5); x.fill();
+    x.fillStyle = col.pub; x.beginPath(); x.arc(140, 150, 34, -Math.PI / 2, Math.PI / 2); x.fill();
+    x.fillStyle = col.ink; x.textBaseline = 'middle';
+    x.font = `800 44px ${font}`; x.fillText(el.dataset.site, 195, 153);
+    x.font = `800 150px ${font}`; x.fillText(`${ok} of ${total}`, 105, 330);
+    x.font = `600 40px ${font}`; x.fillText('sorted right: socialism, capitalism or in between', 110, 440);
+    const w = 980 / total;
+    S.picks.forEach((p, i) => { x.fillStyle = p.ok ? col.pub : col.acc; x.beginPath(); x.roundRect(110 + i * w, 495, Math.max(w - 6, 4), 18, 6); x.fill(); });
+    try { document.getElementById('dl').href = c.toDataURL('image/png'); } catch (e) { document.getElementById('dl').hidden = true; }
+  }
+
+  el.addEventListener('click', async (e) => {
+    const t = e.target.closest('button, a');
+    if (!t) return;
+    if (t.dataset.len) { S = { stage: 'play', round: shuffle(ALL).slice(0, +t.dataset.len), i: 0, picks: [] }; draw(); el.querySelector('.item')?.setAttribute('tabindex', '-1'); el.querySelector('.item')?.focus(); return; }
+    if (t.id === 'next') { S.i++; if (S.i >= S.round.length) S.stage = 'done'; draw(); if (S.stage === 'play') { const h = el.querySelector('.item'); h.setAttribute('tabindex', '-1'); h.focus(); } return; }
+    if (t.id === 'again') { S = { stage: 'start', round: [], i: 0, picks: [] }; draw(); el.querySelector('button')?.focus(); return; }
+    if (t.id === 'copy') {
+      const msg = document.getElementById('copied');
+      try { await navigator.clipboard.writeText(resultText()); msg.textContent = 'Copied. Paste it anywhere.'; }
+      catch (err) { msg.textContent = resultText(); }
+      return;
+    }
+    if (t.dataset.b && !t.disabled) {
+      S.picks[S.i] = { b: t.dataset.b, ok: S.round[S.i].a.includes(t.dataset.b) };
+      draw();
+      document.getElementById('next')?.focus();
+    }
+  });
+  document.fonts?.ready.then(() => { if (S.stage === 'done') paint(S.picks.filter((p) => p.ok).length, S.round.length); });
+  draw();
+</script>

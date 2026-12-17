@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import Wrong from '../components/Wrong.astro';
+import { url } from '../lib/site.js';
+---
+<Base title="Page not found" description="That page doesn't exist. Head back to the chart or browse the examples.">
+  <section class="band sea">
+    <div class="wrap narrow">
+      <h1>Nobody owns this page</h1>
+      <p class="lede">It doesn't exist, or it moved. Try one of these.</p>
+      <p class="pills"><a class="btn" href={url('/')}>Back to the chart</a><a class="btn ghost" href={url('/explore/')}>Explore the US</a><a class="btn ghost" href={url('/play/')}>Play the game</a></p>
+      <Wrong />
+    </div>
+  </section>
+</Base>

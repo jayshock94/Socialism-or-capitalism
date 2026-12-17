@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Wrong from '../components/Wrong.astro';
+import general from '../data/sources.json';
+import examples from '../data/examples.json';
+import myths from '../data/myths.json';
+import countries from '../data/countries.json';
+import timeline from '../data/timeline.json';
+const uniq = (lists) => { const m = new Map(); lists.flat().forEach((s) => m.has(s.url) || m.set(s.url, s)); return [...m.values()].sort((a, b) => a.label.localeCompare(b.label)); };
+const groups = [
+  ['Definitions and general background', uniq([general])],
+  ['US examples', uniq(examples.map((x) => x.sources))],
+  ['Myths', uniq(myths.map((x) => x.sources))],
+  ['Around the world', uniq(countries.map((x) => x.sources))],
+  ['History of the words', uniq(timeline.map((x) => x.sources))],
+];
+const total = uniq(groups.map((g) => g[1])).length;
+---
+<Base title="Sources" description="Every source used on Who Owns It?, grouped by section, with links.">
+  <section class="band sea">
+    <div class="wrap narrow">
+      <h1>Sources</h1>
+      <p class="lede">{total} sources, all in one place. Each page also links its own sources right next to the claims they support.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow srcs">
+      <p>We lean on government data, encyclopedias, original texts and news reports from outlets across the spectrum. Wikipedia links are there as readable starting points. Follow their footnotes for the primary material.</p>
+      {groups.map(([h, list]) => (
+        <>
+          <h2 style="margin-top:1.6em">{h}</h2>
+          <ul>{list.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a></li>)}</ul>
+        </>
+      ))}
+      <div style="margin-top:24px"><Wrong /></div>
+    </div>
+  </section>
+</Base>

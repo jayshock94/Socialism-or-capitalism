@@ -1,0 +1,9 @@
+---
+const { sources, heading = 'Sources' } = Astro.props;
+---
+<section class="srcs" aria-label="Sources">
+  <h2>{heading}</h2>
+  <ol>
+    {sources.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a></li>)}
+  </ol>
+</section>

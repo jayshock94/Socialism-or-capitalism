@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import MiniScale from '../../components/MiniScale.astro';
+import Sources from '../../components/Sources.astro';
+import Wrong from '../../components/Wrong.astro';
+import countries from '../../data/countries.json';
+import { dot, rich, plain, url } from '../../lib/site.js';
+export function getStaticPaths() {
+  const list = [...countries].sort((a, b) => a.pos - b.pos);
+  return list.map((c, i) => ({ params: { slug: c.slug }, props: { c, prev: list[i - 1], next: list[i + 1] } }));
+}
+const { c, prev, next } = Astro.props;
+---
+<Base title={c.question} description={`${c.answer} Where ${c.name} sits on the ownership scale, what its leaders call it and what each side argues.`}>
+  <section class="band sea">
+    <div class="wrap">
+      <p class="crumb"><a href={url('/world/')}>← All countries</a></p>
+      <span class={`chip ${dot(c.cat)}`}>{c.label}</span>{c.contested && <span class="flag">Experts disagree</span>}
+      <h1 style="margin-top:10px">{c.question}</h1>
+      <p class="answer">{c.answer}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap art">
+      <div>
+        <h2>Where it sits, and why</h2>
+        <MiniScale item={c} />
+        <p style="margin-top:16px" set:html={rich(c.why, c.sources)} />
+        <h2>What it gets called</h2>
+        <p set:html={rich(c.calls, c.sources)} />
+        <h2>What each side argues</h2>
+        <ul class="says">
+          {c.sides.map((s) => <li><b>{s.who}</b><span set:html={rich(s.text, c.sources)} /></li>)}
+        </ul>
+      </div>
+      <aside class="side">
+        <Sources sources={c.sources} />
+        <Wrong />
+      </aside>
+    </div>
+    <div class="wrap pager">
+      {prev ? <a class="btn ghost" href={url(`/world/${prev.slug}/`)}>← {prev.name}</a> : <span></span>}
+      {next ? <a class="btn ghost" href={url(`/world/${next.slug}/`)}>{next.name} →</a> : <span></span>}
+    </div>
+  </section>
+</Base>

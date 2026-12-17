@@ -1,0 +1,9 @@
+---
+import { dot } from '../lib/site.js';
+const { item } = Astro.props;
+const zone = item.pos < 33.3 ? 'the private side' : item.pos < 66.6 ? 'the in-between zone' : 'the public side';
+---
+<div class="mini" role="img" aria-label={`${item.name} sits on ${zone} of the ownership scale.`}>
+  <div class="zones" aria-hidden="true"><div><span>Private</span><span>In between</span><span>Public</span></div></div>
+  <span class="track big" aria-hidden="true"><i class={dot(item.cat)} style={`left:${item.pos}%`}></i></span>
+</div>

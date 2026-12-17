@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import MiniScale from '../../components/MiniScale.astro';
+import Sources from '../../components/Sources.astro';
+import Wrong from '../../components/Wrong.astro';
+import examples from '../../data/examples.json';
+import { CATS, dot, chipLabel, rich, plain, url } from '../../lib/site.js';
+export function getStaticPaths() {
+  const list = [...examples].sort((a, b) => a.pos - b.pos);
+  return list.map((x, i) => ({ params: { slug: x.slug }, props: { x, prev: list[i - 1], next: list[i + 1] } }));
+}
+const { x, prev, next } = Astro.props;
+const zone = x.pos < 33.3 ? 'on the private side' : x.pos < 66.6 ? 'in the in-between zone' : 'on the public side';
+---
+<Base title={x.question} description={`${plain(x.answer)} Who owns it: ${x.own}. Who pays: ${x.pay}.`}>
+  <section class="band sea">
+    <div class="wrap">
+      <p class="crumb"><a href={url('/explore/')}>← All US examples</a></p>
+      <span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span>
+      <h1 style="margin-top:10px">{x.question}</h1>
+      <p class="answer">{x.answer}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap art">
+      <div>
+        <h2>Why</h2>
+        <p set:html={rich(x.why, x.sources)} />
+        <h2>Where it sits on the scale</h2>
+        <p>{x.name} lands {zone}. We file it under “{CATS[x.cat].name}.” {CATS[x.cat].short}</p>
+        <MiniScale item={x} />
+        {x.says.length > 0 && (
+          <>
+            <h2>What people say about it</h2>
+            <ul class="says">
+              {x.says.map((s) => <li><b>{s.who}</b><span set:html={rich(s.text, x.sources)} /></li>)}
+            </ul>
+          </>
+        )}
+      </div>
+      <aside class="side">
+        <dl class="facts"><dt>Who owns it</dt><dd>{x.own}</dd><dt>Who pays</dt><dd>{x.pay}</dd><dt>Category</dt><dd>{CATS[x.cat].name}</dd></dl>
+        <Sources sources={x.sources} />
+        <Wrong />
+      </aside>
+    </div>
+    <div class="wrap pager">
+      {prev ? <a class="btn ghost" href={url(`/explore/${prev.slug}/`)}>← {prev.name}</a> : <span></span>}
+      {next ? <a class="btn ghost" href={url(`/explore/${next.slug}/`)}>{next.name} →</a> : <span></span>}
+    </div>
+  </section>
+</Base>

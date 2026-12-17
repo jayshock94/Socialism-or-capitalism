@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import ScaleChart from '../components/ScaleChart.astro';
+import Wrong from '../components/Wrong.astro';
+import examples from '../data/examples.json';
+import myths from '../data/myths.json';
+import countries from '../data/countries.json';
+import { url } from '../lib/site.js';
+const home = examples.filter((x) => x.home).sort((a, b) => a.pos - b.pos);
+const start = home.findIndex((x) => x.slug === 'us-postal-service');
+const doors = [
+  ['/learn/', 'Learn', 'The textbook definitions, the kinds people argue about, and where the two words came from.'],
+  ['/explore/', 'Explore the US', `${examples.length} American examples, from Walmart to the VA. Each one gets a straight answer.`],
+  ['/myths/', 'Myths', `${myths.length / 2} things the right calls socialism and ${myths.length / 2} things the left calls capitalism, checked.`],
+  ['/play/', 'Play', 'Sort real examples into the right pile and see how you do.'],
+  ['/world/', 'Around the world', `${countries.length} countries on the same scale, from Singapore to North Korea.`],
+];
+---
+<Base description="Socialism and capitalism both answer one question: who owns the businesses? See where the Post Office, Medicare, Amazon and more actually land." sea>
+  <section class="band sea">
+    <div class="wrap">
+      <h1>Socialism or capitalism? Start with who owns it.</h1>
+      <p class="lede">Strip away the yelling and both words answer one question: who owns the businesses that make and sell things? If private owners do, and they run them to make money, that's capitalism. If the public or the workers own them, that's socialism. Most of America sits somewhere in between. Tap a row to see why each example lands where it does.</p>
+      <ScaleChart items={home} folder="explore" selected={start} />
+      <p class="note" style="margin-top:14px">Where a dot sits is a judgment call. <a href={url('/how-we-decide/')}>Here's how we make it.</a></p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Where to go from here</h2>
+      <ul class="grid">
+        {doors.map(([p, t, d]) => (
+          <li><a class="card" href={url(p)}><h3>{t}</h3><p>{d}</p><span class="go">Open {t.toLowerCase()} →</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="band tight">
+    <div class="wrap two">
+      <div>
+        <h2>Summary</h2>
+        <p>The US is a mixed economy. Most businesses are privately owned and run for profit. Around them sit public services, a few government-owned businesses and a big safety net. Both sides bend the words to help their case, so it pays to ask a couple of plain questions.</p>
+        <Wrong />
+      </div>
+      <ul class="rules">
+        <li>Who owns it, and who pays for it? That settles most labels.</li>
+        <li>Most arguments are really about the in-between stuff: government paying for things, public services, partial ownership. Those have their own names.</li>
+        <li>When someone says socialism or capitalism, ask which kind. Democratic socialism isn't the Soviet Union, and a free market isn't crony capitalism.</li>
+      </ul>
+    </div>
+  </section>
+</Base>

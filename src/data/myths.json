@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "medicare-is-socialized-medicine",
+    "side": "right",
+    "claim": "“Medicare is socialized medicine”",
+    "say": "The line is as old as the program. Opponents used it in the early 1960s to fight health insurance for older people, and versions of it still come up whenever someone proposes expanding Medicare.",
+    "is": "Government-paid insurance. Medicare pays the bills, and the doctors and hospitals sending those bills are mostly private. [2] Socialized medicine means the government owns the hospitals and employs the doctors, the way the VA does.",
+    "best": "The slippery slope. In a 1961 recording for the American Medical Association, Ronald Reagan warned that programs like this would keep expanding until, in his words, “we will awake to find that we have socialism.” [1] The worry is about where a program leads, and Medicare has in fact grown a lot since 1965.",
+    "point": "The government does own and run one American health system outright: the VA. [3] And some Democrats do want Medicare to cover everyone, which would make the government the main insurer in the country.",
+    "sources": [
+      { "label": "KQED: Medicare and the “socialized medicine” fight", "url": "https://kqed.org/lowdown/19169/50-years-ago-medicare-had-its-haters-too-and-we-never-did-awake-to-socialism" },
+      { "label": "CMS: national health expenditure fact sheet", "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet" },
+      { "label": "US Department of Veterans Affairs: about VHA", "url": "https://department.va.gov/vha/about-us/" }
+    ]
+  },
+  {
+    "slug": "obamacare-is-a-government-takeover",
+    "side": "right",
+    "claim": "“Obamacare is a government takeover”",
+    "say": "Critics of the Affordable Care Act have long described it as Washington taking over healthcare.",
+    "is": "Private insurers selling private plans, with federal rules about what the plans cover and tax credits to help people buy them. [1] The government didn't take ownership of insurers, hospitals or doctors' offices.",
+    "best": "You can control something without owning it. Mandates and coverage rules give the government a lot of say over what insurers sell and what people have to buy. A libertarian analyst at the Cato Institute argues government now steers most US health spending one way or another. [2]",
+    "point": "Government's role in healthcare did grow under the law. Subsidies and Medicaid expansion put more public money into the system, and public programs now pay close to half of the country's health bill. [3]",
+    "sources": [
+      { "label": "KFF: questions about health insurance subsidies", "url": "https://www.kff.org/affordable-care-act/issue-brief/explaining-health-care-reform-questions-about-health-insurance-subsidies/" },
+      { "label": "Cato Institute: the US health care free-market myth", "url": "https://www.cato.org/commentary/us-health-care-free-market-myth" },
+      { "label": "CMS: national health expenditure fact sheet", "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet" }
+    ]
+  },
+  {
+    "slug": "minimum-wage-is-socialism",
+    "side": "right",
+    "claim": "“A higher minimum wage is socialism”",
+    "say": "When a city or state moves to raise its minimum wage, someone usually calls it socialism, or a step toward it.",
+    "is": "A rule private businesses have to follow. The US has had a federal minimum wage since 1938, and it has been $7.25 since 2009. [1] [2] The businesses paying it are still privately owned and still run for profit.",
+    "best": "Prices carry information, and wages are prices. When government sets one by law, it can distort the market and cost some people their jobs or hours. That's a serious economic argument, even though it's about regulation and not ownership.",
+    "point": "Rules add up. A business that's told what to pay, what to sell and what to charge is private in name only. Where that line sits is a fair thing to argue about.",
+    "sources": [
+      { "label": "Wikipedia: Fair Labor Standards Act of 1938", "url": "https://en.wikipedia.org/wiki/Fair_Labor_Standards_Act_of_1938" },
+      { "label": "US Department of Labor: history of the federal minimum wage", "url": "https://www.dol.gov/agencies/whd/minimum-wage/history" }
+    ]
+  },
+  {
+    "slug": "student-loan-forgiveness-is-socialist",
+    "side": "right",
+    "claim": "“Student loan forgiveness is socialist”",
+    "say": "The charge followed President Biden's 2022 plan to cancel up to $10,000 of federal student debt for most borrowers, and up to $20,000 for Pell Grant recipients.",
+    "is": "A government spending program. The plan would have wiped out about $430 billion in loans the government itself had made. The Supreme Court struck it down 6 to 3 in June 2023, saying Congress hadn't authorized it. [1] Either way, no business would have changed hands.",
+    "best": "It moves the cost onto taxpayers, including people who never went to college or already paid off their loans. Critics see that as redistribution, and redistribution is what many Americans now mean by socialism. [2]",
+    "point": "The federal government is the lender for most student loans, so in this one market the government really is the bank.",
+    "sources": [
+      { "label": "Wikipedia: Biden v. Nebraska", "url": "https://en.wikipedia.org/wiki/Biden_v._Nebraska" },
+      { "label": "Gallup: the meaning of “socialism” to Americans today", "url": "https://news.gallup.com/poll/243362/meaning-socialism-americans-today.aspx" }
+    ]
+  },
+  {
+    "slug": "democrats-are-socialists",
+    "side": "right",
+    "claim": "“Democrats are socialists”",
+    "say": "It's a staple of campaign ads: the Democratic Party has been taken over by socialists.",
+    "is": "Most Democratic proposals are about a bigger safety net: more public money for healthcare, childcare and college. That leaves businesses in private hands, which scholars of socialism say falls short of the real thing. [1]",
+    "best": "Some Democrats do call themselves socialists. The Democratic Socialists of America say they want to “collectively own the key economic drivers,” and name energy and transportation. [2] One of their members, Zohran Mamdani, was elected mayor of New York City as a Democrat and took office in January 2026. [3]",
+    "point": "The label fits the DSA wing by its own description. It fits policies like New York's city-owned grocery stores, which are public ownership of a business. [3] It doesn't fit the party as a whole.",
+    "sources": [
+      { "label": "Stanford Encyclopedia of Philosophy: Socialism", "url": "https://plato.stanford.edu/entries/socialism/" },
+      { "label": "Democratic Socialists of America: what is democratic socialism?", "url": "https://www.dsausa.org/about-us/what-is-democratic-socialism/" },
+      { "label": "Wikipedia: Zohran Mamdani", "url": "https://en.wikipedia.org/wiki/Zohran_Mamdani" }
+    ]
+  },
+  {
+    "slug": "us-healthcare-proves-capitalism-fails",
+    "side": "left",
+    "claim": "“US healthcare proves capitalism fails”",
+    "say": "High prices, surprise bills and denied claims get held up as what happens when you leave medicine to the free market.",
+    "is": "A mixed system. Federal, state and local governments pay about half of the country's health bill. [1] A Cato Institute analyst argues government sets the prices for more than half of the spending. [2] Whatever is wrong with it, it isn't a free market.",
+    "best": "Healthcare may not work well as a market at all. Paul Krugman points to the economist Kenneth Arrow, who showed back in 1963 that patients usually can't judge what they're buying, and that insurance markets break down in predictable ways. [3]",
+    "point": "Plenty of it is run for profit. Insurers make money when they pay out less, and that incentive is a real feature of private insurance. [3]",
+    "sources": [
+      { "label": "CMS: national health expenditure fact sheet", "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet" },
+      { "label": "Cato Institute: the US health care free-market myth", "url": "https://www.cato.org/commentary/us-health-care-free-market-myth" },
+      { "label": "Paul Krugman: curing US healthcare, part I", "url": "https://stonecenter.gc.cuny.edu/curing-us-healthcare-part-i-paul-krugman/" }
+    ]
+  },
+  {
+    "slug": "bailouts-are-capitalism-at-work",
+    "side": "left",
+    "claim": "“Bailouts are capitalism at work”",
+    "say": "After the 2008 financial crisis the line became common on the left: profits are private, losses get covered by the public, and that's just how capitalism operates.",
+    "is": "Government rescuing private companies. The 2008 bank bailout authorized $700 billion and was signed by George W. Bush. [1] The GM rescue left the Treasury owning about 61% of the carmaker for a few years. [2] In a textbook free market, failing companies go under. Free-market people call bailouts crony capitalism or corporate welfare.",
+    "best": "Companies with enormous amounts of money use it to win favors from politicians. If that happens every time, then cronyism might be built into the system and not a glitch in it.",
+    "point": "It keeps happening, under both parties. The 2008 rescues began under a Republican president and continued under a Democratic one. [2]",
+    "sources": [
+      { "label": "Wikipedia: Troubled Asset Relief Program", "url": "https://en.wikipedia.org/wiki/Troubled_Asset_Relief_Program" },
+      { "label": "Wikipedia: General Motors Chapter 11 reorganization", "url": "https://en.wikipedia.org/wiki/General_Motors_Chapter_11_reorganization" }
+    ]
+  },
+  {
+    "slug": "greedy-bosses-are-capitalism",
+    "side": "left",
+    "claim": "“Greedy bosses are capitalism”",
+    "say": "A layoff, a pay cut or a miserable manager gets summed up in one word: capitalism.",
+    "is": "Greed and bad managers show up under every system. Scholars who study socialism draw the line at who owns and controls the workplace, and they note that a state-run economy without democratic control is just a different set of bosses. [1]",
+    "best": "The profit motive can reward cutting corners on workers and customers. In a capitalist firm, managers answer to owners, and owners usually want higher returns.",
+    "point": "Working for wages under someone else's ownership is part of the actual definition of capitalism. [1] So complaints about the boss having all the power aren't off topic. Co-ops, where the workers or members are the owners, exist as an answer to exactly that.",
+    "sources": [
+      { "label": "Stanford Encyclopedia of Philosophy: Socialism", "url": "https://plato.stanford.edu/entries/socialism/" }
+    ]
+  },
+  {
+    "slug": "pollution-is-capitalisms-fault",
+    "side": "left",
+    "claim": "“Pollution is capitalism's fault”",
+    "say": "Climate change and dirty rivers get pinned on capitalism, on the idea that companies will wreck the planet as long as it pays.",
+    "is": "Industry pollutes under any system. Soviet planners diverted the rivers feeding the Aral Sea to irrigate cotton starting in the early 1960s, and by 2007 the sea had shrunk to a tenth of its original size. [1] That was a centrally planned economy with no private owners at all. [2]",
+    "best": "A company can push costs like pollution onto everyone else unless rules stop it. Economists across the spectrum accept that markets don't fix this by themselves.",
+    "point": "A lot of pollution does come from private firms cutting costs, and stopping it has usually taken government rules.",
+    "sources": [
+      { "label": "Wikipedia: Aral Sea", "url": "https://en.wikipedia.org/wiki/Aral_Sea" },
+      { "label": "Wikipedia: Economy of the Soviet Union", "url": "https://en.wikipedia.org/wiki/Economy_of_the_Soviet_Union" }
+    ]
+  },
+  {
+    "slug": "its-all-late-stage-capitalism",
+    "side": "left",
+    "claim": "“It's all late-stage capitalism”",
+    "say": "A $9 coffee, a subscription for heated car seats, a brand tweeting about mental health: all of it gets tagged late-stage capitalism.",
+    "is": "A meme that gets attached to almost any bad or absurd news. The phrase goes back to the German economist Werner Sombart in 1925, and Marxist writers later built theories around it. By 2017, The Atlantic was describing it as an ironic catch-all. [1] Capitalism doesn't run on a schedule, and people have been calling it “late” for a hundred years.",
+    "best": "It's shorthand for real frustration about living costs and inequality, and a joke can carry a real complaint.",
+    "point": "Economies do change over time. Big companies, global supply chains and an economy built on consumer spending are real developments, and they're what the serious writers on late capitalism were describing. [1]",
+    "sources": [
+      { "label": "Wikipedia: Late capitalism", "url": "https://en.wikipedia.org/wiki/Late_capitalism" }
+    ]
+  }
+]

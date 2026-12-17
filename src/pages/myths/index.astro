@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import Wrong from '../../components/Wrong.astro';
+import myths from '../../data/myths.json';
+import { url } from '../../lib/site.js';
+const cols = [
+  ['right', 'What the right calls socialism', 'Most of these are government spending or rules on private businesses. Ownership stays the same.', 'r'],
+  ['left', 'What the left calls capitalism', 'Many of these involve a lot of government, or happen under every economic system.', 'l'],
+];
+---
+<Base title="Myths: where each side stretches the words" description="Five things the right calls socialism and five things the left calls capitalism. What each one actually is, and the best case for saying it anyway.">
+  <section class="band sea">
+    <div class="wrap">
+      <h1>Where each side stretches the words</h1>
+      <p class="lede">On the right, government programs get called socialism. On the left, almost any economic problem gets blamed on capitalism. Each card below shows what the thing actually is, the best argument the people saying it have, and where they have a point. Five from each side, same treatment for both.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      {cols.map(([side, h, sub, c]) => (
+        <div>
+          <h2>{h}</h2>
+          <p class="note" style="font-size:15px">{sub}</p>
+          <ul class="grid" style="grid-template-columns:minmax(0,1fr)">
+            {myths.filter((m) => m.side === side).map((m) => (
+              <li><a class={`card myth-${c}`} href={url(`/myths/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">See what it actually is →</span></a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <div class="wrap" style="margin-top:20px"><Wrong /></div>
+  </section>
+</Base>

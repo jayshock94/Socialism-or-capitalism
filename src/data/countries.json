@@ -1,0 +1,365 @@
+[
+  {
+    "slug": "united-states",
+    "name": "United States",
+    "question": "Is the United States capitalist or socialist?",
+    "cat": "mix",
+    "label": "Mostly capitalist, mixed",
+    "pos": 22,
+    "answer": "Mostly capitalist. Economists call it a mixed economy.",
+    "why": "Most American businesses are privately owned and run for profit. The government adds public services, a safety net and a short list of businesses it owns, like the Postal Service and the TVA. That combination is what economists mean by a mixed economy. [1] Government also pays for about half of the country's healthcare. [2]",
+    "calls": "Politicians usually say free enterprise. A US Embassy explainer says “mixed” describes it better. [1]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "The country has drifted too far from free markets, with too much spending and regulation."
+      },
+      {
+        "who": "From the left",
+        "text": "The safety net is thinner than in other rich countries, and the US could learn from places like Denmark, as Bernie Sanders has argued. [3]"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mixed economy",
+        "url": "https://en.wikipedia.org/wiki/Mixed_economy"
+      },
+      {
+        "label": "CMS: national health expenditure fact sheet",
+        "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet"
+      },
+      {
+        "label": "Quartz: Denmark's prime minister on the “socialist” label",
+        "url": "https://qz.com/538499/denmark-says-it-isnt-the-socialist-utopia-bernie-sanders-thinks-it-is"
+      }
+    ]
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "question": "Is Singapore capitalist?",
+    "cat": "mix",
+    "label": "Free markets, big state role",
+    "pos": 34,
+    "answer": "Yes, with an unusually large role for the state.",
+    "why": "The Heritage Foundation ranks Singapore first in the world for economic freedom. [1] At the same time, about 77% of residents live in public housing flats, and the state investment company Temasek holds stakes in many of the country's biggest listed firms. [2] Economists describe it as a mixed market economy where the state steers a lot.",
+    "calls": "It's regularly ranked among the most open and business-friendly economies in the world. [2]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "Low taxes and open trade made a poor port city rich."
+      },
+      {
+        "who": "From the left",
+        "text": "Public housing and state-linked companies are a big part of why it works. Some scholars call the model state capitalism. [3]"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Heritage Foundation: Index of Economic Freedom",
+        "url": "https://economicfreedom.heritage.org/"
+      },
+      {
+        "label": "Wikipedia: Economy of Singapore",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_Singapore"
+      },
+      {
+        "label": "Wikipedia: State capitalism",
+        "url": "https://en.wikipedia.org/wiki/State_capitalism"
+      }
+    ]
+  },
+  {
+    "slug": "united-kingdom",
+    "name": "United Kingdom",
+    "question": "Is the UK socialist because of the NHS?",
+    "cat": "mix",
+    "label": "Market economy, public healthcare",
+    "pos": 30,
+    "answer": "No. It has socialized medicine inside a mostly private economy.",
+    "why": "The National Health Service started in 1948, when more than 2,600 hospitals were brought into public ownership. It's funded from the general budget and is free when you use it. [1] That is socialized medicine in the strict sense. The rest of the economy is mostly private. A postwar Labour government nationalized railways, coal and steel, and in the 1980s many of those state-owned industries were sold off. [2]",
+    "calls": "Economists usually describe the UK as a “social market economy.” [2]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "The NHS shows the limits of government-run care: long waits and constant funding fights."
+      },
+      {
+        "who": "From the left",
+        "text": "It covers everyone, and nobody gets a bill at the hospital."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: National Health Service",
+        "url": "https://en.wikipedia.org/wiki/National_Health_Service"
+      },
+      {
+        "label": "Wikipedia: Economy of the United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_the_United_Kingdom"
+      }
+    ]
+  },
+  {
+    "slug": "denmark",
+    "name": "Denmark",
+    "question": "Is Denmark socialist?",
+    "cat": "mix",
+    "label": "Market economy, big welfare state",
+    "pos": 28,
+    "answer": "No. It's a market economy with high taxes and a big welfare state.",
+    "why": "Denmark combines private ownership and open markets with tax-funded healthcare, education and pensions. Taxes take about 43% of its economy, compared with an average of about 34% across rich countries, and two thirds of workers belong to a union. [1] Businesses are overwhelmingly private.",
+    "calls": "In a 2015 speech at Harvard, Prime Minister Lars Løkke Rasmussen pushed back on the American habit of calling his country socialist: “Denmark is far from a socialist planned economy. Denmark is a market economy.” [2]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "Denmark proves the point: it's capitalist, business-friendly, and its taxes fall heavily on the middle class too."
+      },
+      {
+        "who": "From the left",
+        "text": "Call it whatever you like. Bernie Sanders, a self-described democratic socialist, says the US should learn from what it does for working people. [2]"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Nordic model",
+        "url": "https://en.wikipedia.org/wiki/Nordic_model"
+      },
+      {
+        "label": "Quartz: Denmark's prime minister on the “socialist” label",
+        "url": "https://qz.com/538499/denmark-says-it-isnt-the-socialist-utopia-bernie-sanders-thinks-it-is"
+      }
+    ]
+  },
+  {
+    "slug": "sweden",
+    "name": "Sweden",
+    "question": "Is Sweden socialist?",
+    "cat": "mix",
+    "label": "Market economy, big welfare state",
+    "pos": 29,
+    "answer": "No. Like Denmark, it's a market economy with a large welfare state.",
+    "why": "Sweden pairs private ownership with tax-funded services. Taxes take about 41% of the economy. It has no minimum wage law at all. Unions and employers bargain over pay without the government, and about 65% of workers are union members. [1]",
+    "calls": "Sweden is usually grouped with its neighbors under the “Nordic model,” which pairs a welfare state with private ownership. [1]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "Sweden's success rests on markets and social trust more than on government programs."
+      },
+      {
+        "who": "From the left",
+        "text": "Strong unions and universal benefits show capitalism can be made much fairer. Some on the left add that inequality there has grown since the 1980s. [1]"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Nordic model",
+        "url": "https://en.wikipedia.org/wiki/Nordic_model"
+      }
+    ]
+  },
+  {
+    "slug": "norway",
+    "name": "Norway",
+    "question": "Is Norway socialist?",
+    "cat": "mix",
+    "label": "Market economy, large state ownership",
+    "pos": 42,
+    "answer": "No, but the state owns far more there than in the other Nordic countries.",
+    "why": "Norway has the Nordic welfare state plus something extra: the government owns big pieces of big companies. It holds 67% of the oil company Equinor [2] and stakes worth about 37% of the Oslo stock market. [1] Its oil fund, built from oil and gas revenue, owns almost 1.5% of all the shares in the world's listed companies. [3] Most businesses are still private and compete in open markets.",
+    "calls": "The Economist has described it as embracing state capitalism. [4]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "It's a capitalist country that struck oil and invested the money in global stock markets."
+      },
+      {
+        "who": "From the left",
+        "text": "It shows public ownership of natural resources can work, with the wealth shared across the whole population."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Nordic model",
+        "url": "https://en.wikipedia.org/wiki/Nordic_model"
+      },
+      {
+        "label": "Wikipedia: Equinor",
+        "url": "https://en.wikipedia.org/wiki/Equinor"
+      },
+      {
+        "label": "Norges Bank Investment Management: about the fund",
+        "url": "https://www.nbim.no/en/about-us/about-the-fund/"
+      },
+      {
+        "label": "Wikipedia: State capitalism",
+        "url": "https://en.wikipedia.org/wiki/State_capitalism"
+      }
+    ]
+  },
+  {
+    "slug": "china",
+    "name": "China",
+    "question": "Is China socialist or capitalist?",
+    "cat": "mix",
+    "label": "Contested",
+    "contested": true,
+    "pos": 58,
+    "answer": "It depends who you ask, and the disagreement is the honest answer.",
+    "why": "China wrote the “socialist market economy” into its constitution in March 1993. State-owned enterprises produced about 40% of the country's output in 2020, and private businesses the other 60%. The state owns all the land and keeps the main stake in strategic enterprises. [1] So it has a lot more private business than the Soviet Union ever did, and a lot more state ownership than any Western country.",
+    "calls": "The Communist Party says China is in the “primary stage of socialism,” and that it isn't capitalist because the state owns the land and the key enterprises. [1]",
+    "sides": [
+      {
+        "who": "Many Western scholars",
+        "text": "It's state capitalism: companies chase profit in markets while the party-state directs the economy. [1] [2]"
+      },
+      {
+        "who": "Some Marxists",
+        "text": "It's simply capitalism now, with a Communist Party on top. [1]"
+      },
+      {
+        "who": "From the right in the US",
+        "text": "It's a communist dictatorship, and its growth came from the parts it opened to markets."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Socialist market economy",
+        "url": "https://en.wikipedia.org/wiki/Socialist_market_economy"
+      },
+      {
+        "label": "Wikipedia: State capitalism",
+        "url": "https://en.wikipedia.org/wiki/State_capitalism"
+      }
+    ]
+  },
+  {
+    "slug": "venezuela",
+    "name": "Venezuela",
+    "question": "Is Venezuela socialist?",
+    "cat": "mix",
+    "label": "Mixed, heavy state control",
+    "pos": 64,
+    "answer": "Partly. The state took over a lot under Hugo Chávez, but it never owned everything.",
+    "why": "Venezuela's oil industry has been state-owned since the 1970s, well before Chávez, through the company PDVSA. Chávez went further and expropriated farmland and companies in several industries. The economy has since shrunk by about 80% in under a decade, with hyperinflation setting in by late 2016. [1] A private sector still exists, which is why it sits in the middle of this chart and not at the far end.",
+    "calls": "Chávez was among the Latin American leaders who championed “socialism of the 21st century.” [2]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "This is what socialism does: nationalizations and price controls wrecked a rich country."
+      },
+      {
+        "who": "From the left",
+        "text": "The collapse came from dependence on oil, corruption and sanctions, and Venezuela was never the model democratic socialists had in mind."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Economy of Venezuela",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_Venezuela"
+      },
+      {
+        "label": "Wikipedia: Socialism of the 21st century",
+        "url": "https://en.wikipedia.org/wiki/Socialism_of_the_21st_century"
+      }
+    ]
+  },
+  {
+    "slug": "cuba",
+    "name": "Cuba",
+    "question": "Is Cuba socialist?",
+    "cat": "soc",
+    "label": "State socialism",
+    "pos": 84,
+    "answer": "Yes. The state owns most of the economy and plans it.",
+    "why": "Cuba runs a planned economy dominated by state enterprises. In 2023 the state employed about 65% of workers. It has opened up some: small and medium private companies with up to 100 employees became legal in August 2021, and the 2019 constitution recognizes private property while keeping the country officially socialist. [1]",
+    "calls": "Cuba's constitution describes it as a socialist state. [1]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "Decades of shortages and emigration are the result of state ownership and one-party rule."
+      },
+      {
+        "who": "From the left",
+        "text": "Views split. Some credit its health and education systems and blame the US embargo. Others say a one-party state isn't the socialism they want."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Economy of Cuba",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_Cuba"
+      }
+    ]
+  },
+  {
+    "slug": "soviet-union",
+    "name": "Soviet Union (1922 to 1991)",
+    "question": "Was the Soviet Union socialist?",
+    "cat": "soc",
+    "label": "State socialism",
+    "contested": true,
+    "pos": 95,
+    "answer": "By the ownership test, yes. Some socialists have always argued it wasn't.",
+    "why": "The Soviet state owned industry and virtually all land. From 1928, planners set production targets in five-year plans, and farms were collectivized by force. [1] By the who-owns-it test, that's the far public end of the scale.",
+    "calls": "Lenin used “socialism” for the stage between capitalism and communism, and the Soviet state kept the label. [4]",
+    "sides": [
+      {
+        "who": "The mainstream view",
+        "text": "It was state socialism: government ownership and central planning."
+      },
+      {
+        "who": "Critics on the left",
+        "text": "Anarchists like Emma Goldman, and later some Trotskyists and Maoists, called it state capitalism, with bureaucrats as the new bosses. Leon Trotsky himself rejected that label. [2]"
+      },
+      {
+        "who": "Philosophers",
+        "text": "The Stanford Encyclopedia says state control without democratic control by the people doing the work is statism, and not socialism. [3]"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Economy of the Soviet Union",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_the_Soviet_Union"
+      },
+      {
+        "label": "Wikipedia: State capitalism",
+        "url": "https://en.wikipedia.org/wiki/State_capitalism"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy: Socialism",
+        "url": "https://plato.stanford.edu/entries/socialism/"
+      },
+      {
+        "label": "Wikipedia: Socialism",
+        "url": "https://en.wikipedia.org/wiki/Socialism"
+      }
+    ]
+  },
+  {
+    "slug": "north-korea",
+    "name": "North Korea",
+    "question": "Is North Korea socialist?",
+    "cat": "soc",
+    "label": "State socialism",
+    "pos": 97,
+    "answer": "Yes, in the state-owned, centrally planned sense.",
+    "why": "North Korea's economy is centrally planned and dominated by state-owned industry and collective farms. Informal markets grew after the state's food distribution broke down in the 1990s, and the government tolerated them for years. Since the pandemic it has cracked down again and moved toward a state monopoly on food sales. [1]",
+    "calls": "The government describes its system as socialism built on Juche, its doctrine of self-reliance. [1]",
+    "sides": [
+      {
+        "who": "From the right",
+        "text": "It's the clearest picture of where total state control ends up."
+      },
+      {
+        "who": "From the left",
+        "text": "Almost nobody defends it. Democratic socialists say a hereditary dictatorship has nothing to do with what they're proposing."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Economy of North Korea",
+        "url": "https://en.wikipedia.org/wiki/Economy_of_North_Korea"
+      }
+    ]
+  }
+]

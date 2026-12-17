@@ -1,0 +1,95 @@
+---
+import '@fontsource/overpass/400.css';
+import '@fontsource/overpass/600.css';
+import '@fontsource/overpass/800.css';
+import '../styles/global.css';
+import site from '../data/site.json';
+import { url } from '../lib/site.js';
+
+const { title, description, sea = false } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} ${site.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = new URL(url('/og.png'), Astro.site);
+const here = Astro.url.pathname;
+const nav = [
+  ['/learn/', 'Learn'],
+  ['/explore/', 'Explore the US'],
+  ['/myths/', 'Myths'],
+  ['/play/', 'Play'],
+  ['/world/', 'Around the world'],
+];
+const isHere = (p) => here.startsWith(url(p));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title || site.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:alt" content="Who Owns It? A chart running from private ownership to public ownership." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title || site.name} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={og} />
+    <meta name="theme-color" content="#bfe3ee" />
+    <script is:inline>
+      try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class:list={['site-head', { sea }]}>
+      <div class="wrap head-in">
+        <a class="logo" href={url('/')} aria-label="Who Owns It? home">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 2a14 14 0 0 0 0 28z" fill="var(--pri)"/><path d="M16 2a14 14 0 0 1 0 28z" fill="var(--pub)"/></svg>
+          <span>Who Owns It?</span>
+        </a>
+        <nav aria-label="Main">
+          <ul>
+            {nav.map(([p, t]) => (
+              <li><a href={url(p)} aria-current={isHere(p) ? 'page' : undefined}>{t}</a></li>
+            ))}
+          </ul>
+        </nav>
+        <button class="theme" type="button" id="theme-btn" aria-label="Switch between light and dark">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 0 18zM12 5v14a7 7 0 0 1 0-14z"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-foot band">
+      <div class="wrap foot-in">
+        <div>
+          <p class="foot-name">Who Owns It?</p>
+          <p>A plain guide to what socialism and capitalism mean. It doesn't take a side on which is better.</p>
+          <p class="updated">Last updated {site.updated}.</p>
+        </div>
+        <ul>
+          <li><a href={url('/how-we-decide/')}>How we decide</a></li>
+          <li><a href={url('/sources/')}>Sources</a></li>
+          <li><a href={site.issues} rel="noopener">Spot something wrong? Tell us</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script>
+      const btn = document.getElementById('theme-btn');
+      btn?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      });
+    </script>
+  </body>
+</html>

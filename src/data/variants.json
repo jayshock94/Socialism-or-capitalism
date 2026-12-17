@@ -1,0 +1,17 @@
+{
+  "capitalism": [
+    { "name": "Free-market", "text": "Government protects property and enforces contracts, and mostly stays out of everything else. Sometimes called laissez-faire." },
+    { "name": "Mixed economy", "text": "Private businesses plus regulation, public services and a handful of government-owned companies. That's the US, and nearly every other country." },
+    { "name": "Welfare capitalism", "text": "Capitalism with big social programs on top. Denmark's prime minister once made a point of telling a US audience his country is a market economy, not a socialist one." },
+    { "name": "State capitalism", "text": "The government owns companies that still compete for profit. People use the label for Singapore and Norway, and argue about whether it fits China." },
+    { "name": "Crony capitalism", "text": "Who you know in government decides who wins. Free-market supporters see it as capitalism gone wrong. Critics on the left say it's where capitalism ends up." }
+  ],
+  "socialism": [
+    { "name": "Communism", "text": "Marx's end goal: everything owned in common, no social classes, and eventually no state at all. In Marxist-Leninist terms, socialism is the stage before it." },
+    { "name": "State socialism", "text": "The government owns industry and plans the economy from the top. Think of the Soviet Union." },
+    { "name": "Democratic socialism", "text": "Social ownership, reached by winning elections instead of a revolution. Bernie Sanders uses the label, though most of what he proposes is closer to social democracy." },
+    { "name": "Social democracy", "text": "Keep capitalism, add a strong safety net and tighter rules. It came out of the socialist movement, but most scholars now treat it as its own thing." },
+    { "name": "Market socialism", "text": "Society or the workers own the businesses, but those businesses still compete in a market." },
+    { "name": "Libertarian socialism", "text": "No private capital and no big central state, just co-ops, local communities and mutual aid. A close cousin of anarchism." }
+  ]
+}

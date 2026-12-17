@@ -1,0 +1,54 @@
+---
+// The ownership chart. Pass `items` (examples or countries) and the folder their pages live in.
+import { dot, chipLabel, rich, url } from '../lib/site.js';
+const { items, folder, selected = 0, countries = false } = Astro.props;
+---
+<div class="hero" data-scale>
+  <div class="scale">
+    <div class="zones" aria-hidden="true"><span></span><div><span>Private</span><span>In between</span><span>Public</span></div></div>
+    {items.map((x, i) => (
+      <>
+        <button class="row" type="button" aria-expanded={i === selected ? 'true' : 'false'} aria-controls={`d-${x.slug}`}>
+          <span class="nm">{x.name}</span>
+          <span class="track" aria-hidden="true"><i class={dot(x.cat)} style={`left:${x.pos}%`}></i></span>
+          <span class="sr">{chipLabel(x)}</span>
+        </button>
+        <div class="inline" id={`d-${x.slug}`} hidden={i !== selected}>
+          <span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span>
+          <h3>{x.name}</h3>
+          {countries ? (
+            <p>{x.answer}</p>
+          ) : (
+            <dl><dt>Who owns it</dt><dd>{x.own}</dd><dt>Who pays</dt><dd>{x.pay}</dd></dl>
+          )}
+          <p set:html={rich(x.why, x.sources)} />
+          <a class="more" href={url(`/${folder}/${x.slug}/`)}>{countries ? 'Full page on ' + x.name : x.question} →</a>
+        </div>
+      </>
+    ))}
+    <div class="key">
+      {countries ? (
+        <><span><i class="mix"></i>Mixed or contested</span><span><i class="soc"></i>Mostly state-owned</span></>
+      ) : (
+        <><span><i class="cap"></i>Capitalism</span><span><i class="mix"></i>Mixed</span><span><i></i>Government pays or provides</span><span><i class="soc"></i>Public or worker-owned business</span></>
+      )}
+    </div>
+  </div>
+  <aside class="readout" aria-live="polite" aria-label="Details for the selected row"></aside>
+</div>
+<script>
+  document.querySelectorAll('[data-scale]').forEach((root) => {
+    const rows = [...root.querySelectorAll('.row')];
+    const out = root.querySelector('.readout');
+    const show = (row) => {
+      rows.forEach((r) => {
+        const on = r === row;
+        r.setAttribute('aria-expanded', on ? 'true' : 'false');
+        document.getElementById(r.getAttribute('aria-controls')).hidden = !on;
+      });
+      out.innerHTML = document.getElementById(row.getAttribute('aria-controls')).innerHTML;
+    };
+    rows.forEach((r) => r.addEventListener('click', () => show(r)));
+    show(rows.find((r) => r.getAttribute('aria-expanded') === 'true') || rows[0]);
+  });
+</script>
