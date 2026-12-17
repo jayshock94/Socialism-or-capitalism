@@ -1,11 +1,11 @@
 {
   "redirects": [
-    { "source": "/learn/:path*", "destination": "/who-owns-it/learn/:path*", "permanent": true },
-    { "source": "/explore/:path*", "destination": "/who-owns-it/explore/:path*", "permanent": true },
-    { "source": "/myths/:path*", "destination": "/who-owns-it/myths/:path*", "permanent": true },
-    { "source": "/world/:path*", "destination": "/who-owns-it/world/:path*", "permanent": true },
-    { "source": "/play/:path*", "destination": "/who-owns-it/play/:path*", "permanent": true },
-    { "source": "/how-we-decide/:path*", "destination": "/who-owns-it/how-we-decide/:path*", "permanent": true },
-    { "source": "/sources/:path*", "destination": "/who-owns-it/sources/:path*", "permanent": true }
+    { "source": "/learn/:path(.*)", "destination": "/who-owns-it/learn/:path", "permanent": true },
+    { "source": "/explore/:path(.*)", "destination": "/who-owns-it/explore/:path", "permanent": true },
+    { "source": "/myths/:path(.*)", "destination": "/who-owns-it/myths/:path", "permanent": true },
+    { "source": "/world/:path(.*)", "destination": "/who-owns-it/world/:path", "permanent": true },
+    { "source": "/play/:path(.*)", "destination": "/who-owns-it/play/:path", "permanent": true },
+    { "source": "/how-we-decide/:path(.*)", "destination": "/who-owns-it/how-we-decide/:path", "permanent": true },
+    { "source": "/sources/:path(.*)", "destination": "/who-owns-it/sources/:path", "permanent": true }
   ]
 }
