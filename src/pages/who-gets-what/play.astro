@@ -1,0 +1,91 @@
+---
+import Wage from '../../layouts/Wage.astro';
+import Wrong from '../../components/wage/Wrong.astro';
+import game from '../../data/wage/game.json';
+import site from '../../data/wage/site.json';
+import { wurl } from '../../lib/wage.js';
+const items = game.map((g) => ({ ...g, href: g.slug ? wurl(`/numbers/${g.slug}/`) : wurl('/causes/') }));
+const shareUrl = new URL(wurl('/play/'), Astro.site).href;
+---
+<Wage title="Guess the number" description="How many cents does a woman earn per dollar? How much wealth does the top 1% hold? Guess first, then see the real number and where it comes from.">
+  <section class="band">
+    <div class="wrap">
+      <h1>Guess the number</h1>
+      <p class="lede">Slide to your best guess, lock it in, and see the real figure. <mark>A guess within a tenth of the slider counts as close.</mark></p>
+      <div class="game">
+        <div class="gcard" id="game" data-items={JSON.stringify(items)} data-share={shareUrl} data-site={site.name}>
+          <noscript>This game needs JavaScript. The same numbers are on the <a href={wurl('/numbers/')}>Numbers page</a>.</noscript>
+        </div>
+        <aside class="cheat">
+          <h2>How it works</h2>
+          <dl>
+            <dt>Guess before you look</dt>
+            <dd>The gap between your guess and the real number is the interesting part.</dd>
+            <dt>Every answer has a source</dt>
+            <dd>Each one links to the page that says how the number is counted.</dd>
+            <dt>Most numbers have a second count</dt>
+            <dd>The game uses the most quoted one. The Numbers pages show the others.</dd>
+          </dl>
+        </aside>
+      </div>
+      <Wrong />
+    </div>
+  </section>
+</Wage>
+<script>
+  const el = document.getElementById('game');
+  const ALL = JSON.parse(el.dataset.items);
+  let S = { stage: 'start', round: [], i: 0, picks: [] };
+  const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const fmt = (g, v) => { const n = Number.isInteger(v) ? String(v) : v.toFixed(1); return g.pre ? `${g.unit}${n}` : `${n}${g.unit}`; };
+  const close = (g, v) => Math.abs(v - g.a) <= (g.max - g.min) / 10;
+  const hits = () => S.picks.filter((p) => p.ok).length;
+  const resultText = () => `I guessed ${hits()} of ${S.round.length} numbers about pay in America on ${el.dataset.site} ${el.dataset.share}`;
+  const prog = () => `<div class="prog" aria-hidden="true">${S.round.map((_, i) => `<i class="${S.picks[i] ? (S.picks[i].ok ? 'ok' : 'no') : i === S.i ? 'now' : ''}"></i>`).join('')}</div>`;
+
+  function draw() {
+    if (S.stage === 'start') {
+      el.innerHTML = `<div class="item" style="margin-top:0">Pick a round</div><p class="hint">Quick takes about two minutes. The full set has every question.</p><div class="gacts"><button class="btn" data-len="6">Quick round (6)</button><button class="btn ghost" data-len="${ALL.length}">Full set (${ALL.length})</button></div>`;
+      return;
+    }
+    if (S.stage === 'done') {
+      const n = hits(), t = S.round.length;
+      const line = n === t ? 'You know these better than most people who argue about them.' : n >= t / 2 ? 'Better than a coin flip.' : 'Most people miss these. The wealth ones are the hardest.';
+      el.innerHTML = `<div class="count"><span>Done</span><span>${n} of ${t} close</span></div>${prog()}<div class="item" tabindex="-1">${n} of ${t}</div><p class="hint">${line}</p><ul class="says">${S.round.map((g, i) => `<li><b>${g.q}</b>You said ${fmt(g, S.picks[i].v)}. It's ${fmt(g, g.a)}.</li>`).join('')}</ul><div class="gacts"><button class="btn" id="again">Play again</button><button class="btn ghost" id="copy">Copy my result</button></div><p class="note" id="copied" aria-live="polite"></p>`;
+      return;
+    }
+    const g = S.round[S.i], p = S.picks[S.i];
+    const step = g.step || 1;
+    const mid = Math.round(((g.min + g.max) / 2) / step) * step;
+    const head = `<div class="count"><span>Question ${S.i + 1} of ${S.round.length}</span><span>${hits()} close so far</span></div>${prog()}<div class="item" tabindex="-1">${g.q}</div>`;
+    if (!p) {
+      el.innerHTML = `${head}<p class="bignum" id="val">${fmt(g, mid)}</p><label class="sr" for="guess">Your guess</label><input class="slider" id="guess" type="range" min="${g.min}" max="${g.max}" step="${step}" value="${mid}" aria-valuetext="${fmt(g, mid)}" /><div class="ends"><span>${fmt(g, g.min)}</span><span>${fmt(g, g.max)}</span></div><div class="gacts"><button class="btn" id="lock">Lock it in</button></div>`;
+      return;
+    }
+    const span = g.max - g.min;
+    const at = (v) => `${((v - g.min) / span) * 100}%`;
+    el.innerHTML = `${head}<div class="reveal"><div class="reveal__track"><i class="you" style="left:${at(p.v)}"></i><i class="real" style="left:${at(g.a)}"></i></div><dl class="facts"><dt><i class="mk you"></i>You said</dt><dd>${fmt(g, p.v)}</dd><dt><i class="mk real"></i>It's</dt><dd><b>${fmt(g, g.a)}</b> ${p.ok ? '(close)' : ''}</dd></dl></div><p>${g.why}</p><p><a href="${g.href}">How this number is counted</a></p><div class="gacts"><button class="btn" id="next">${S.i + 1 < S.round.length ? 'Next question' : 'See my score'}</button></div>`;
+  }
+
+  el.addEventListener('input', (e) => {
+    if (e.target.id !== 'guess') return;
+    const g = S.round[S.i], v = +e.target.value;
+    document.getElementById('val').textContent = fmt(g, v);
+    e.target.setAttribute('aria-valuetext', fmt(g, v));
+  });
+  el.addEventListener('click', async (e) => {
+    const t = e.target.closest('button');
+    if (!t) return;
+    const focusItem = () => el.querySelector('.item')?.focus({ preventScroll: true });
+    if (t.dataset.len) { S = { stage: 'play', round: shuffle(ALL).slice(0, +t.dataset.len), i: 0, picks: [] }; draw(); focusItem(); return; }
+    if (t.id === 'lock') { const g = S.round[S.i], v = +document.getElementById('guess').value; S.picks[S.i] = { v, ok: close(g, v) }; draw(); document.getElementById('next')?.focus({ preventScroll: true }); return; }
+    if (t.id === 'next') { S.i++; if (S.i >= S.round.length) S.stage = 'done'; draw(); focusItem(); return; }
+    if (t.id === 'again') { S = { stage: 'start', round: [], i: 0, picks: [] }; draw(); el.querySelector('button')?.focus(); return; }
+    if (t.id === 'copy') {
+      const msg = document.getElementById('copied');
+      try { await navigator.clipboard.writeText(resultText()); msg.textContent = 'Copied. Paste it anywhere.'; }
+      catch (err) { msg.textContent = resultText(); }
+    }
+  });
+  draw();
+</script>

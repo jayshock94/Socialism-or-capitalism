@@ -1,0 +1,933 @@
+[
+  {
+    "slug": "women-84-cents",
+    "topic": "women",
+    "title": "Do women earn 84 cents for every dollar men earn?",
+    "big": "84¢",
+    "bigLabel": "for each dollar a man earns, full-time workers, 2025",
+    "answer": "Yes, if you compare every woman who works full time with every man who does. Compare people in the same kind of job and it's closer to 92 cents.",
+    "ways": [
+      {
+        "label": "Full-time workers, yearly pay, 2025",
+        "value": 84,
+        "show": "84¢",
+        "note": "The Census Bureau's count. It was 81 cents the year before."
+      },
+      {
+        "label": "Full-time workers, weekly pay, 2025",
+        "value": 82,
+        "show": "82¢",
+        "note": "The Bureau of Labor Statistics count: $1,089 a week against $1,326."
+      },
+      {
+        "label": "All workers, part-time included",
+        "value": 78,
+        "show": "78¢",
+        "note": "From the left-leaning Center for American Progress, using the same Census data."
+      },
+      {
+        "label": "Same kind of job, schooling and experience, 2010",
+        "value": 92,
+        "show": "92¢",
+        "note": "From economists Blau and Kahn. The raw figure in the same data was 79 cents."
+      }
+    ],
+    "what": "It's the pay of the woman in the middle of all full-time women, set against the man in the middle of all full-time men. Every job is in the mix, so it doesn't compare two people doing the same work. [1] [2] In 1979 the figure was 62 cents, and most of the catching up happened in the 1980s. [3] Paying a man and a woman differently for the same job has been illegal since 1963.",
+    "right": "The gap comes from choices about jobs, hours and family. Like for like it's about 92 cents, and part of what's left is overtime and flexible schedules that nobody measured.",
+    "left": "Those choices get made inside a system that expects women to do the childcare and builds its best-paid jobs around long, fixed hours. A gap can be unfair without anyone breaking the equal pay law.",
+    "common": "Researchers on both sides agree that most of the gap comes from job type, hours and children. They split on whether that's a problem to fix or a choice to respect.",
+    "careful": "“Women get 84 cents for the same work” is not what this number measures. “The gap is a myth” doesn't hold either, because about 8 cents is still there after the like-for-like comparison.",
+    "sources": [
+      {
+        "label": "Census Bureau: income in the United States, 2025",
+        "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html",
+        "lean": "gov"
+      },
+      {
+        "label": "Bureau of Labor Statistics: weekly earnings, 2025",
+        "url": "https://www.bls.gov/news.release/archives/wkyeng_01282026.htm",
+        "lean": "gov"
+      },
+      {
+        "label": "Bureau of Labor Statistics: women's earnings since 1979",
+        "url": "https://www.bls.gov/opub/reports/womens-earnings/archive/womensearnings_2012.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Blau and Kahn: the gender wage gap (2017 paper)",
+        "url": "https://www.nber.org/papers/w21913",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "Count it another way"
+  },
+  {
+    "slug": "the-unexplained-8-cents",
+    "topic": "women",
+    "title": "How much of the gap can nobody explain?",
+    "big": "8¢",
+    "bigLabel": "of the gap is left after job, schooling and experience are counted",
+    "answer": "About 38% of the gap, roughly 8 cents on the dollar. That leftover doesn't prove discrimination, and it doesn't rule it out.",
+    "what": "Two Cornell economists split the 2010 gap into parts. Measured things explained about 62% of it. The type of job alone was about a third. Schooling and experience were about 8%, down from 27% in 1980, because women now earn more college degrees than men. The other 38% had no measured cause. [1] [2]",
+    "right": "The leftover is probably things the study couldn't see. Boston transit workers have identical union pay rules, and women there still earned 89 cents on the dollar. Less overtime and more unpaid time off explained all of it. [3]",
+    "left": "The “explained” part hides bias too. If women get steered away from high-paying jobs, counting job type as an explanation covers that up. And when employers got matching résumés, childless women were called back 2.1 times as often as mothers. Fathers took no hit. [4]",
+    "common": "Bias against mothers shows up clearly in experiments. Bias against women in general at the hiring stage does not. One test sent 83,000 fake applications to 108 large employers, and male and female names got the same callback rate on average. [5]",
+    "careful": "These are 2010 numbers. I didn't find a newer full estimate. The hiring experiments test who gets called back. They don't test raises or promotions, which are harder to study.",
+    "sources": [
+      {
+        "label": "Blau: summary slides of the 2017 paper",
+        "url": "https://www.iza.org/berlin2018/media/pdf/keynote_blau.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Blau and Kahn on PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/amp/economy/analysis-women-continue-make-less-men",
+        "lean": "study"
+      },
+      {
+        "label": "Bolotnyy and Emanuel: Boston transit workers",
+        "url": "https://econpapers.repec.org/RePEc:ucp:jlabec:doi:10.1086/715835",
+        "lean": "study"
+      },
+      {
+        "label": "Correll, Benard and Paik: the motherhood penalty",
+        "url": "https://gap.hks.harvard.edu/getting-job-there-motherhood-penalty",
+        "lean": "study"
+      },
+      {
+        "label": "Kline, Rose and Walters: 83,000 applications",
+        "url": "https://www.nber.org/papers/w29053",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "the-child-penalty",
+    "topic": "women",
+    "title": "What happens to a woman's pay after her first child?",
+    "big": "33%",
+    "bigLabel": "drop in US women's earnings after a first child, compared with men's",
+    "answer": "It falls by about a third compared with men's, and it stays down. Men's pay barely moves.",
+    "ways": [
+      {
+        "label": "United States, average",
+        "value": 33,
+        "show": "33%",
+        "note": "The drop in mothers' earnings measured against fathers'."
+      },
+      {
+        "label": "Vermont, the smallest",
+        "value": 21,
+        "show": "21%",
+        "note": "The lowest of any state."
+      },
+      {
+        "label": "Utah, the largest",
+        "value": 61,
+        "show": "61%",
+        "note": "The highest of any state."
+      }
+    ],
+    "what": "Princeton economist Henrik Kleven tracks what men and women earn in the years before and after a first child. [1] The size of the drop depends on the state. [2] Mothers who move still follow the pattern of the state they were born in, at least in whether they keep working, which is why Kleven ties it to local ideas about who does what at home.",
+    "right": "Parents are choosing. Many mothers want fewer hours or more flexible work while their kids are small, and a household is free to split things that way.",
+    "left": "If it were only personal choice, the drop wouldn't run from 21% to 61% depending on where you grew up, and fathers would show it too. Job design matters as well. In pharmacy, where pay follows hours evenly, women went from 66% of men's pay in 1970 to 92% by 2010. [3]",
+    "common": "Children are the main trigger for the pay gap between men and women. Serious researchers on both sides agree on that.",
+    "careful": "A gap can appear with no bias at all. Uber sets fares by formula and can't see who's driving, and men still earned about 7% more an hour. Experience, where they drove and how fast they drove explained all of it. [4]",
+    "sources": [
+      {
+        "label": "Kleven: child penalties and gender inequality (NBER summary)",
+        "url": "https://www.nber.org/reporter/2022number4/child-penalties-and-gender-inequality",
+        "lean": "study"
+      },
+      {
+        "label": "Kleven: child penalties by state, 2022",
+        "url": "https://www.nber.org/system/files/working_papers/w30176/w30176.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Goldin and Katz: pharmacy",
+        "url": "https://lkatz.scholars.harvard.edu/resource/jolegkpharmacypublished2016pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Cook and others: Uber drivers, 2018",
+        "url": "https://www.nber.org/papers/w24732",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "By state"
+  },
+  {
+    "slug": "the-black-white-gap",
+    "topic": "race",
+    "title": "How big is the pay gap between Black and White workers?",
+    "big": "77¢",
+    "bigLabel": "earned by Black men for each dollar White men earned, weekly pay, 2025",
+    "answer": "Black men earned about 77 cents for each dollar White men earned in 2025. For men, close to half of that gap has no measured cause.",
+    "ways": [
+      {
+        "label": "Black men, against White men",
+        "value": 77,
+        "show": "77¢",
+        "note": "$1,039 a week against $1,354."
+      },
+      {
+        "label": "Hispanic men, against White men",
+        "value": 74,
+        "show": "74¢",
+        "note": "$1,003 a week against $1,354."
+      },
+      {
+        "label": "Black women, against White women",
+        "value": 85,
+        "show": "85¢",
+        "note": "$942 a week against $1,108."
+      },
+      {
+        "label": "Hispanic women, against White women",
+        "value": 80,
+        "show": "80¢",
+        "note": "$889 a week against $1,108."
+      }
+    ],
+    "what": "These are middle weekly earnings for full-time workers. [1] The gap for Black men got wider over time. They earned 80% of White men's hourly pay in 1979 and 70% in 2016. Industry and job type explain about 9 points of that gap and schooling about 5. The part nobody can explain grew from about 8 points to almost 13. [2]",
+    "right": "Most of the gap comes from skill and schooling gaps that open long before anyone applies for a job. One study found a single teenage test score explained all of the gap for young women and much of it for young men. [3] So fix schools and support families, because employers aren't the main lever.",
+    "left": "Those early gaps come from segregated schools, segregated neighborhoods and unequal family wealth. Later studies found the wage gap comes back once schooling is counted too. [4] And employers still treat names differently. Distinctively Black names cut callbacks by 2.1 percentage points across 83,000 applications. [5]",
+    "common": "Hiring discrimination against Black applicants is real and has been measured. The argument is over how much of the total gap it explains.",
+    "careful": "The bias in that hiring test was concentrated. The worst fifth of companies accounted for nearly half of the lost callbacks. The San Francisco Fed economists list discrimination, school quality and career opportunities as possible causes of the unexplained part, and they don't pick one.",
+    "sources": [
+      {
+        "label": "Bureau of Labor Statistics: weekly earnings, 2025",
+        "url": "https://www.bls.gov/news.release/archives/wkyeng_01282026.htm",
+        "lean": "gov"
+      },
+      {
+        "label": "San Francisco Fed: the Black-White wage gap, 2017",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2017/09/disappointing-facts-about-black-white-wage-gap",
+        "lean": "gov"
+      },
+      {
+        "label": "Neal and Johnson: premarket factors",
+        "url": "https://www.nber.org/papers/w5124",
+        "lean": "study"
+      },
+      {
+        "label": "Lang and Manove: education and labor-market discrimination",
+        "url": "https://www.nber.org/system/files/working_papers/w12257/w12257.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Kline, Rose and Walters: 83,000 applications",
+        "url": "https://www.nber.org/papers/w29053",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "By group"
+  },
+  {
+    "slug": "the-shrinking-middle",
+    "topic": "class",
+    "title": "Is the middle class shrinking?",
+    "big": "51%",
+    "bigLabel": "of Americans were middle class in 2023, down from 61% in 1971",
+    "answer": "Yes, from 61% of Americans to 51%. Most of the people who left it moved up.",
+    "ways": [
+      {
+        "label": "Middle class, lines that rise with the country, 1971",
+        "value": 61,
+        "show": "61%",
+        "note": "Pew counts a household as middle class if it makes two-thirds to double the typical income."
+      },
+      {
+        "label": "Middle class, lines that rise with the country, 2023",
+        "value": 51,
+        "show": "51%",
+        "note": "About 8 of the missing points moved up to the upper class and about 3 moved down. The figures are rounded."
+      },
+      {
+        "label": "Upper middle class, lines fixed at 1979 living standards, 1979",
+        "value": 13,
+        "show": "13%",
+        "note": "Economist Stephen Rose's count of households making $100,000 to $350,000."
+      },
+      {
+        "label": "Upper middle class, lines fixed at 1979 living standards, 2014",
+        "value": 29,
+        "show": "29%",
+        "note": "On Rose's count the middle, lower-middle and poor groups all got smaller."
+      }
+    ],
+    "what": "Nobody has an official definition of middle class. The one most people use is from the Pew Research Center: two-thirds to double the typical household income, which was about $61,000 to $183,000 for a family of three in 2022. [1] Pew's lines move up as the country gets richer. Stephen Rose pinned his lines to what a 1979 family could buy, and on that count far more people moved up. [2]",
+    "right": "The middle class shrank because people got richer. More households can afford more than a 1979 family could, and that's what progress looks like.",
+    "left": "The people left in the middle fell behind. The middle class went from 62% of all household income to 43%, a bigger drop than its loss of people explains. Rose's own study found the upper middle class earned 91% more than the middle in 1979 and 120% more in 2014. [3]",
+    "common": "Both are true at once. More people can afford more, and the distance between the classes is wider. Pew's own write-up says both.",
+    "sources": [
+      {
+        "label": "Pew Research Center: the state of the American middle class, 2024",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/",
+        "lean": "neutral"
+      },
+      {
+        "label": "Boston College summary of Rose's Urban Institute study",
+        "url": "https://crr.bc.edu/more-americans-are-upper-middle-class",
+        "lean": "study"
+      },
+      {
+        "label": "Rose in Washington Monthly",
+        "url": "https://washingtonmonthly.com/2016/07/05/the-real-roots-of-class-rage/",
+        "lean": "left"
+      }
+    ],
+    "waysTitle": "Count it another way"
+  },
+  {
+    "slug": "did-every-class-get-richer",
+    "topic": "class",
+    "title": "Did every class get richer?",
+    "big": "+55%",
+    "bigLabel": "growth in the lower class's typical income since 1970, after inflation",
+    "answer": "Yes. Typical income is up 55% for the lower class, 60% for the middle and 78% for the upper class. The top grew fastest.",
+    "ways": [
+      {
+        "label": "Lower class",
+        "value": 55,
+        "show": "+55%",
+        "note": "$22,800 in 1970 to $35,300 in 2022."
+      },
+      {
+        "label": "Middle class",
+        "value": 60,
+        "show": "+60%",
+        "note": "$66,400 in 1970 to $106,100 in 2022."
+      },
+      {
+        "label": "Upper class",
+        "value": 78,
+        "show": "+78%",
+        "note": "$144,100 in 1970 to $256,900 in 2022."
+      }
+    ],
+    "what": "These are typical household incomes for each class, sized for a family of three and adjusted for inflation into 2023 dollars. [1] Over the same years the split of the country's income changed. The upper class went from 29% of it to 48%. The middle went from 62% to 43%, and the lower class from 10% to 8%.",
+    "right": "Every class is better off than its parents' generation. Even the lowest group's income is up by more than half after inflation, so “the system is failing” doesn't fit the record.",
+    "left": "The gains were uneven, and the top pulled away from everyone else. The middle class now holds a much smaller share of the country's income than it used to.",
+    "common": "Both sides accept Pew's table. One reads across the rows and sees every class gaining. The other reads down the last column and sees who gained most.",
+    "sources": [
+      {
+        "label": "Pew Research Center: the state of the American middle class, 2024",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/",
+        "lean": "neutral"
+      }
+    ],
+    "waysTitle": "By class"
+  },
+  {
+    "slug": "kids-and-their-parents",
+    "topic": "start",
+    "title": "Will kids earn more than their parents did?",
+    "big": "50%",
+    "bigLabel": "of children born in the 1980s earned more than their parents at age 30",
+    "answer": "About half do, on the best-known count. With different adjustments it's closer to two in three. For people born in 1940 it was nine in ten.",
+    "ways": [
+      {
+        "label": "Born in 1940",
+        "value": 90,
+        "show": "90%",
+        "note": "Economist Raj Chetty's team, comparing children and parents at age 30 in tax records."
+      },
+      {
+        "label": "Born in the 1980s",
+        "value": 50,
+        "show": "50%",
+        "note": "The same team and the same method. The drop was biggest for middle-class families."
+      },
+      {
+        "label": "Born in the 1980s, adjusted for smaller families",
+        "value": 60,
+        "show": "60%",
+        "note": "Scott Winship's first adjustment. Households are smaller now, so the same income goes further."
+      },
+      {
+        "label": "Born in the 1980s, plus a different inflation measure and benefits",
+        "value": 68,
+        "show": "68%",
+        "note": "Winship's full count. He was an economist at Congress's Joint Economic Committee."
+      },
+      {
+        "label": "Norway, born 1964 to 1983",
+        "value": 75,
+        "show": "75%",
+        "note": "Held steady at about this level across those years."
+      }
+    ],
+    "what": "The study asks one thing: at age 30, did you make more than your parents did at 30, after inflation? [1] Chetty's team then ran two what-ifs. Faster growth alone couldn't bring back the old rate. Sharing growth as evenly as the 1940 generation did would undo more than 70% of the drop. [2] Winship's reply is that the count misses smaller families, benefits and a better inflation measure. [3]",
+    "right": "Most kids still pass their parents, and those parents were already far better off than the generations before them. A high bar is harder to beat than a low one.",
+    "left": "The economy kept growing and the growth stopped reaching most families. The odds went from nearly certain to about a coin flip.",
+    "common": "The rate fell. The fight is over whether it fell to a coin flip or to two in three.",
+    "sources": [
+      {
+        "label": "Chetty and others: the fading American dream, 2017",
+        "url": "https://www.nber.org/papers/w22910",
+        "lean": "study"
+      },
+      {
+        "label": "Stanford summary of the Chetty study",
+        "url": "https://news.stanford.edu/stories/2016/12/todays-children-face-tough-prospects-better-off-parents",
+        "lean": "study"
+      },
+      {
+        "label": "Brookings: Winship's count",
+        "url": "https://www.brookings.edu/articles/how-to-lift-the-u-s-mobility-rate-from-50-to-68-in-three-simple-steps/",
+        "lean": "neutral"
+      },
+      {
+        "label": "IZA study on Norway",
+        "url": "https://docs.iza.org/dp13456.pdf",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "Count it another way"
+  },
+  {
+    "slug": "the-head-start",
+    "topic": "start",
+    "title": "How much does being born rich help?",
+    "big": "4×",
+    "bigLabel": "as likely to start a business, for a child of the top 1%",
+    "answer": "A lot, though the door isn't locked. A child of the top 1% is 4 times as likely to start a business and 10 times as likely to become an inventor.",
+    "what": "Economists followed nearly 10 million company founders from 2000 to 2022. [1] About 5% of families in the bottom half by wealth own a business. About 70% of the wealthiest 1% do. [2] Kids who are best in their third-grade math class are much more likely to become inventors, but only if their families have high incomes. The authors call the rest “lost Einsteins.” [3] At twelve elite colleges, a top-1% applicant whose parent went there is five times as likely to get in as someone with the same credentials. [4]",
+    "right": "Anyone can start a business, and a business is a real ladder. Among children of the least wealthy fifth of parents, 21% of those with an incorporated business reach the top fifth. The founders study also found startup cash is a small part of the story. Early work experience at young companies mattered more.",
+    "left": "The ladder is real, and far fewer people from the bottom ever get onto it. Without a business, only 4% of those same children reach the top fifth. Talent that never gets a chance is a loss for everybody.",
+    "common": "This is about odds. “You can't make it unless you're born rich” is false, and the same research shows it. “Everyone starts from the same line” doesn't hold up either.",
+    "sources": [
+      {
+        "label": "NPR Planet Money: what creates a successful entrepreneur",
+        "url": "https://www.kpbs.org/news/economy/2026/12/15/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+        "lean": "news"
+      },
+      {
+        "label": "UCLA Anderson Review: who founds a substantial business",
+        "url": "https://anderson-review.ucla.edu/founding-a-substantial-business-builds-wealth-but-those-who-arent-born-well-to-do-seldom-attempt-it/",
+        "lean": "study"
+      },
+      {
+        "label": "Bell, Chetty and others: who becomes an inventor",
+        "url": "https://www.nber.org/papers/w24062.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Chetty, Deming and Friedman: elite college admissions",
+        "url": "https://www.nber.org/papers/w31492",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "who-buys-the-houses",
+    "topic": "start",
+    "title": "Who is buying the houses?",
+    "big": "40",
+    "bigLabel": "the typical age of a first-time home buyer, up from 30 in 2010",
+    "answer": "Older owners with equity, people with family money, and investors. First-time buyers are down to about half their usual share.",
+    "what": "First-time buyers made 22% of home purchases, against about 40% before 2008. Their typical age is 40, a record. [1] [2] A record 10% of them paid all cash, and those buyers' typical age was 54. [3] Investors, meaning anyone who owns three or more properties, bought 27% to 30% of single-family homes. [4]",
+    "right": "Most of those investors are small landlords, and investor buying in early 2026 was the lowest since 2020. [6] The bigger problem is that too few homes get built, so prices climb for everybody.",
+    "left": "People who already own property or have cash are beating first-time buyers. The Realtors' own estimate is that buying ten years later means about $150,000 less in home equity. [7] In some cities big landlords are a real force. Large companies own about 25% of single-family rentals in Atlanta. [5]",
+    "common": "Getting a first home takes longer than it used to, and family money is now part of how many people manage it.",
+    "careful": "“Wall Street is buying all the houses” doesn't hold nationally. Large institutional investors own about 3% of single-family homes across the country. [5]",
+    "sources": [
+      {
+        "label": "National Association of Realtors: first-time buyer share and age",
+        "url": "https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40",
+        "lean": "trade"
+      },
+      {
+        "label": "National Association of Realtors: 2026 profile of buyers and sellers",
+        "url": "https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers",
+        "lean": "trade"
+      },
+      {
+        "label": "Inman: first-time buyers and inheritance",
+        "url": "https://www.inman.com/2026/11/05/todays-first-time-buyers-are-waiting-on-an-inheritance-and-its-pushing-them-into-middle-age/",
+        "lean": "news"
+      },
+      {
+        "label": "Cotality: investor home purchases",
+        "url": "https://www.cotality.com/press-releases/home-investor-report-q4-2025",
+        "lean": "trade"
+      },
+      {
+        "label": "Government Accountability Office: institutional investors and single-family homes",
+        "url": "https://www.gao.gov/products/gao-24-106643",
+        "lean": "gov"
+      },
+      {
+        "label": "Redfin: investor purchases at the lowest level since 2020",
+        "url": "https://www.redfin.com/news/press-releases/redfin-reports-investor-home-purchases-fall-to-lowest-level-since-2020/",
+        "lean": "trade"
+      },
+      {
+        "label": "HousingWire: the cost of buying later",
+        "url": "https://housingwire.com/articles/buyers-aging-sellers-12-years",
+        "lean": "news"
+      }
+    ]
+  },
+  {
+    "slug": "the-top-1-percent-income",
+    "topic": "top",
+    "title": "How much of the income goes to the top 1%?",
+    "big": "18%",
+    "bigLabel": "of all income before taxes went to the top 1% of households in 2022",
+    "answer": "About 18% before taxes, double their share in 1979. After taxes and benefits, the answer depends on whose method you trust.",
+    "ways": [
+      {
+        "label": "Before taxes and benefits, 1979 to 2022 (CBO)",
+        "value": 18,
+        "from": 9,
+        "show": "9% → 18%",
+        "note": "The Congressional Budget Office, the neutral scorekeeper."
+      },
+      {
+        "label": "After taxes and benefits, 1979 to 2022 (CBO)",
+        "value": 14,
+        "from": 7,
+        "show": "7% → 14%",
+        "note": "Taxes and benefits pull the share down, and it still doubled."
+      },
+      {
+        "label": "After taxes, 1960 to 2019 (Piketty, Saez and Zucman)",
+        "value": 15,
+        "from": 9,
+        "show": "9% → 15%",
+        "note": "The economists best known for finding a big rise."
+      },
+      {
+        "label": "After taxes, 1960 to 2019 (Auten and Splinter)",
+        "value": 9,
+        "from": 8,
+        "show": "8% → 9%",
+        "note": "Economists at the Treasury and Congress's tax committee, who find almost no rise."
+      }
+    ],
+    "what": "All of these come from tax data. [1] The two academic camps differ mainly on who gets credited with income that never shows up on a tax return, and nobody can see hidden income directly. [2] About a third of the jump on raw tax returns sits right around the 1986 tax law, when business owners began reporting income on personal returns. Even so, the skeptics' own count has the top 1%'s share before taxes rising 4.4 points from 1979 to 2019. [3]",
+    "right": "After taxes and benefits the shift is much smaller than the headlines. Every fifth of households saw its income grow. The top 1% paid 27.3% of all federal taxes in 2022. [4]",
+    "left": "The top 1% doubled its share while the middle three-fifths' share of after-tax income fell 6 points. Both camps and the CBO agree the rise before taxes is real.",
+    "common": "Before taxes, the top's share really did rise, by 4 to 6 points since 1960 on both camps' counts. After taxes it's somewhere between 1 point and 6.",
+    "careful": "Top incomes swing with the stock market. In 2023 the top 1%'s income fell 9% and inequality dropped.",
+    "sources": [
+      {
+        "label": "Congressional Budget Office: the distribution of household income, 2022",
+        "url": "https://www.cbo.gov/system/files/2026-01/61911-Household-Income-2022.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Brookings: a primer on the measurement debate",
+        "url": "https://www.brookings.edu/articles/measuring-income-inequality-a-primer-on-the-debate",
+        "lean": "neutral"
+      },
+      {
+        "label": "Auten and Splinter, 2024",
+        "url": "https://gwern.net/doc/economics/2024-auten.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Tax Foundation: income growth and the tax code, 2022",
+        "url": "https://taxfoundation.org/data/all/federal/us-income-growth-progressive-tax-code-2022/",
+        "lean": "right"
+      }
+    ],
+    "waysTitle": "Count it another way"
+  },
+  {
+    "slug": "the-top-1-percent-wealth",
+    "topic": "top",
+    "title": "How much of the wealth does the top 1% own?",
+    "big": "32.5%",
+    "bigLabel": "of household wealth was held by the richest 1% in mid-2026",
+    "answer": "About a third of it. The bottom half of households holds about 2.5%.",
+    "what": "Wealth is what you own minus what you owe: a house, savings, stocks. The 32.5% figure is the highest since the Federal Reserve started keeping this record in 1989. [1] [2] The gap in wealth is far wider than the gap in pay. The top 1% owns about half of all stock. [3] The bottom half owns about 10% of the country's real estate.",
+    "right": "These counts leave out Social Security, which is most families' main retirement savings. It's nearly half the wealth of the bottom 90%. Count it, and the top 1%'s share rose only about 1.5 points from 1989 to 2019. [4]",
+    "left": "A promised benefit isn't the same as owning something. You can't sell Social Security, borrow against it or leave it to your kids the way you can a house or stock. Wealth is the cushion in a bad year and the head start for the next generation.",
+    "common": "Both sides agree what people own is split far less evenly than what they earn.",
+    "careful": "The 32.5% comes from a news report on Federal Reserve data. The bottom-half figure is from the Fed's own series for late 2025.",
+    "sources": [
+      {
+        "label": "24/7 Wall St. on Federal Reserve wealth data",
+        "url": "https://247wallst.com/personal-finance/2026/11/14/the-top-1-now-hold-32-5-of-u-s-household-wealth-the-highest-share-in-fed-records-going-back-to-1989-the-bottom-half-holds-2-3/",
+        "lean": "news"
+      },
+      {
+        "label": "Federal Reserve: bottom half's share of net worth",
+        "url": "https://fred.stlouisfed.org/graph/?g=ooVK",
+        "lean": "gov"
+      },
+      {
+        "label": "Federal Reserve: share of stocks held by the top 1%",
+        "url": "https://fred.stlouisfed.org/graph/?id=WFRBST01122",
+        "lean": "gov"
+      },
+      {
+        "label": "Catherine, Miller and Sarin: Social Security and wealth inequality",
+        "url": "https://econpapers.repec.org/RePEc:bla:jfinan:v:80:y:2025:i:3:p:1497-1531",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "pay-and-productivity",
+    "topic": "top",
+    "title": "Did pay stop keeping up with what workers produce?",
+    "big": "33%",
+    "bigLabel": "growth in a typical worker's pay since 1979, while output per hour grew 96%",
+    "answer": "For the typical worker, yes. For the average worker with benefits counted, mostly no. The two counts measure different people.",
+    "ways": [
+      {
+        "label": "Typical worker's pay, 1979 to 2026 (EPI)",
+        "value": 33,
+        "show": "+33%",
+        "note": "Hourly wages and benefits for non-supervisory workers, about 80% of the workforce. Output per hour rose 96% over the same years."
+      },
+      {
+        "label": "Average pay with benefits, 1973 to 2012 (Heritage)",
+        "value": 77,
+        "show": "+77%",
+        "note": "An average includes the highest earners. Output per hour rose 100% over these years."
+      }
+    ],
+    "what": "The left-leaning Economic Policy Institute tracks the typical worker. [1] The right-leaning Heritage Foundation tracks the average of all workers, with benefits like health insurance counted. [2] Both can be true. An average includes the highest earners, so if the average kept up and the typical worker didn't, the difference went to the top.",
+    "right": "Pay and productivity are still linked. Two economists found each extra point of productivity growth still goes with 0.7 to 1 point of pay growth for the middle worker. [3] Other forces are pulling pay down at the same time.",
+    "left": "From 1948 into the 1970s the two lines rose together, and then they split. If typical pay had kept pace from 1979 to 2019, the typical worker would make about $9 more an hour. [4]",
+    "common": "The typical worker's pay did rise, by a third. It also lagged far behind what the economy produces per hour.",
+    "careful": "“Wages have been flat for 50 years” is wrong on the same chart people use to say it. The size of the gap depends on choices EPI made, like which workers count and which inflation measure to use.",
+    "sources": [
+      {
+        "label": "Economic Policy Institute: the productivity-pay gap",
+        "url": "https://www.epi.org/productivity-pay-gap/",
+        "lean": "left"
+      },
+      {
+        "label": "Heritage Foundation: productivity and compensation, growing together",
+        "url": "https://www.heritage.org/jobs-and-labor/report/productivity-and-compensation-growing-together",
+        "lean": "right"
+      },
+      {
+        "label": "Stansbury and Summers: productivity and pay",
+        "url": "https://www.nber.org/papers/w24165",
+        "lean": "study"
+      },
+      {
+        "label": "Economic Policy Institute: what the gap costs a worker",
+        "url": "https://www.epi.org/blog/growing-inequalities-reflecting-growing-employer-power-have-generated-a-productivity-pay-gap-since-1979-productivity-has-grown-3-5-times-as-much-as-pay-for-the-typical-worker/",
+        "lean": "left"
+      }
+    ],
+    "waysTitle": "Count it another way"
+  },
+  {
+    "slug": "ceo-pay",
+    "topic": "top",
+    "title": "How much more do CEOs make than their workers?",
+    "big": "325×",
+    "bigLabel": "a typical worker's pay, at the 350 largest companies in 2025",
+    "answer": "At the biggest companies, about 325 times a typical worker's pay. In 1965 it was 21 times.",
+    "ways": [
+      {
+        "label": "1965",
+        "value": 21,
+        "max": 325,
+        "show": "21×",
+        "note": ""
+      },
+      {
+        "label": "1978",
+        "value": 31,
+        "max": 325,
+        "show": "31×",
+        "note": ""
+      },
+      {
+        "label": "2024",
+        "value": 290,
+        "max": 325,
+        "show": "290×",
+        "note": "First reported as 281 and later revised."
+      },
+      {
+        "label": "2025",
+        "value": 325,
+        "max": 325,
+        "show": "325×",
+        "note": "The AFL-CIO's separate count across the S&P 500 is 312 to 1."
+      }
+    ],
+    "what": "This counts the bosses of the 350 largest public companies, and about 79% of their pay is stock. [1] Since 1978, CEO pay at these firms is up 1,316% and typical worker pay is up 28%. [2] The count comes from the left-leaning Economic Policy Institute. A union federation's separate count comes out close to it. [3]",
+    "right": "Bigger companies make a good boss worth more. CEO pay rose sixfold from 1980 to 2003, and so did the market value of large firms. [4] These are also 350 people. Most of the top 1% are owners of mid-sized private businesses, doctors and lawyers.",
+    "left": "Pay tied to stock prices rewards luck and market swings as much as skill. People at the top have more say over their own pay than ordinary workers do. Boss pay is highest in the United States by a wide margin, even between companies of the same size. [5]",
+    "common": "CEO pay at the largest firms grew far faster than everyone else's. The argument is over whether the market set that price or the people being paid did.",
+    "sources": [
+      {
+        "label": "Economic Policy Institute: CEO pay in 2024",
+        "url": "https://www.epi.org/blog/ceo-pay-increased-in-2024-and-is-now-281-times-that-of-the-typical-worker-new-epi-landing-page-has-all-the-details/",
+        "lean": "left"
+      },
+      {
+        "label": "Economic Policy Institute: CEO pay in 2025",
+        "url": "https://www.epi.org/blog/ceo-pay-surged-in-2025-ceos-are-paid-325-times-as-much-as-the-typical-worker/",
+        "lean": "left"
+      },
+      {
+        "label": "AFL-CIO: executive pay",
+        "url": "https://aflcio.org/node/10790",
+        "lean": "left"
+      },
+      {
+        "label": "Gabaix and Landier: why has CEO pay increased so much?",
+        "url": "https://www.nber.org/papers/W12365",
+        "lean": "study"
+      },
+      {
+        "label": "GECN Group: global CEO pay, 2026",
+        "url": "https://corpgov.law.harvard.edu/2026/01/08/under-pressure-global-ceo-pay-tectonics/",
+        "lean": "trade"
+      }
+    ],
+    "waysTitle": "By year"
+  },
+  {
+    "slug": "europe-and-the-us",
+    "topic": "top",
+    "title": "Why is Europe more equal than the United States?",
+    "big": "11%",
+    "bigLabel": "of income before taxes went to Europe's top 1% in 2017. In the US it was 21%",
+    "answer": "Mostly because paychecks there are more equal before any tax is taken. Bigger benefits aren't the reason.",
+    "ways": [
+      {
+        "label": "France",
+        "value": 98,
+        "show": "98%",
+        "note": "Share of workers covered by a negotiated pay deal."
+      },
+      {
+        "label": "Germany",
+        "value": 54,
+        "show": "54%",
+        "note": "Share of workers covered by a negotiated pay deal."
+      },
+      {
+        "label": "Japan",
+        "value": 17,
+        "show": "17%",
+        "note": "Nearly as low as America's, yet the top's share rose far less there."
+      },
+      {
+        "label": "United States",
+        "value": 12,
+        "show": "12%",
+        "note": "Share of workers covered by a negotiated pay deal."
+      }
+    ],
+    "what": "From 1980 to 2017 the top 1%'s share before taxes went from 8% to 11% in Europe and from 11% to 21% in the United States. [1] Every rich country got computers and global trade, so those alone can't explain the difference. Here's the surprise in the same study: counting all taxes and public services, the US moves a bigger share of national income to low earners than any European country. [2] The difference is in pay before taxes.",
+    "right": "Europe splits a smaller pie more evenly. The typical American household earns more. [4] Average income also grew faster here, 1.4% a year against 1.1% in Europe. And the US already redistributes more to the poor.",
+    "left": "The rules for setting pay matter. Other rich countries kept the gap smaller without wrecking their economies, and in several of them most workers are covered by a pay deal negotiated for their whole industry. [3]",
+    "common": "Nobody has pinned down which rule does the work. Germany requires worker seats on company boards, and a study found they had no effect on wages. [5] Japan has a small gap without wide bargaining.",
+    "careful": "The Europe comparison comes from researchers in the same network as Piketty, one side of the measurement fight. The bargaining figures are secondhand copies of OECD tables from two different years.",
+    "sources": [
+      {
+        "label": "Blanchet, Chancel and Gethin: why is Europe more equal than the United States?",
+        "url": "https://econpapers.repec.org/RePEc:hal:psewpa:halshs-03022133",
+        "lean": "study"
+      },
+      {
+        "label": "Paris School of Economics summary",
+        "url": "https://www.parisschoolofeconomics.eu/publications-hal/why-is-europe-more-equal-than-the-united-states",
+        "lean": "study"
+      },
+      {
+        "label": "OECD: union membership and bargaining coverage",
+        "url": "https://www.oecd.org/en/publications/membership-of-unions-and-employers-organisations-and-bargaining-coverage_fe47107c-en/full-report.html",
+        "lean": "neutral"
+      },
+      {
+        "label": "OECD: household income, Society at a Glance 2024",
+        "url": "https://oecd.org/en/publications/society-at-a-glance-2024_918d8db3-en/full-report/component-12",
+        "lean": "neutral"
+      },
+      {
+        "label": "Jäger, Schoefer and Heining: worker seats on boards",
+        "url": "https://www.nber.org/papers/w26519",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "Workers covered by a negotiated pay deal"
+  },
+  {
+    "slug": "a-15-dollar-minimum-wage",
+    "topic": "policy",
+    "title": "Would a $15 minimum wage cost jobs?",
+    "big": "1.0M",
+    "bigLabel": "jobs lost in the CBO's middle estimate, with a range from about zero to 2.7 million",
+    "answer": "Probably some. The official estimate runs from about zero to 2.7 million jobs, alongside raises for 17 million workers. Each side tends to quote half of the same report.",
+    "what": "The Congressional Budget Office studied a $15 federal minimum in 2021. [1] Its average estimate was 1.4 million jobs lost and its middle estimate was 1.0 million. It also found 17 million workers would get a raise, 0.9 million people would leave poverty, and workers' total pay would rise by $333 billion over ten years, after subtracting pay lost with the jobs. The federal deficit would grow by $54 billion.",
+    "right": "The workers who lose jobs or hours are the least skilled, the same people the policy is meant to help. A review of the published US studies found a clear majority of estimates showed job losses, more so for teens and less-educated workers. [3] Seattle's rise to $13 cut hours in low-wage jobs by 6 to 7%. [4]",
+    "left": "Far more workers gain than lose. A study of 138 state increases from 1979 to 2016 found the number of low-wage jobs was about the same five years later. [2] A $12 federal minimum would also cut pay gaps by sex and race among the lowest-paid 15% of workers by 25 to 50%. [5]",
+    "common": "The higher the minimum sits compared with local wages, the bigger the risk to jobs. A national $15 is a much bigger step in a low-wage state than in a high-wage city.",
+    "careful": "One of the four authors of the 138-increases study works at the left-leaning Economic Policy Institute. EPI also disputes the Seattle study, saying the city's boom turned low-wage jobs into higher-wage ones.",
+    "sources": [
+      {
+        "label": "Congressional Budget Office: the budgetary effects of a $15 minimum wage, 2021",
+        "url": "https://www.cbo.gov/system/files/2021-02/56975-Minimum-Wage.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Cengiz, Dube, Lindner and Zipperer: 138 state increases",
+        "url": "https://www.nber.org/papers/w25434",
+        "lean": "study"
+      },
+      {
+        "label": "Neumark and Shirley: review of US studies",
+        "url": "https://www.nber.org/papers/w28388",
+        "lean": "study"
+      },
+      {
+        "label": "Jardim and others: Seattle",
+        "url": "https://www.nber.org/papers/W23532",
+        "lean": "study"
+      },
+      {
+        "label": "Blau, Kahn and others: minimum wages and group gaps (NBER 31725)",
+        "url": "https://www.nber.org/papers/w31725",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "the-benefit-cliff",
+    "topic": "policy",
+    "title": "Do people lose benefits when they get a raise?",
+    "big": "34%",
+    "bigLabel": "of a $2,000 raise goes to taxes and smaller benefits, for the typical household",
+    "answer": "They lose part of it. The typical household keeps about two-thirds of a raise. A real cliff, where a raise leaves you poorer, is rare.",
+    "ways": [
+      {
+        "label": "All US households",
+        "value": 34,
+        "show": "34%",
+        "note": "The share of a $2,000 raise lost to taxes and reduced benefits, for the middle household."
+      },
+      {
+        "label": "With children, just above the poverty line",
+        "value": 51,
+        "show": "51%",
+        "note": "This family keeps about half of a raise."
+      },
+      {
+        "label": "With children, on four programs at once",
+        "value": 63,
+        "show": "63%",
+        "note": "Food aid, tax credits, Medicaid and housing aid together. About 400,000 households."
+      }
+    ],
+    "what": "The Department of Health and Human Services worked out what happens to different households after a $2,000 raise. [1] About 0.6 million low-income households with children, 2.5% of them, would end up worse off. For very poor families the math runs the other way. Working more adds benefits, so they come out 22% ahead of the raise itself.",
+    "right": "Stacked benefits punish work. Senate Budget Committee Republicans and the think tank FREOPP say people leaving welfare face the highest effective tax rates in the country. Not everyone on the right agrees. The Foundation for Government Accountability says few people sit near the edge.",
+    "left": "The typical poor worker loses a modest share of a raise, and benefits cut poverty. The Center on Budget and Policy Priorities takes this line, and the CBO confirms that taxes and benefits narrow the income gap.",
+    "common": "Nobody defends a system where a raise makes a family poorer. The hard part is the trade-off. Benefits can be generous, phase out slowly, or be cheap, and a program gets two of the three.",
+    "careful": "Whether benefits tied to work pull more people into jobs is disputed too. One study found each $1,000 increase in the Earned Income Tax Credit raised employment about 3 points among unmarried mothers with less schooling. [2] Another found only the 1993 expansion shows a clear jump, and it overlapped with welfare reform and a strong economy. [3]",
+    "sources": [
+      {
+        "label": "Health and Human Services: marginal tax rates brief, 2019",
+        "url": "https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Schanzenbach and Strain: the EITC and employment",
+        "url": "https://www.nber.org/system/files/working_papers/w28041/w28041.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Kleven: the EITC and the extensive margin",
+        "url": "https://www.nber.org/papers/w26405",
+        "lean": "study"
+      }
+    ],
+    "waysTitle": "By household"
+  },
+  {
+    "slug": "billionaire-campaign-money",
+    "topic": "power",
+    "title": "How much campaign money comes from billionaires?",
+    "big": "19%",
+    "bigLabel": "of all money given in the 2024 federal elections came from billionaires",
+    "answer": "About a fifth of it in 2024. Before 2010 it was about 0.3%.",
+    "what": "About 300 billionaires and their families gave more than $3 billion in the 2024 federal elections. [1] The change dates to 2010, when the Supreme Court's Citizens United ruling allowed unlimited spending by outside groups. One donor, Elon Musk, spent more than $290 million in 2024, a record. [2]",
+    "right": "Giving money to back a cause is speech, and both parties take it. George Soros and Michael Bloomberg are among the largest Democratic donors. [3] Whether the money changes what becomes law is contested by political scientists. [5]",
+    "left": "A widely cited study found economic elites and business groups had substantial influence on what became law, and average citizens had “little or no independent influence.” [4] In 2024 billionaire money ran about five to one toward Republicans.",
+    "common": "Both parties take the money, and nearly all of it is legal.",
+    "careful": "“Bribes” is the wrong word in most cases. A bribe is a payment in exchange for an official act, and it's a crime. Giving to a super PAC is legal. The accurate words are access and influence. The 19% figure comes from a New York Times analysis that I read through other outlets' reports of it.",
+    "sources": [
+      {
+        "label": "Common Dreams, reporting a New York Times analysis",
+        "url": "https://www.commondreams.org/news/billionaire-political-donations-2024",
+        "lean": "left"
+      },
+      {
+        "label": "CBS News: billionaires and dark money",
+        "url": "https://www.cbsnews.com/news/billionaires-dark-money-fuel-questions-ahead-of-2026-midterms/",
+        "lean": "news"
+      },
+      {
+        "label": "Al Jazeera: the biggest donors",
+        "url": "https://aljazeera.com/news/2026/10/27/tracking-the-money-the-biggest-donors-in-the-2026-us-midterm-elections",
+        "lean": "news"
+      },
+      {
+        "label": "Gilens and Page: testing theories of American politics",
+        "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/testing-theories-of-american-politics-elites-interest-groups-and-average-citizens/62327F513959D0A304D4893B382B992B",
+        "lean": "study"
+      },
+      {
+        "label": "Bashir: a challenge to Gilens and Page",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/2053168015608896",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "private-equity-buyouts",
+    "topic": "power",
+    "title": "Do private equity buyouts wreck companies?",
+    "big": "20%",
+    "bigLabel": "of companies in debt-funded buyouts went bankrupt within ten years. For similar companies it was 2%",
+    "answer": "They go bankrupt far more often. They also get more productive on average, and some buyouts add jobs.",
+    "what": "A private equity firm buys a company mostly with borrowed money, and the company itself has to repay the loan. Of 484 public companies bought this way, about 20% went bankrupt within ten years, against 2% of similar companies. [1] Toys “R” Us is the usual example. Its buyers put in about $1.3 billion in 2005 and borrowed the rest of the $6.6 billion price. The company carried more than $5 billion of debt until it closed in 2018, and about 33,000 people lost their jobs. [2]",
+    "right": "Buyouts make companies more productive, by 8% on average. When the company bought was already privately owned, employment went up 13%. [3] The Toys “R” Us owners lost their own $1.3 billion too. And private equity's companies were 6% of all US bankruptcy filings in the first half of 2026. [4]",
+    "left": "When private equity buys a public company, employment falls 13% over two years. [3] The owners collect fees along the way, so they risk little while workers risk their jobs. One study found private equity ownership of nursing homes raised patient deaths by 11%, which the industry disputes. [5]",
+    "common": "The pattern is in the incentives. Fees and borrowed money mean the buyer can come out ahead even when the company fails.",
+    "careful": "“They ruin companies on purpose” is hard to prove. And this is private equity. Venture capital is a different business that funds young startups without loading them with debt. The bankruptcy study's figures were checked against the authors' wording as quoted elsewhere, not the paper itself.",
+    "sources": [
+      {
+        "label": "Ayash and Rastad, summarized in testimony to the Maryland legislature",
+        "url": "https://mgaleg.maryland.gov/cmte_testimony/2023/fin/16ziIqwJPfwxxL_UBVpMvsOhZCygHDkg3.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Marketplace: Toys “R” Us and its debt",
+        "url": "https://www.marketplace.org/story/2018/03/14/toys-r-us-and-how-retail-downturn-story-about-debt",
+        "lean": "news"
+      },
+      {
+        "label": "Davis, Haltiwanger and others: the economic effects of buyouts",
+        "url": "https://www.nber.org/digest/feb20/economic-effects-private-equity-buyouts",
+        "lean": "study"
+      },
+      {
+        "label": "S&P Global: portfolio company bankruptcies, first half of 2026",
+        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/8/us-portfolio-company-bankruptcies-terminated-pe-transactions-fall-in-h1-2026-104254933",
+        "lean": "trade"
+      },
+      {
+        "label": "Gupta, Howell and others: private equity and nursing homes",
+        "url": "https://www.nber.org/system/files/working_papers/w28474/w28474.pdf",
+        "lean": "study"
+      }
+    ]
+  }
+]

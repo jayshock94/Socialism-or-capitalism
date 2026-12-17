@@ -1,0 +1,30 @@
+---
+// Who Gets What? pages. The shared frame is in Shell.astro.
+import Shell from './Shell.astro';
+import site from '../data/wage/site.json';
+import { wurl } from '../lib/wage.js';
+
+const { title, description } = Astro.props;
+const shell = {
+  name: site.name,
+  tagline: site.tagline,
+  home: wurl('/'),
+  og: '/og-who-gets-what.png',
+  ogAlt: 'Who Gets What? One hundred squares showing how a number changes with the way you count it.',
+  icon: '/favicon-who-gets-what.svg',
+  nav: [
+    [wurl('/numbers/'), 'Numbers'],
+    [wurl('/causes/'), 'Causes'],
+    [wurl('/sides/'), 'Sides'],
+    [wurl('/claims/'), 'Claims'],
+  ],
+  footNote: `Pay gaps in America, with the reading each side gives the same numbers. I don't pick a winner. Last updated ${site.updated}.`,
+  footLinks: [
+    [wurl('/play/'), 'Guess the number'],
+    [wurl('/how-i-decide/'), 'How I decide'],
+    [wurl('/sources/'), 'Sources'],
+    [site.issues, 'Report a mistake'],
+  ],
+};
+---
+<Shell title={title} description={description} site={shell}><slot /></Shell>

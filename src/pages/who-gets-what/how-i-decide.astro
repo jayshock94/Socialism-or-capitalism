@@ -1,0 +1,60 @@
+---
+import Wage from '../../layouts/Wage.astro';
+import Wrong from '../../components/wage/Wrong.astro';
+import site from '../../data/wage/site.json';
+import { SIDES, wurl } from '../../lib/wage.js';
+const rules = [
+  ['Every number gets both readings.', 'Each number page gives the right-leaning reading and the left-leaning reading at the same length, then says where both agree. If I could only find one side\'s reading, the number doesn\'t go in.'],
+  ['I say who is counting.', 'A think tank with a lean gets labeled left-leaning or right-leaning the first time it shows up on a page. Government records and academic papers are labeled too.'],
+  ['I say how it\'s counted.', 'Typical or average, before taxes or after, this year or 2010. Most of the arguments on this site come down to those choices.'],
+  ['No party colors.', 'Nothing here is red or blue. A right-leaning reading gets a brown dot, a left-leaning reading gets a teal ring, and common ground gets a slate square.'],
+  ['The one-sided pages are labeled.', 'Two pages argue a single side on purpose, one from each direction. They say so at the top, they are built the same way, and each point carries its best reply.'],
+  ['I don\'t say who\'s right.', 'Some of this turns on values, like whether a gap that comes from family roles is a problem. No number settles that, so I don\'t pretend one does.'],
+];
+const limits = [
+  'I read most academic papers at the abstract or summary level, not the full paper.',
+  'The share of the pay gap nobody can explain comes from 2010 data, taken from the author\'s lecture slides. I didn\'t find a newer full estimate.',
+  'The two academic counts of the top 1% come from a Brookings summary of both.',
+  'The Europe comparison comes from researchers on one side of the measurement fight. The pay-deal coverage figures are secondhand copies of OECD tables from two different years.',
+  'The tax rates by income group are CBO data as charted by the Economic Policy Institute, not CBO\'s own file.',
+  'The 2.0 to 2.4 million trade figure is the authors\' central estimate. A Cato Institute post reports one author later called about 2 million an upper bound, and I didn\'t check that interview.',
+  'The billionaire donation figures come from a New York Times analysis that I read through other outlets\' reports of it.',
+  'The private equity bankruptcy figures were matched against the authors\' wording as quoted elsewhere, not the paper itself.',
+  'The test of the 1971 gold claim is my own reasoning from the cross-country numbers. It isn\'t a published study.',
+  'Some figures are recent and will move: the wealth shares are from 2025 and 2026, and the home buyer figures are from the 2026 Realtors survey.',
+];
+---
+<Wage title="How I decide" description="The rules this site follows: both readings for every number, sources labeled by lean, no party colors, and a plain list of what I couldn't verify.">
+  <section class="band">
+    <div class="wrap narrow">
+      <h1>How I decide</h1>
+      <p class="lede">I'm not taking a side on this. I wanted to see what's causing the gaps, where the money goes, and <mark>what the best debaters on both sides would say.</mark> These are the rules I held the site to.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow">
+      <h2>The rules</h2>
+      <ol class="rules">
+        {rules.map(([h, t]) => <li><b>{h}</b> {t}</li>)}
+      </ol>
+      <p class="pills" style="margin-top:var(--space-5)">
+        <span class={`chip ${SIDES.right.chip}`}>{SIDES.right.name}</span>
+        <span class={`chip ${SIDES.left.chip}`}>{SIDES.left.name}</span>
+        <span class={`chip ${SIDES.common.chip}`}>{SIDES.common.name}</span>
+      </p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow">
+      <h2>What I couldn't check</h2>
+      <p>Every link on the site was opened or came back in a search while I was researching. That isn't the same as reading every paper end to end. Here's where the checking stops.</p>
+      <ul class="rules">
+        {limits.map((t) => <li>{t}</li>)}
+      </ul>
+      <h2 style="margin-top:var(--space-10)">What I left out</h2>
+      <p>My research also covered Theodore Roosevelt's trust-busting, the founding of BlackRock, the Powell memo, and how many very wealthy people hold office in the current administration. None of those is a proven cause of the pay gap, and the last one changes with every appointment, so they aren't here yet.</p>
+      <p style="margin-top:var(--space-6)"><a class="btn" href={wurl('/sources/')}>See every source</a></p>
+      <p class="note" style="margin-top:var(--space-4)">Last updated {site.updated}. <a href={site.issues} rel="noopener">Spot something wrong? Tell me.</a></p>
+    </div>
+  </section>
+</Wage>

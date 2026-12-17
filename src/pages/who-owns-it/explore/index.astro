@@ -1,8 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Wrong from '../../components/Wrong.astro';
-import examples from '../../data/examples.json';
-import { CATS, dot, chipLabel, url } from '../../lib/site.js';
+import Base from '../../../layouts/Base.astro';
+import Wrong from '../../../components/Wrong.astro';
+import examples from '../../../data/examples.json';
+import { CATS, dot, chipLabel, url } from '../../../lib/site.js';
 const list = [...examples].sort((a, b) => a.pos - b.pos);
 ---
 <Base title="Explore the US: is it socialism or capitalism?" description={`${examples.length} American examples sorted by who owns them and who pays, from Walmart and Medicare to the Post Office and the VA.`}>

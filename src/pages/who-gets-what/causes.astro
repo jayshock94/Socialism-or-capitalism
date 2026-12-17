@@ -1,0 +1,100 @@
+---
+import Wage from '../../layouts/Wage.astro';
+import Wrong from '../../components/wage/Wrong.astro';
+import Reads from '../../components/wage/Reads.astro';
+import causes from '../../data/wage/causes.json';
+import { wurl } from '../../lib/wage.js';
+const a = (label, url) => `<a class="cite" href="${url}" rel="noopener">[${label}]</a>`;
+---
+<Wage title="What changed after 1979" description="Pay began spreading apart around 1979. Five causes get most of the blame: skills, tax cuts, unions, the minimum wage and trade. Here is the evidence and the objection for each.">
+  <section class="band">
+    <div class="wrap">
+      <h1>What changed after 1979</h1>
+      <p class="lede">Pay began spreading apart around 1979 to 1981, and no single cause explains it. <mark>The best-supported cause for most workers is the growing pay advantage of a college degree.</mark> What drove the rise at the very top is the part people still fight over.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      <div>
+        <h2>Why the starting line is 1979</h2>
+        <p>Partly because that's where the records start. The Congressional Budget Office's income series begins in 1979, and it happens to sit just before a run of big changes. <span set:html={a('CBO', 'https://www.cbo.gov/publication/61911')} /></p>
+        <p>Researchers pick slightly different years. The Economic Policy Institute dates the split between pay and output to 1973 or 1979. Three well-known labor economists date the surge in the college pay advantage to 1980. Whatever year you start from shapes the story you end up telling.</p>
+        <p class="note">I couldn't find a source that says why CBO chose 1979.</p>
+      </div>
+      <div>
+        <h2>Seven things that happened</h2>
+        <ol class="tl plainline">
+          {causes.timeline.map((t) => (
+            <li><span class="yr">{t.when}</span><h3>{t.what}</h3><p>{t.detail} <a class="cite" href={t.url} rel="noopener">[{t.src}]</a></p></li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>The five suspects</h2>
+      <p>Each one has real evidence behind it and a real objection against it. They landed within a few years of each other, which is why they're hard to pull apart.</p>
+      <ul class="suspects">
+        {causes.suspects.map((s, i) => (
+          <li class="def">
+            <p class="kick">Suspect {i + 1}</p>
+            <h3>{s.name}</h3>
+            <p class="meter"><b>{s.shareLabel}</b>{s.share && <span class="ways__bar" aria-hidden="true"><i style={`width:${s.share}%`}></i></span>}</p>
+            <h4>The evidence</h4>
+            <p>{s.evidence}</p>
+            <h4>The objection</h4>
+            <p>{s.objection}</p>
+            <p class="note">Sources: {s.sources.map((x, j) => (<>{j > 0 && ', '}<a href={x.url} rel="noopener">{x.label}</a></>))}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      <div>
+        <h2>The clue from other countries</h2>
+        <p>The top 1%'s share rose sharply in the United States and other English-speaking countries, and much less in Japan, France and Germany. Every rich country got computers and global trade. If those alone drove the rise at the top, it should show up everywhere. <span set:html={a('Alvaredo, Atkinson, Piketty and Saez', 'https://www.nber.org/papers/W19075')} /></p>
+        <p>The authors read that as national choices making the difference, mainly tax policy and how pay gets bargained. The objection is that countries which cut top tax rates also changed how income gets reported, the way the US did in 1986.</p>
+        <p><a href={wurl('/numbers/europe-and-the-us/')}>More on Europe and the US</a></p>
+      </div>
+      <div>
+        <h2>Who the top 1% are</h2>
+        <p>Mostly working owners of private businesses and highly paid professionals. Tax records linking 11 million firms to their owners show the typical top earner owns a company with about $20 million in sales and 100 employees, like an auto dealership or a beverage distributor. <span set:html={a('Smith, Yagan, Zidar and Zwick', 'https://www.nber.org/papers/w25442')} /></p>
+        <p>The lower part of the top 1% earned between $390,000 and $1.6 million and included physicians, dentists and lawyers. <span set:html={a('Princeton summary', 'https://spia.princeton.edu/news/working-rich-prevail-among-todays-top-earners')} /></p>
+        <p><a href={wurl('/numbers/the-top-1-percent-income/')}>More on the top 1%'s share</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Two tax laws that get treated as one</h2>
+      <p>The 1981 law drew a rush of special-interest tax breaks and cut the top 1%'s tax bill sharply. The 1986 law beat the lobbyists, and the top 1% ended up paying a larger share of their income. This table is all federal taxes combined, as a share of income.</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>Year</th><th>Top 1% paid</th><th>Lowest fifth paid</th><th>What had just happened</th></tr></thead>
+          <tbody>{causes.laws.map((r) => <tr><td>{r.year}</td><td>{r.top}</td><td>{r.low}</td><td>{r.note}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="note">CBO data as charted by the left-leaning <a href="https://www.epi.org/?p=150227" rel="noopener">Economic Policy Institute</a>. I used 1985 and 1988 because the 1986 figure may be skewed by investors selling before a tax on gains went up.</p>
+      <div class="two" style="margin-top:var(--space-6)">
+        <div>
+          <h3>1981</h3>
+          <p>A Democratic-led House chose the Reagan-backed version 238 to 195. <span set:html={a('Voteview', 'https://voteview.com/rollcall/RH0970166')} /> Reagan's own budget director, David Stockman, later said of the lobbying: “The hogs were really feeding.” <span set:html={a('Time, 1981', 'https://content.time.com/time/magazine/article/0,9171,949221,00.html')} /> <span set:html={a('The Nation', 'https://www.thenation.com/?p=78713')} /> The right-leaning Washington Examiner calls the feeding frenzy a myth and says the final cost matched Reagan's original plan. <span set:html={a('Washington Examiner', 'https://www.washingtonexaminer.com/?p=465298')} /></p>
+        </div>
+        <div>
+          <h3>1986</h3>
+          <p>The Senate passed its version 97 to 3, and the final bill passed the House 292 to 136 with majorities of both parties. <span set:html={a('Associated Press', 'https://www.ksl.com/article/46211420/then-and-now-why-1986-tax-bill-was-everything-2017s-isnt')} /> Corporate lobbyists tried to kill it. Company taxes rose, and several million low earners came off the income tax rolls. <span set:html={a('Tax Foundation', 'https://taxfoundation.org/blog/back-future-lessons-tax-reform-act-1986/')} /></p>
+        </div>
+      </div>
+      <Reads
+        right="1986 shows that lower rates with fewer loopholes aren't a giveaway. The top paid more afterward."
+        left="1981 shows organized money writing tax law, and the man who ran the budget said so."
+        common="Treating both laws as one thing hides half the story either way."
+      />
+      <p style="margin-top:var(--space-6)"><a class="btn" href={wurl('/sides/')}>See what each side argues</a></p>
+      <Wrong />
+    </div>
+  </section>
+</Wage>

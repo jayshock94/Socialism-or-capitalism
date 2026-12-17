@@ -1,0 +1,78 @@
+---
+import Wage from '../../../layouts/Wage.astro';
+import Wrong from '../../../components/wage/Wrong.astro';
+import sides from '../../../data/wage/sides.json';
+import { SIDES, wurl, bord } from '../../../lib/wage.js';
+---
+<Wage title="What each side argues" description="The right says the economy changed. The left says the rules changed. The strongest version of each case, where each is exposed, and the four things they really disagree about.">
+  <section class="band">
+    <div class="wrap">
+      <h1>What each side argues</h1>
+      <p class="lede">The right-leaning story is that the economy changed. The left-leaning story is that the rules changed. <mark>A good debater on either side concedes the other side's best facts and argues over what they mean.</mark> Here's each case at full strength, with its weak spots.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      {sides.stories.map((s) => (
+        <div class="def">
+          <span class={`chip ${SIDES[s.side].chip}`}>{s.side === 'right' ? 'Right-leaning story' : 'Left-leaning story'}</span>
+          <h2 style="margin-top:var(--space-3)">{s.name}</h2>
+          <ol class="plain">{s.points.map((p) => <li>{p}</li>)}</ol>
+          <h3>Where it's exposed</h3>
+          <ul class="plain dots">{s.exposed.map((p) => <li>{p}</li>)}</ul>
+        </div>
+      ))}
+    </div>
+    <div class="wrap" style="margin-top:var(--space-6)">
+      <div class="read both">
+        <span class={`chip ${SIDES.common.chip}`}>{SIDES.common.name}</span>
+        <p>The pay gap between college and non-college workers widened sharply after 1980. More than one cause is at work, and the fight is over how much blame each one gets. The bottom, the middle and the very top each have a different story.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Each case, argued in full</h2>
+      <p>These two pages each argue one side on purpose. They're the same length, and each point comes with its best reply.</p>
+      <ul class="grid">
+        {sides.cases.map((c) => (
+          <li><a class="card" href={wurl(`/sides/${c.slug}/`)}><h3>{c.title}</h3><p>{c.findings.length} findings, the replies to each, and the claims that side should drop.</p><span class={`chip ${SIDES[c.side].chip}`}>{c.side === 'right' ? 'Argued from the right' : 'Argued from the left'}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      <div>
+        <h2>The four real disagreements</h2>
+        <p>Once both sides accept the same numbers, this is what's left.</p>
+        <ol class="rules">
+          {sides.disagreements.map(([h, t]) => <li><b>{h}.</b> {t}</li>)}
+        </ol>
+      </div>
+      <div>
+        <h2>Questions that get past the labels</h2>
+        <p>They come in pairs, one that presses each side. Asking both keeps a conversation on evidence.</p>
+        <ul class="says">
+          {sides.questions.map(([h, q1, q2]) => (<li><b>{h}</b>“{q1}”<br />“{q2}”</li>))}
+        </ul>
+        <p class="note">Not sure what the two words mean? <a href={bord('/who-owns-it/')}>Who Owns It?</a> covers socialism and capitalism.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Settled, and still disputed</h2>
+      <p>The size of the gaps and their main measurable causes are settled. How much is discrimination, and what policy would do, are not.</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>Claim</th><th>Status</th><th>Note</th></tr></thead>
+          <tbody>
+            {sides.settled.map(([c, s, n]) => <tr><td>{c}</td><td><span class={`chip ${s === 'Settled' ? 'ok' : 'wait'}`}>{s}</span></td><td>{n}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <Wrong />
+    </div>
+  </section>
+</Wage>

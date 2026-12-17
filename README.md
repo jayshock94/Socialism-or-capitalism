@@ -1,6 +1,13 @@
-# Who Owns It?
+# Jay's Bord
 
-A small website that explains socialism and capitalism with one question: who owns the businesses, and who pays? It sorts real examples (the Post Office, Medicare, Amazon, Denmark, China) by that question, and it doesn't take a side on which system is better.
+The site at [jaysbord.com](https://jaysbord.com). The front page is a dashboard of cards, and each card opens its own small site:
+
+| Card | Address | What it is |
+| --- | --- | --- |
+| Who Owns It? | `/who-owns-it/` | Socialism and capitalism, explained by one question: who owns the businesses, and who pays? |
+| Who Gets What? | `/who-gets-what/` | Pay gaps in America, with how each number is counted and how the right and the left each read it. |
+
+Neither site takes a side.
 
 No database, no logins, no server. It's a folder of pages built from a few data files.
 
@@ -27,7 +34,12 @@ Open the address it prints (usually http://localhost:4321). To make the finished
 | Extra general sources for the Sources page | `src/data/sources.json` |
 | Site name, "Last updated" date, the "Spot something wrong?" link | `src/data/site.json` |
 | Look and feel | The site uses Deed, Jay's copy of the Jolt design system made for this site (a Claude design system artifact). `src/styles/deed-tokens.css` and `src/styles/deed-components.css` come from Deed and shouldn't be edited here: change Deed, then copy them over. The site's own pieces are in `src/styles/global.css`, using Deed tokens only. Fonts and icons are in `public/deed/`. |
-| Page layouts | `src/pages/` |
+| Who Owns It? pages | `src/pages/who-owns-it/` |
+| Who Gets What? pages | `src/pages/who-gets-what/` |
+| Who Gets What? content (numbers, claims, causes, sides, game) | `src/data/wage/` |
+| The dashboard | `src/pages/index.astro` |
+| The frame every page shares (header, footer, theme switch) | `src/layouts/Shell.astro` |
+| Old links from before the dashboard | `vercel.json` sends `/learn/`, `/explore/` and the rest to `/who-owns-it/...` |
 
 ## Add or edit an example
 
@@ -72,3 +84,9 @@ Every page links to a GitHub issue form (`.github/ISSUE_TEMPLATE/correction.md`)
 ## The share picture
 
 `public/og.png` is the image that shows up when someone shares a link, and `public/favicon.svg` is the tab icon. To remake both, run `python3 scripts/make-og.py` (needs Python with `pip install pillow fonttools brotli`).
+
+## Add another card to the dashboard
+
+1. Make a folder for it in `src/pages/`, like `src/pages/my-topic/`, with an `index.astro` inside.
+2. Give it a layout like `src/layouts/Wage.astro`: its name, its four nav links and its footer links.
+3. Add a card for it in `src/pages/index.astro`, and a link in `src/lib/bord.js`.

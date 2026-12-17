@@ -1,0 +1,33 @@
+---
+import Wage from '../../../layouts/Wage.astro';
+import Wrong from '../../../components/wage/Wrong.astro';
+import claims from '../../../data/wage/claims.json';
+import { wurl } from '../../../lib/wage.js';
+const cols = [
+  ['left', 'Heard on the left'],
+  ['right', 'Heard on the right'],
+];
+---
+<Wage title="Claims that don't quite hold up" description="Six things you hear on the left and six on the right about pay and inequality. What the numbers show, the best case for each claim, and where it has a point.">
+  <section class="band">
+    <div class="wrap">
+      <h1>Claims that don't quite hold up</h1>
+      <p class="lede">Six from each side. Each one starts from something real and takes it further than the numbers go. Every page covers what people say, what the numbers show, the best case for saying it anyway, and where the claim has a point.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap two">
+      {cols.map(([side, h]) => (
+        <div>
+          <h2>{h}</h2>
+          <ul class="grid" style="grid-template-columns:minmax(0,1fr)">
+            {claims.filter((m) => m.side === side).map((m) => (
+              <li><a class="card" href={wurl(`/claims/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">What the numbers show</span></a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <div class="wrap" style="margin-top:20px"><Wrong /></div>
+  </section>
+</Wage>

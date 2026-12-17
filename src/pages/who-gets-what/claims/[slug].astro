@@ -1,0 +1,40 @@
+---
+import Wage from '../../../layouts/Wage.astro';
+import Sources from '../../../components/Sources.astro';
+import Wrong from '../../../components/wage/Wrong.astro';
+import claims from '../../../data/wage/claims.json';
+import { rich, plain, wurl as url } from '../../../lib/wage.js';
+export function getStaticPaths() {
+  return claims.map((m, i) => ({ params: { slug: m.slug }, props: { m, prev: claims[i - 1], next: claims[i + 1] } }));
+}
+const { m, prev, next } = Astro.props;
+const who = m.side === 'right' ? 'Heard on the right' : 'Heard on the left';
+const parts = [['What people say', m.say], ['What the numbers show', m.is], ['The best case for saying it', m.best], ['Where they have a point', m.point]];
+// The page's one highlight: the first sentence of "What it is".
+const lead = plain(m.is).split(/(?<=\.)\s/)[0];
+---
+<Wage title={plain(m.claim).replace(/[“”]/g, '') + '? A fair look'} description={plain(m.is)}>
+  <section class="band">
+    <div class="wrap">
+      <p class="crumb"><a href={url('/claims/')}>← All claims</a></p>
+      <h1>{m.claim}</h1>
+      <span class="chip">{who}</span>
+      <p class="answer"><mark>{lead}</mark></p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap art">
+      <div>
+        {parts.map(([h, t]) => (<><h2>{h}</h2><p set:html={rich(t, m.sources)} /></>))}
+      </div>
+      <aside class="side">
+        <Sources sources={m.sources} />
+        <Wrong />
+      </aside>
+    </div>
+    <div class="wrap pager">
+      {prev ? <a class="btn ghost" href={url(`/claims/${prev.slug}/`)}>← Previous</a> : <span></span>}
+      {next ? <a class="btn ghost" href={url(`/claims/${next.slug}/`)}>Next →</a> : <span></span>}
+    </div>
+  </section>
+</Wage>

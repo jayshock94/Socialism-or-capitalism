@@ -1,0 +1,21 @@
+---
+// The same number, read two ways, and the part both sides accept.
+import { SIDES, rich } from '../../lib/wage.js';
+const { right, left, common, sources = [] } = Astro.props;
+---
+<div class="reads">
+  <div class="read">
+    <span class={`chip ${SIDES.right.chip}`}>{SIDES.right.name}</span>
+    <p set:html={rich(right, sources)} />
+  </div>
+  <div class="read">
+    <span class={`chip ${SIDES.left.chip}`}>{SIDES.left.name}</span>
+    <p set:html={rich(left, sources)} />
+  </div>
+  {common && (
+    <div class="read both">
+      <span class={`chip ${SIDES.common.chip}`}>{SIDES.common.name}</span>
+      <p set:html={rich(common, sources)} />
+    </div>
+  )}
+</div>

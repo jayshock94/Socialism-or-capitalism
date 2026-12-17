@@ -1,0 +1,24 @@
+---
+// A plain bar for each way of counting. Bars are out of 100 unless a way gives its own max.
+const { ways, title = 'Count it another way' } = Astro.props;
+---
+<div class="ways">
+  <h2>{title}</h2>
+  <ul>
+    {ways.map((w) => {
+      const max = w.max || 100;
+      const pct = Math.max(1, Math.min(100, (w.value / max) * 100));
+      const from = w.from != null ? Math.min(100, (w.from / max) * 100) : null;
+      return (
+        <li>
+          <div class="ways__top"><span>{w.label}</span><b>{w.show}</b></div>
+          <div class="ways__bar" aria-hidden="true">
+            <i style={`width:${pct}%`}></i>
+            {from != null && <i class="was" style={`width:${from}%`}></i>}
+          </div>
+          {w.note && <p class="note">{w.note}</p>}
+        </li>
+      );
+    })}
+  </ul>
+</div>

@@ -1,0 +1,39 @@
+---
+import Wage from '../../layouts/Wage.astro';
+import Wrong from '../../components/wage/Wrong.astro';
+import numbers from '../../data/wage/numbers.json';
+import claims from '../../data/wage/claims.json';
+import causes from '../../data/wage/causes.json';
+import sides from '../../data/wage/sides.json';
+import { LEANS, wurl } from '../../lib/wage.js';
+// Every source on the site, once each, grouped by who is speaking.
+const seen = new Map();
+const add = (s, lean) => { if (!seen.has(s.url)) seen.set(s.url, { ...s, lean: s.lean || lean }); };
+numbers.forEach((n) => n.sources.forEach((s) => add(s)));
+claims.forEach((c) => c.sources.forEach((s) => add(s)));
+causes.suspects.forEach((x) => x.sources.forEach((s) => add(s, 'study')));
+causes.timeline.forEach((t) => add({ label: `${t.src}: ${t.what.toLowerCase()}`, url: t.url }, 'gov'));
+sides.cases.forEach((c) => c.findings.forEach((f) => f.src && add(f.src, 'study')));
+const all = [...seen.values()];
+const groups = Object.entries(LEANS).map(([k, name]) => [name, all.filter((s) => s.lean === k).sort((a, b) => a.label.localeCompare(b.label))]).filter(([, l]) => l.length);
+---
+<Wage title="Sources" description={`All ${all.length} sources behind Who Gets What?, grouped by who is speaking: government records, academic research, and think tanks on the left and the right.`}>
+  <section class="band">
+    <div class="wrap narrow">
+      <h1>Sources</h1>
+      <p class="lede">{all.length} sources, grouped by who's speaking. <mark>Government records and academic papers carry most of the weight.</mark> Think tanks with a lean are labeled, and there are some from each direction.</p>
+      <p class="note">What I couldn't verify is listed on <a href={wurl('/how-i-decide/')}>How I decide</a>.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow">
+      {groups.map(([name, list]) => (
+        <section class="srcs" style="margin-bottom:var(--space-8)">
+          <h2>{name} ({list.length})</h2>
+          <ul>{list.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a></li>)}</ul>
+        </section>
+      ))}
+      <Wrong />
+    </div>
+  </section>
+</Wage>

@@ -1,0 +1,54 @@
+---
+import Wage from '../../layouts/Wage.astro';
+import CountTool from '../../components/wage/CountTool.astro';
+import Wrong from '../../components/wage/Wrong.astro';
+import numbers from '../../data/wage/numbers.json';
+import claims from '../../data/wage/claims.json';
+import sides from '../../data/wage/sides.json';
+import { wurl } from '../../lib/wage.js';
+const doors = [
+  ['/numbers/', 'Numbers', `${numbers.length} numbers people throw around, with how each one is counted and what each side makes of it.`, 'Browse the numbers'],
+  ['/causes/', 'Causes', 'What changed after 1979, the five usual suspects, and what the evidence says about each.', 'See the suspects'],
+  ['/sides/', 'Sides', 'The strongest case each side can make, and where each one is exposed.', 'Read both cases'],
+  ['/claims/', 'Claims', `${claims.length / 2} things you hear on the left and ${claims.length / 2} on the right that don't quite hold up.`, 'Check the claims'],
+  ['/play/', 'Play', 'Guess the number before you see it. Most people are off by a lot on wealth.', 'Guess the numbers'],
+];
+const settled = sides.settled.filter((r) => r[1] === 'Settled').slice(0, 5);
+const open = sides.settled.filter((r) => r[1] === 'Disputed').slice(0, 5);
+---
+<Wage description="Women earn 84 cents on the dollar, or 92. The top 1% doubled its share, or barely moved. See how each number is counted and what the right and the left each make of it.">
+  <section class="band">
+    <div class="wrap">
+      <h1 class="jt-display-xl">Who gets what? It depends how you count.</h1>
+      <p class="lede">Women earn 84 cents for every dollar men earn. Or 82. Or 92. All three are real numbers from real records, and each one answers a slightly different question. <mark>A lot of the fighting over pay in America starts with two sides quoting different counts of the same thing.</mark> Pick a question, then switch the count and watch the squares change.</p>
+      <CountTool />
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Where to go from here</h2>
+      <ul class="grid">
+        {doors.map(([p, t, d, go]) => (
+          <li><a class="card" href={wurl(p)}><h3>{t}</h3><p>{d}</p><span class="go">{go}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="band tight">
+    <div class="wrap two">
+      <div>
+        <h2>Summary</h2>
+        <p>Three different gaps get lumped together: the gap between men and women, the gap between racial groups, and the gap between the top and everyone else. Each has its own causes. Arguments go sideways when one explanation gets stretched over all three.</p>
+        <p>I built this from research I did to understand it for myself. Every number links to where it came from, and I say so where I couldn't check something. <a href={wurl('/how-i-decide/')}>Here's how I decide what goes in.</a></p>
+        <Wrong />
+      </div>
+      <div class="def">
+        <h3>Settled</h3>
+        <ul class="ticks">{settled.map((r) => <li>{r[0]}.</li>)}</ul>
+        <h3 style="margin-top:var(--space-5)">Still disputed</h3>
+        <ul class="ticks open">{open.map((r) => <li>{r[0]}.</li>)}</ul>
+        <p style="margin:var(--space-4) 0 0"><a href={wurl('/sides/')}>The full list is on the Sides page.</a></p>
+      </div>
+    </div>
+  </section>
+</Wage>

@@ -1,4 +1,4 @@
-"""Makes public/og.png (the picture shown when the site is shared) and public/favicon.svg,
+"""Makes the share pictures (public/og*.png) and the favicons (public/favicon*.svg) for Jay's Bord and its projects,
 in the Deed design system: slate, the category colours, Atkinson Hyperlegible Next, and the marked wordmark.
 Run:  python3 scripts/make-og.py   (needs: pip install pillow fonttools brotli)"""
 from io import BytesIO
@@ -66,9 +66,51 @@ d.text((x1 - d.textlength("Public", font=f), 515), "Public", font=f, fill=PUB_TE
 
 im.save(root / "public/og.png")
 
+
+def card(name, line1, line2, out):
+    """A share picture for the other two front pages: marked wordmark, two-line headline, room for a drawing."""
+    im2 = Image.new("RGB", (1200, 630), PAGE)
+    d2 = ImageDraw.Draw(im2)
+    d2.rounded_rectangle((50, 50, 1150, 580), 12, fill=SURFACE, outline=LINE, width=2)
+    w2 = d2.textlength(name, font=wm)
+    d2.rounded_rectangle((90, 92, 90 + w2 + 28, 152), 4, fill=MARK)
+    d2.text((104, 98), name, font=wm, fill=ON_MARK)
+    d2.text((95, 210), line1, font=font(800, 72), fill=TEXT)
+    d2.text((95, 295), line2, font=font(800, 72), fill=TEXT)
+    return im2, d2
+
+# Who Gets What?: 100 squares, 84 of them filled (84 cents on the dollar), in two rows of 50.
+im2, d2 = card("Who Gets What?", "Who gets what?", "It depends how you count.", "og-who-gets-what.png")
+sq, gap = 16, 4
+for i in range(100):
+    r, c = divmod(i, 50)
+    x, y2 = 95 + c * (sq + gap), 440 + r * (sq + gap)
+    if i < 84:
+        d2.rounded_rectangle((x, y2, x + sq, y2 + sq), 2, fill=TEXT)
+    else:
+        d2.rounded_rectangle((x, y2, x + sq, y2 + sq), 2, fill=SURFACE, outline=LINE, width=2)
+d2.text((95, 505), "84 cents on the dollar. Or 82. Or 92.", font=font(600, 26), fill=TEXT2)
+im2.save(root / "public/og-who-gets-what.png")
+
+# Jay's Bord: two cards side by side.
+im3, d3 = card("Jay's Bord", "Small sites about", "big arguments.", "og-bord.png")
+for k, label in enumerate(("Who Owns It?", "Who Gets What?")):
+    x = 95 + k * 330
+    d3.rounded_rectangle((x, 430, x + 300, 530), 10, fill=PAGE, outline=LINE, width=2)
+    d3.text((x + 24, 462), label, font=font(700, 30), fill=TEXT)
+im3.save(root / "public/og-bord.png")
+
+def favicon(letter, name):
+    (root / f"public/{name}").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{MARK}"/>'
+        f'<text x="16" y="23" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-weight="800" font-size="20" fill="{ON_MARK}">{letter}</text></svg>\n'
+    )
+favicon("J", "favicon-bord.svg")
+favicon("$", "favicon-who-gets-what.svg")
+
 # Favicon: the letter W on highlighter, on the yellow highlighter.
 (root / "public/favicon.svg").write_text(
     f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{MARK}"/>'
     f'<text x="16" y="23" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-weight="800" font-size="20" fill="{ON_MARK}">W</text></svg>\n'
 )
-print("wrote public/og.png and public/favicon.svg")
+print("wrote the share pictures and favicons")

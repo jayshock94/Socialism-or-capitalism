@@ -1,11 +1,11 @@
 ---
-import Base from '../layouts/Base.astro';
-import Wrong from '../components/Wrong.astro';
-import general from '../data/sources.json';
-import examples from '../data/examples.json';
-import myths from '../data/myths.json';
-import countries from '../data/countries.json';
-import timeline from '../data/timeline.json';
+import Base from '../../layouts/Base.astro';
+import Wrong from '../../components/Wrong.astro';
+import general from '../../data/sources.json';
+import examples from '../../data/examples.json';
+import myths from '../../data/myths.json';
+import countries from '../../data/countries.json';
+import timeline from '../../data/timeline.json';
 const uniq = (lists) => { const m = new Map(); lists.flat().forEach((s) => m.has(s.url) || m.set(s.url, s)); return [...m.values()].sort((a, b) => a.label.localeCompare(b.label)); };
 const groups = [
   ['Definitions and general background', uniq([general])],

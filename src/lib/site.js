@@ -13,8 +13,12 @@ export const dot = (cat) => (cat === 'pub' ? 'wel' : cat);
 export const chipLabel = (x) => x.label || CATS[x.cat].name;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-/** Build an internal link that works on any host, e.g. url('/learn/') */
-export const url = (path = '/') => base + path;
+/** Who Owns It? lives in its own folder on Jay's Bord. */
+export const ROOT = '/who-owns-it';
+/** Build a link inside Who Owns It?, e.g. url('/learn/') */
+export const url = (path = '/') => base + ROOT + path;
+/** A link from the top of Jay's Bord, e.g. bord('/') or bord('/og.png') */
+export const bord = (path = '/') => base + path;
 
 const esc = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);

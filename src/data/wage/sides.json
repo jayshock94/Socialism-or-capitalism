@@ -1,0 +1,367 @@
+{
+  "stories": [
+    {
+      "side": "right",
+      "name": "The economy changed",
+      "points": [
+        "Technology raised the value of schooling, and that alone explains most of the widening from 1980 to 2000.",
+        "Top earners are mostly working business owners and professionals.",
+        "A big part of the measured jump at the top is income that moved onto personal tax returns after 1986.",
+        "After taxes and benefits, two Treasury-linked economists find the top 1%'s share barely moved.",
+        "Average pay with benefits kept up with output."
+      ],
+      "exposed": [
+        "Other rich countries had the same technology and much less of a rise at the top.",
+        "The skills explanation covers only 38% of the rise after 2000.",
+        "The typical worker's pay did lag output.",
+        "The Congressional Budget Office finds the top 1%'s after-tax share doubled, from 7% to 14%."
+      ]
+    },
+    {
+      "side": "left",
+      "name": "The rules changed",
+      "points": [
+        "Within a decade, top tax rates were cut by more than half, the minimum wage was frozen and unions began shrinking.",
+        "Countries that didn't make those choices saw less of a rise at the top.",
+        "Pay for the bosses of the largest firms went from 31 times typical pay in 1978 to 325 times in 2025.",
+        "Typical pay stopped keeping up with output around the same time."
+      ],
+      "exposed": [
+        "Leading labor economists credit schooling and technology with 75% of the rise from 1980 to 2000.",
+        "The minimum wage effect turned out less than half as large as first estimated.",
+        "The 1986 reporting shift inflates the measured rise at the top.",
+        "Union decline may be a result of trade and technology as much as a cause.",
+        "Two things happening together across countries doesn't prove one caused the other."
+      ]
+    }
+  ],
+  "disagreements": [
+    [
+      "Values",
+      "Is a gap that comes from family roles a problem to fix or a choice to respect? No data settles this one."
+    ],
+    [
+      "The trade-off",
+      "How many lost jobs are acceptable for how many raises?"
+    ],
+    [
+      "The cause",
+      "Are early skill gaps a failure of schools and families, or what's left over from discrimination? The answer decides which lever to pull."
+    ],
+    [
+      "The measuring",
+      "Who gets credited with income that never shows up on a tax return?"
+    ]
+  ],
+  "questions": [
+    [
+      "Define the word",
+      "By socialism, do you mean the government owning businesses, or taxes and benefit programs?",
+      "By capitalism, do you mean markets with no safety net, or the mixed system every rich country has?"
+    ],
+    [
+      "Name a model",
+      "Which country's economy would you most want to copy, and what does it tax and spend?",
+      "If it's Denmark, are you willing to have the middle class pay Danish tax rates?"
+    ],
+    [
+      "Explain the awkward number",
+      "If the middle class mostly moved up, why did its share of income fall from 62% to 43%?",
+      "If the system is failing, why is every class's income up more than 50%?"
+    ],
+    [
+      "Say what would change your mind",
+      "What would you count as evidence that growth alone wasn't reaching most families?",
+      "What would you count as evidence that a program wasn't working and should end?"
+    ]
+  ],
+  "settled": [
+    [
+      "Women working full time earn 82 to 84 cents per dollar men earn",
+      "Settled",
+      "Census, BLS"
+    ],
+    [
+      "Most of that gap comes from job type, hours and children, not unequal pay for the same job",
+      "Settled",
+      "Researchers on both sides"
+    ],
+    [
+      "About 8 cents remains after measured factors are counted",
+      "Settled",
+      "As of 2010 data"
+    ],
+    [
+      "Motherhood is the main trigger, and fathers see no drop",
+      "Settled",
+      ""
+    ],
+    [
+      "Hiring bias against Black applicants and against mothers exists",
+      "Settled",
+      "By experiments"
+    ],
+    [
+      "The top 1%'s share of income before taxes doubled since 1979",
+      "Settled",
+      "CBO"
+    ],
+    [
+      "Taxes and benefits narrow the income gap",
+      "Settled",
+      "CBO"
+    ],
+    [
+      "How much of the unexplained gap is discrimination",
+      "Disputed",
+      ""
+    ],
+    [
+      "Whether family choices are free or constrained",
+      "Disputed",
+      "Partly a question of values"
+    ],
+    [
+      "How many jobs a higher minimum wage costs",
+      "Disputed",
+      "The CBO's own range runs from about 0 to 2.7 million"
+    ],
+    [
+      "How much inequality rose after taxes",
+      "Disputed",
+      "1 point or 6 points for the top 1% since 1960"
+    ],
+    [
+      "Whether benefit phase-outs cut work by much",
+      "Disputed",
+      ""
+    ],
+    [
+      "Whether the Earned Income Tax Credit raises employment",
+      "Disputed",
+      ""
+    ]
+  ],
+  "cases": [
+    {
+      "slug": "the-system-works",
+      "side": "right",
+      "title": "The case that the system works",
+      "lede": "This page argues one side on purpose: that American markets raised living standards for every class, and that most of the alarm comes from how things get counted. Each point is held to what the records show, and each one comes with the best reply.",
+      "findings": [
+        {
+          "h": "Every class is richer",
+          "body": "Typical household income is up 55% for the lower class, 60% for the middle and 78% for the upper class since 1970, after inflation.",
+          "careful": "The gains were uneven. The middle class's share of all income fell from 62% to 43%.",
+          "num": "did-every-class-get-richer"
+        },
+        {
+          "h": "The middle class shrank by moving up",
+          "body": "Of the 10 points the middle class lost since 1971, about 8 moved up. With class lines fixed at 1979 living standards, the upper middle class grew from 13% of Americans to 29%.",
+          "careful": "The same study found the gap between the upper middle and the middle grew, from 91% more income to 120% more.",
+          "num": "the-shrinking-middle"
+        },
+        {
+          "h": "After taxes and benefits, the gap is far smaller",
+          "body": "Add all government benefits and subtract taxes, and the top fifth of households has 4.0 times the income of the bottom fifth. The Census figure is 16.7 times. The bottom fifth received an average of $45,389 in benefits in 2017.",
+          "careful": "That count relies on government aid to do the equalizing, which is the thing this side is wary of. Health coverage counted at its cost also isn't cash a family can spend.",
+          "src": {
+            "label": "Hoover Institution review of Gramm, Ekelund and Early",
+            "url": "https://www.hoover.org/research/myths-economic-inequality",
+            "lean": "right"
+          }
+        },
+        {
+          "h": "The top 1% mostly work for it",
+          "body": "Most top earners own a private business, typically one with about $20 million in sales and 100 employees. Profit falls by three-quarters after the owner retires or dies early, which suggests it's pay for the owner's own work.",
+          "careful": "At the very top, CEO pay at the 350 largest firms went from 31 times typical pay to 325 times. And the top 1% holds about half of all stock.",
+          "src": {
+            "label": "Smith, Yagan, Zidar and Zwick",
+            "url": "https://www.nber.org/papers/w25442",
+            "lean": "study"
+          }
+        },
+        {
+          "h": "Schooling explains most of the widening",
+          "body": "The growing pay advantage of a college degree accounts for 75% of the rise in wage inequality from 1980 to 2000. That's technology raising the value of skills, not anybody rigging anything.",
+          "careful": "The same authors find it explains only 38% after 2000. Other rich countries got the same technology with much less of a rise at the top.",
+          "src": {
+            "label": "Autor, Goldin and Katz",
+            "url": "https://www.nber.org/papers/w26705",
+            "lean": "study"
+          }
+        },
+        {
+          "h": "Markets cut world poverty",
+          "body": "People living in extreme poverty fell from about 2.3 billion in 1990 to 811 million in 2026, counting people on less than $3 a day. And the countries reformers admire are market economies. A conservative index ranks Denmark 7th in economic freedom, Norway 8th, Sweden 11th and the United States 22nd.",
+          "careful": "China and India account for most of the drop in poverty, and the same index calls China's economy “repressed.” Another index ranks the United States 5th. Nordic countries pair their markets with wide pay bargaining and big public programs.",
+          "src": {
+            "label": "World Bank: poverty overview",
+            "url": "https://www.worldbank.org/en/topic/poverty/overview",
+            "lean": "neutral"
+          }
+        }
+      ],
+      "replies": [
+        [
+          "“Growth lifts everyone.”",
+          "Every income group gained.",
+          "In one team's test, faster growth alone couldn't bring back the old odds of out-earning your parents. Sharing growth more evenly could."
+        ],
+        [
+          "“The middle class moved up.”",
+          "Mostly true, per Pew.",
+          "Its share of all income still fell from 62% to 43%."
+        ],
+        [
+          "“After taxes the gap is small.”",
+          "Taxes and benefits do narrow it.",
+          "The neutral scorekeeper still has the top 1%'s after-tax share doubling, from 7% to 14%."
+        ],
+        [
+          "“The rich earned it.”",
+          "Most of the top 1% run businesses or practices.",
+          "A child of the top 1% is 4 times as likely to start one."
+        ],
+        [
+          "“It's skills, not rules.”",
+          "Schooling explains 75% of the widening to 2000.",
+          "The same technology produced a much smaller rise at the top in Europe and Japan."
+        ],
+        [
+          "“Markets work.”",
+          "They cut extreme poverty by about 1.5 billion people.",
+          "Markets run on rules somebody writes, and the 1981 and 1986 tax laws show those rules can favor very different groups."
+        ]
+      ],
+      "avoid": [
+        [
+          "“The pay gap is a myth.”",
+          "About 8 cents is left after the like-for-like comparison."
+        ],
+        [
+          "“Inequality didn't rise.”",
+          "Even the skeptics' own count shows a 4.4 point rise before taxes."
+        ],
+        [
+          "“It's all personal choice.”",
+          "Choice doesn't explain why the drop after a child hits mothers and not fathers, or why it runs from 21% to 61% depending on the state."
+        ],
+        [
+          "“Raising the minimum wage only destroys jobs.”",
+          "The same report that estimates the job losses also counts 17 million raises."
+        ],
+        [
+          "“Welfare always pays more than work.”",
+          "A raise leaves about 2.5% of low-income families with children worse off."
+        ],
+        [
+          "“Europe is socialist.”",
+          "The Nordic countries are market economies with high taxes and large public programs."
+        ]
+      ]
+    },
+    {
+      "slug": "the-deck-is-stacked",
+      "side": "left",
+      "title": "The case that the deck is stacked",
+      "lede": "This page argues one side on purpose: that effort alone doesn't decide who gets ahead, because money buys a head start, political influence and protection from losses. Each point is held to what the records show, and each one comes with the best reply.",
+      "findings": [
+        {
+          "h": "Pay stopped tracking what workers produce",
+          "body": "Since 1979, output per hour of work rose 96% and typical worker pay rose 33%. From 1948 into the 1970s the two rose together.",
+          "careful": "Typical pay did rise, so “flat for 50 years” is wrong. The size of the gap depends on which workers and which inflation measure you pick.",
+          "num": "pay-and-productivity"
+        },
+        {
+          "h": "The people at the top set their own pay",
+          "body": "CEOs of the largest companies made 21 times a typical worker's pay in 1965 and 325 times in 2025. Since 1978 their pay is up 1,316%, against 28% for typical workers.",
+          "careful": "The market value of large firms rose about as fast as CEO pay did. These are 350 people, and most of the top 1% aren't CEOs.",
+          "num": "ceo-pay"
+        },
+        {
+          "h": "Homes go to people who already have one",
+          "body": "The typical first-time buyer is 40, up from 30 in 2010. First-time buyers are 22% of purchases, about half their old share. A record 10% of them paid all cash.",
+          "careful": "Large institutional investors own about 3% of single-family homes nationally. Most investor buyers are small landlords.",
+          "num": "who-buys-the-houses"
+        },
+        {
+          "h": "A head start beats hard work",
+          "body": "A child of the top 1% is 4 times as likely to start a business and 10 times as likely to become an inventor. The gap shows up even between children with the same test scores.",
+          "careful": "The same research shows the door isn't locked. With an incorporated business, 21% of children from the least wealthy fifth reach the top fifth.",
+          "num": "the-head-start"
+        },
+        {
+          "h": "Billionaires fund a fifth of federal elections",
+          "body": "Billionaires went from about 0.3% of the money in federal elections before 2010 to 19% in 2024. Nearly all of it is legal.",
+          "careful": "Both parties take the money. Whether it changes what becomes law is disputed among political scientists.",
+          "num": "billionaire-campaign-money"
+        },
+        {
+          "h": "Some owners get paid whether the company lives or dies",
+          "body": "Companies taken over in debt-funded buyouts went bankrupt at 10 times the rate of similar companies. The buyers collect fees along the way.",
+          "careful": "Buyouts raise productivity 8% on average, and some add jobs. In the Toys “R” Us deal the owners lost their own investment too.",
+          "num": "private-equity-buyouts"
+        }
+      ],
+      "replies": [
+        [
+          "“Everyone is richer than in 1979.”",
+          "True. Every income group gained, and typical pay is up a third.",
+          "The case is about shares and odds. Output per hour rose 2.9 times as much as typical pay."
+        ],
+        [
+          "“The middle class shrank because people moved up.”",
+          "Mostly true, per Pew.",
+          "The middle's share of income still fell from 62% to 43%, and the odds of out-earning your parents fell."
+        ],
+        [
+          "“Anyone can start a business.”",
+          "True, and a business is a real ladder for those who get on it.",
+          "A child of the top 1% is four times as likely to get on it."
+        ],
+        [
+          "“Both parties take billionaire money.”",
+          "True.",
+          "That supports the point. The billionaire share went from 0.3% to 19% with both parties taking it."
+        ],
+        [
+          "“Private equity makes companies more productive.”",
+          "Partly. Productivity rises 8% on average and some buyouts add jobs.",
+          "Buyouts of public companies cut jobs 13%, and bankruptcy was ten times as likely."
+        ],
+        [
+          "“Hard work still pays.”",
+          "True. About half of people born in the 1980s out-earned their parents.",
+          "For people born in 1940 it was nine in ten."
+        ]
+      ],
+      "avoid": [
+        [
+          "“Wages have been flat since the 1970s.”",
+          "Typical pay rose 33% on the same measure the chart uses."
+        ],
+        [
+          "“Wall Street is buying all the houses.”",
+          "Large investors own about 3% of single-family homes nationally."
+        ],
+        [
+          "“You can't make it unless you're born rich.”",
+          "The research shows much worse odds, not a locked door."
+        ],
+        [
+          "“Donations are bribes.”",
+          "Most of this money is legal. The accurate words are access and influence."
+        ],
+        [
+          "“Venture capitalists strip companies.”",
+          "The buyout business is private equity, and its owners sometimes lose their money too."
+        ],
+        [
+          "“Capitalism is the problem.”",
+          "Every fact here comes from a market economy, and so do the countries with more equal results. The argument that holds is about the rules."
+        ]
+      ]
+    }
+  ]
+}

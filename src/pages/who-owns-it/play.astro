@@ -1,9 +1,9 @@
 ---
-import Base from '../layouts/Base.astro';
-import Wrong from '../components/Wrong.astro';
-import examples from '../data/examples.json';
-import site from '../data/site.json';
-import { url } from '../lib/site.js';
+import Base from '../../layouts/Base.astro';
+import Wrong from '../../components/Wrong.astro';
+import examples from '../../data/examples.json';
+import site from '../../data/site.json';
+import { url } from '../../lib/site.js';
 const items = examples.filter((x) => x.game).map((x) => ({ n: x.game.name, h: x.game.hint, a: x.game.answers, w: x.game.why, u: url(`/explore/${x.slug}/`) }));
 const shareUrl = new URL(url('/play/'), Astro.site).href;
 ---

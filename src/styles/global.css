@@ -214,3 +214,117 @@ a.card:hover { background: var(--bg-hover); border-color: var(--line-strong); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ==========================================================
+   Jay's Bord: the pieces shared by the dashboard and Who Gets What?
+   Same Deed tokens, same rules as above.
+   ========================================================== */
+
+/* the way back to the dashboard, in front of a project's wordmark */
+.bord-link { display: inline-flex; align-items: center; min-height: var(--control-lg); font-size: var(--text-md); font-weight: var(--weight-medium); color: var(--text-3); text-decoration: none; white-space: nowrap; }
+.bord-link:hover { color: var(--text); text-decoration: underline; }
+.bord-sep { color: var(--text-3); margin: 0 calc(-1 * var(--space-2)); }
+@media (max-width: 640px) { .jt-header__in > .bord-link, .jt-header__in > .bord-sep { font-size: var(--text-sm); } }
+
+/* dashboard: one big card per project */
+.projs { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); margin: var(--space-8) 0 0; padding: 0; }
+.proj { display: flex; flex-direction: column; height: 100%; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); overflow: hidden; color: var(--text); text-decoration: none; transition: border-color var(--dur-1) var(--ease); }
+.proj:hover { border-color: var(--text-3); }
+.proj__pic { display: grid; place-items: center; height: 180px; padding: var(--space-6); background: var(--bg-well); border-bottom: 1px solid var(--line); }
+.proj__in { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-6); flex: 1; }
+.proj h2 { margin: 0; font-size: var(--title-lg); line-height: var(--lh-title-lg); }
+.proj p { margin: 0; color: var(--text-2); }
+.proj .stats { font-size: var(--text-md); color: var(--text-3); }
+.proj .go { margin-top: auto; padding-top: var(--space-4); font-weight: var(--weight-medium); text-decoration: underline; text-decoration-color: var(--line-control); text-underline-offset: 0.18em; }
+.miniscale { position: relative; width: min(100%, 300px); height: 44px; }
+.miniscale::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--line-control); }
+.miniscale i { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--private-solid); box-shadow: 0 0 0 3px var(--bg-well); }
+.miniscale i.soc { background: var(--bg-well); box-shadow: inset 0 0 0 3px var(--public-solid), 0 0 0 3px var(--bg-well); }
+.miniscale i.wel { border-radius: 2px; background: var(--pays-solid); }
+.miniscale i.mix { background: linear-gradient(90deg, var(--private-solid) 50%, var(--public-solid) 50%); }
+
+/* 100 squares: one square is one out of a hundred */
+.waffle { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; width: 240px; max-width: 100%; aspect-ratio: 1; flex: none; }
+.waffle i, .sq { display: block; border-radius: 2px; background: var(--bg-surface); box-shadow: inset 0 0 0 1px var(--line-control); transition: background-color var(--dur-1) var(--ease); }
+.waffle i.on, .sq.on { background: var(--text); box-shadow: none; }
+.waffle i.was, .sq.was { background: var(--pays-solid); box-shadow: none; }
+.sq { display: inline-block; width: 11px; height: 11px; vertical-align: -1px; margin: 0 var(--space-1) 0 var(--space-2); }
+.sq:first-child { margin-left: 0; }
+.waffle.waffle--sm { width: 120px; gap: 2px; }
+
+/* the big number */
+.bignum { font-size: clamp(3rem, 2rem + 5vw, 4.5rem); line-height: 1; font-weight: var(--weight-black); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin: 0 0 var(--space-2); }
+.bignum.sm { font-size: var(--display); letter-spacing: -0.02em; margin: 0; }
+.figure { background: var(--bg-well); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: var(--space-6); margin-bottom: var(--space-8); }
+.figure p:last-child { margin: 0; color: var(--text-2); }
+
+/* the counting tool on the Who Gets What? home page */
+.count { margin-top: var(--space-8); background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: var(--space-6); }
+.count__body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--space-8); margin-top: var(--space-6); align-items: start; }
+.count__pick h2 { font-size: var(--title-md); line-height: var(--lh-title-md); }
+.count__ways { display: grid; gap: var(--space-2); }
+.count__ways .pill { justify-content: flex-start; height: auto; padding-block: var(--space-2); white-space: normal; }
+.count__show { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
+.count__read { flex: 1 1 200px; }
+.count__read p { margin: 0 0 var(--space-2); }
+@media (max-width: 900px) { .count__body { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .count { padding: var(--space-4); } }
+
+/* two readings of one number, side by side, and the common ground under them */
+.reads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: var(--space-4) 0 var(--space-6); }
+.read { background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: var(--space-5); }
+.read p { margin: var(--space-3) 0 0; }
+.read.both { grid-column: 1 / -1; background: var(--bg-well); }
+@media (max-width: 640px) { .reads { grid-template-columns: minmax(0, 1fr); } }
+
+/* bars for other ways of counting */
+.ways { margin: var(--space-8) 0; }
+.ways ul { margin: 0; padding: 0; display: grid; gap: var(--space-5); }
+.ways__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); }
+.ways__top b { font-variant-numeric: tabular-nums; white-space: nowrap; flex: none; }
+.ways__bar { position: relative; display: block; height: 12px; margin: var(--space-1-5) 0; background: var(--bg-well); border-radius: var(--radius-mark); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.ways__bar i { position: absolute; inset: 0 auto 0 0; background: var(--text); border-radius: var(--radius-mark); }
+.ways__bar i.was { background: var(--pays-solid); }
+.ways .note { margin: 0; }
+
+/* number cards, suspects, findings */
+.numcard .chip { margin-top: auto; }
+.suspects, .findings { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin: var(--space-6) 0 0; padding: 0; list-style: none; }
+.suspects h4, .findings h4 { font-size: var(--text-md); font-weight: var(--weight-bold); color: var(--text-3); margin: var(--space-4) 0 var(--space-1); }
+.suspects p, .findings p { margin: 0 0 var(--space-3); }
+.suspects .meter b { display: block; font-size: var(--text-md); }
+.careful { color: var(--text-2); }
+.def > .chip + h2 { margin-top: var(--space-3); }
+.plain { margin: 0 0 var(--space-5); padding-left: 1.3em; list-style: decimal; }
+.plain.dots { list-style: disc; margin-bottom: 0; }
+.plain li { margin: var(--space-2) 0; max-width: var(--measure); }
+.ticks { margin: 0; padding: 0; }
+.ticks li { position: relative; padding-left: 1.5em; margin: var(--space-2) 0; font-size: var(--text-body); line-height: var(--lh-body); }
+.ticks li::before { content: '✓'; position: absolute; left: 0; font-weight: var(--weight-bold); color: var(--ok-text); }
+.ticks.open li::before { content: '?'; color: var(--wait-text); }
+.chip.ok { background: var(--ok-tint); border-color: var(--ok-line); color: var(--ok-text); }
+.chip.wait { background: var(--wait-tint); border-color: var(--wait-line); color: var(--wait-text); }
+.chip.ok::before, .chip.wait::before { content: none; }
+
+/* tables scroll sideways on a phone and nothing else does */
+.tblwrap { overflow-x: auto; margin: var(--space-5) 0; border: 1px solid var(--line); border-radius: var(--radius-panel); background: var(--bg-surface); }
+.tbl { width: 100%; min-width: 520px; border-collapse: collapse; font-size: var(--text-body); line-height: var(--lh-body); }
+.tbl th, .tbl td { text-align: left; vertical-align: top; padding: var(--space-3) var(--space-4); border-top: 1px solid var(--line); }
+.tbl thead th { border-top: 0; font-size: var(--text-md); font-weight: var(--weight-bold); color: var(--text-2); background: var(--bg-well); }
+
+/* guess the number */
+.slider { width: 100%; height: var(--control-lg); margin: var(--space-2) 0 0; accent-color: var(--text); }
+.ends { display: flex; justify-content: space-between; font-size: var(--text-md); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.reveal { margin: var(--space-6) 0 var(--space-4); }
+.reveal__track { position: relative; height: 28px; margin: 0 9px var(--space-4); }
+.reveal__track::before { content: ''; position: absolute; left: -9px; right: -9px; top: 50%; height: 4px; margin-top: -2px; border-radius: 2px; background: var(--line-control); }
+.reveal__track i, .mk { position: absolute; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; }
+.reveal__track i.you, .mk.you { border-radius: 50%; background: var(--bg-surface); box-shadow: inset 0 0 0 3px var(--text-3); }
+.reveal__track i.real, .mk.real { border-radius: 3px; background: var(--text); }
+.mk { position: static; display: inline-block; width: 12px; height: 12px; margin: 0 var(--space-2) 0 0; vertical-align: -1px; }
+.gcard .says { margin: var(--space-4) 0 0; padding: 0; }
+.gcard .bignum { margin-top: var(--space-4); }
+
+.jt-header__tools.push { margin-left: auto; }
+.chip.topic::before { content: none; }
+.tl.plainline li::before { background: var(--text-3); }

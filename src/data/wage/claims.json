@@ -1,0 +1,294 @@
+[
+  {
+    "slug": "wages-have-been-flat",
+    "side": "left",
+    "claim": "“Wages have been flat since the 1970s”",
+    "say": "It shows up in speeches, in viral charts, and in a lot of arguments about whether work still pays. The usual picture is two lines that rise together until the 1970s and then split.",
+    "is": "Not flat. On the Economic Policy Institute's own measure, the one behind most versions of that chart, a typical worker's pay is up 33% since 1979. [1] Pew finds typical household income up 55% to 78% since 1970, depending on the class. [2]",
+    "best": "Compared with what workers produce, pay has barely moved. Output per hour rose 96% over the same years, almost three times as fast as typical pay. If the two had kept pace from 1979 to 2019, the typical worker would make about $9 more an hour.",
+    "point": "The split between pay and output is real. Two economists who checked it found the link isn't broken, but they confirmed the gap. [3] “Pay grew a third as fast as output” is the version that holds up.",
+    "sources": [
+      {
+        "label": "Economic Policy Institute: the productivity-pay gap",
+        "url": "https://www.epi.org/productivity-pay-gap/",
+        "lean": "left"
+      },
+      {
+        "label": "Pew Research Center: the state of the American middle class, 2024",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/",
+        "lean": "neutral"
+      },
+      {
+        "label": "Stansbury and Summers: productivity and pay",
+        "url": "https://www.nber.org/papers/w24165",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "84-cents-for-the-same-work",
+    "side": "left",
+    "claim": "“Women are paid 84 cents for the same work”",
+    "say": "It's the line on Equal Pay Day, and a common way to sum up the pay gap in one sentence.",
+    "is": "The 84 cents compares all women who work full time with all men who do, across every job. [1] It isn't a same-job comparison. With the same kind of job, schooling and experience, the 2010 figure was about 92 cents. [2] Paying differently for the same work has been illegal since 1963.",
+    "best": "Even like for like, about 8 cents is left over with no measured cause. And “same work” undersells the problem, because which jobs women end up in may itself be shaped by bias. Counting job type as an explanation can hide that.",
+    "point": "Bias does show up when it's tested directly. Employers called back childless women 2.1 times as often as equally qualified mothers, and fathers took no hit. [3] The gap is real. It mostly isn't unequal pay for the same job.",
+    "sources": [
+      {
+        "label": "Census Bureau: income in the United States, 2025",
+        "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html",
+        "lean": "gov"
+      },
+      {
+        "label": "Blau and Kahn: the gender wage gap (2017 paper)",
+        "url": "https://www.nber.org/papers/w21913",
+        "lean": "study"
+      },
+      {
+        "label": "Correll, Benard and Paik: the motherhood penalty",
+        "url": "https://gap.hks.harvard.edu/getting-job-there-motherhood-penalty",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "wall-street-is-buying-all-the-houses",
+    "side": "left",
+    "claim": "“Wall Street is buying all the houses”",
+    "say": "You hear it whenever home prices come up, often with BlackRock named as the buyer.",
+    "is": "Large institutional investors own about 3% of single-family homes across the country. [1] Most investor purchases are by small landlords. The firm described in 2018 as America's largest private landlord is Blackstone. BlackRock is a different company that mostly manages other people's savings. [3]",
+    "best": "In some cities the big landlords are a real force. Large companies own about 25% of single-family rental homes in Atlanta and 21% in Jacksonville. [1] And investors of all sizes bought 27% to 30% of single-family homes. [2]",
+    "point": "First-time buyers are getting beaten, just not mainly by Wall Street. People who already own property or have cash are winning. The typical first-time buyer is now 40 years old, up from 30 in 2010.",
+    "sources": [
+      {
+        "label": "Government Accountability Office: institutional investors and single-family homes",
+        "url": "https://www.gao.gov/products/gao-24-106643",
+        "lean": "gov"
+      },
+      {
+        "label": "Cotality: investor home purchases",
+        "url": "https://www.cotality.com/press-releases/home-investor-report-q4-2025",
+        "lean": "trade"
+      },
+      {
+        "label": "The Real Deal: Blackstone as the largest private landlord",
+        "url": "https://therealdeal.com/2018/03/21/blackstone-co-founder-peter-peterson-dies-at-91/",
+        "lean": "news"
+      }
+    ]
+  },
+  {
+    "slug": "the-top-1-percent-are-idle-heirs",
+    "side": "left",
+    "claim": "“The top 1% are heirs living off investments”",
+    "say": "It's the old picture of the idle rich: people who collect dividends while everyone else works.",
+    "is": "Most of the top 1% work. Tax records linking 11 million firms to their owners show most top earners own a private business, typically one with about $20 million in sales and 100 employees, like an auto dealership or a large law firm. [1] The lower part of the top 1% is full of doctors, dentists and lawyers. [2]",
+    "best": "Ownership is where the gap is widest. The top 1% holds about half of all stock, and wealth passes down. A child of the top 1% is 4 times as likely to start a business.",
+    "point": "A head start is real even for people who work hard. And the pay of the very top, the CEOs of the 350 largest companies, grew from 31 times a typical worker's pay in 1978 to 325 times in 2025. [3]",
+    "sources": [
+      {
+        "label": "Smith, Yagan, Zidar and Zwick: capitalists in the twenty-first century",
+        "url": "https://www.nber.org/papers/w25442",
+        "lean": "study"
+      },
+      {
+        "label": "Princeton summary: the working rich",
+        "url": "https://spia.princeton.edu/news/working-rich-prevail-among-todays-top-earners",
+        "lean": "study"
+      },
+      {
+        "label": "Economic Policy Institute: CEO pay in 2025",
+        "url": "https://www.epi.org/blog/ceo-pay-surged-in-2025-ceos-are-paid-325-times-as-much-as-the-typical-worker/",
+        "lean": "left"
+      }
+    ]
+  },
+  {
+    "slug": "europe-taxes-the-rich",
+    "side": "left",
+    "claim": "“Europe is more equal because it taxes the rich and spends more”",
+    "say": "The argument goes that countries like Denmark and France got to a smaller gap by taking more from the top and handing more to everyone else.",
+    "is": "The smaller gap is mostly there before any tax is taken. Counting all taxes and public services, the United States moves a bigger share of national income to low earners than any European country. [1] The Nordic countries pay for their programs with a 25% sales-type tax and income tax rates that reach upper-middle earners. Their company tax rates are lower than America's. [2]",
+    "best": "Europe did keep the gap smaller. The top 1%'s share before taxes went from 8% to 11% there while it went from 11% to 21% here, with the same technology and the same global trade. Something about how those countries set pay is different.",
+    "point": "Rules matter, even if taxing the rich isn't the rule doing the work. In France 98% of workers are covered by a negotiated pay deal, and in the US 12% are. Nobody has pinned down which rule matters most.",
+    "sources": [
+      {
+        "label": "Paris School of Economics: why is Europe more equal than the United States?",
+        "url": "https://www.parisschoolofeconomics.eu/publications-hal/why-is-europe-more-equal-than-the-united-states",
+        "lean": "study"
+      },
+      {
+        "label": "Tax Foundation: how Scandinavian countries pay for their programs",
+        "url": "https://taxfoundation.org/blog/scandinavian-social-programs-taxes-2023/",
+        "lean": "right"
+      }
+    ]
+  },
+  {
+    "slug": "born-rich-or-nothing",
+    "side": "left",
+    "claim": "“You can't make it unless you're born rich”",
+    "say": "The feeling behind it is that the game is rigged, and effort doesn't count for much anymore.",
+    "is": "The odds are worse from the bottom, and the door is still open. Among children of the least wealthy fifth of parents, 21% of those who own an incorporated business reach the top fifth. [1] About half of people born in the 1980s out-earned their parents, or two in three on another count. [2]",
+    "best": "The starting line matters more than it used to. A child of the top 1% is 4 times as likely to start a business and 10 times as likely to become an inventor. The chance of out-earning your parents fell from 90% for people born in 1940.",
+    "point": "Kids at the top of their third-grade math class are far more likely to become inventors only if their families have money. [3] That's talent going unused, and it's a fair thing to be angry about.",
+    "sources": [
+      {
+        "label": "UCLA Anderson Review: who founds a substantial business",
+        "url": "https://anderson-review.ucla.edu/founding-a-substantial-business-builds-wealth-but-those-who-arent-born-well-to-do-seldom-attempt-it/",
+        "lean": "study"
+      },
+      {
+        "label": "Brookings: Winship's count of mobility",
+        "url": "https://www.brookings.edu/articles/how-to-lift-the-u-s-mobility-rate-from-50-to-68-in-three-simple-steps/",
+        "lean": "neutral"
+      },
+      {
+        "label": "Bell, Chetty and others: who becomes an inventor",
+        "url": "https://www.nber.org/papers/w24062.pdf",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "the-pay-gap-is-a-myth",
+    "side": "right",
+    "claim": "“The pay gap is a myth”",
+    "say": "The argument is that once you compare men and women in the same jobs working the same hours, the gap disappears, so the 84-cent figure is a statistical trick.",
+    "is": "It shrinks. It doesn't disappear. With the same kind of job, schooling and experience, women earned about 92 cents on the dollar in the 2010 data, which leaves about 8 cents with no measured cause. [1] And the 84-cent figure is real. It just measures all full-time workers, not matched pairs.",
+    "best": "Most of the raw gap does come from job type, hours and children. Researchers on both sides agree on that. Where pay is set by formula, gaps still appear from overtime and hours alone, like the 89 cents among Boston transit workers under identical union rules. [2]",
+    "point": "A large hiring test found no bias against women on average. Some companies favored them. [3] But the same kind of test found mothers got far fewer callbacks than equally qualified women without kids, and after a first child a woman's earnings fall by a third while a man's barely change.",
+    "sources": [
+      {
+        "label": "Blau: summary slides of the 2017 paper",
+        "url": "https://www.iza.org/berlin2018/media/pdf/keynote_blau.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Bolotnyy and Emanuel: Boston transit workers",
+        "url": "https://econpapers.repec.org/RePEc:ucp:jlabec:doi:10.1086/715835",
+        "lean": "study"
+      },
+      {
+        "label": "Kline, Rose and Walters: 83,000 applications",
+        "url": "https://www.nber.org/papers/w29053",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "inequality-is-a-measuring-trick",
+    "side": "right",
+    "claim": "“Inequality didn't really rise. It's a measuring trick”",
+    "say": "The case is that the famous charts of the top 1% pulling away come from tax returns, and tax returns changed in 1986 in ways that make the rich look richer.",
+    "is": "Part of the rise is a reporting change, and part is real. The two economists best known for the skeptical view still find the top 1%'s share before taxes rose 4.4 points from 1979 to 2019. [1] The Congressional Budget Office, using its own method, has the top 1%'s share after taxes doubling from 7% to 14%. [2]",
+    "best": "About a third of the jump on raw tax returns sits right around the 1986 tax law, when business owners moved income onto personal returns. After taxes and benefits, those same skeptics find the top 1%'s share went from 8% to 9% since 1960. Brookings says the other camp overstated top shares through a retirement-account mistake. [3]",
+    "point": "How much the top gained after taxes is still unsettled. It's somewhere between 1 point and 6, and it turns on a guess about who hides income. Brookings' own verdict is that inequality increased and the skeptics raise fair questions about how much.",
+    "sources": [
+      {
+        "label": "Auten and Splinter, 2024",
+        "url": "https://gwern.net/doc/economics/2024-auten.pdf",
+        "lean": "study"
+      },
+      {
+        "label": "Congressional Budget Office: the distribution of household income, 2022",
+        "url": "https://www.cbo.gov/system/files/2026-01/61911-Household-Income-2022.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Brookings: a primer on the measurement debate",
+        "url": "https://www.brookings.edu/articles/measuring-income-inequality-a-primer-on-the-debate",
+        "lean": "neutral"
+      }
+    ]
+  },
+  {
+    "slug": "the-middle-class-just-moved-up",
+    "side": "right",
+    "claim": "“The middle class only shrank because everyone got richer”",
+    "say": "The point is that a smaller middle class is good news. People left it by the top door.",
+    "is": "Mostly true on the headcount. Of the 10 points the middle class lost since 1971, about 8 went up and about 3 went down. [1] But the middle's share of all household income fell from 62% to 43%, which is more than its loss of people explains.",
+    "best": "Hold the class lines at 1979 living standards and the upper middle class grew from 13% of Americans to 29%. Every class's typical income is up more than 50% after inflation. [2]",
+    "point": "More people can afford more. The distance between the classes also grew. The economist who made the moving-up case found the upper middle class earned 91% more than the middle in 1979 and 120% more in 2014. [3]",
+    "sources": [
+      {
+        "label": "Pew Research Center: the state of the American middle class, 2024",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/",
+        "lean": "neutral"
+      },
+      {
+        "label": "Boston College summary of Rose's Urban Institute study",
+        "url": "https://crr.bc.edu/more-americans-are-upper-middle-class",
+        "lean": "study"
+      },
+      {
+        "label": "Rose in Washington Monthly",
+        "url": "https://washingtonmonthly.com/2016/07/05/the-real-roots-of-class-rage/",
+        "lean": "left"
+      }
+    ]
+  },
+  {
+    "slug": "minimum-wage-kills-jobs",
+    "side": "right",
+    "claim": "“Raising the minimum wage just kills jobs”",
+    "say": "The argument is basic supply and demand. Make something cost more and employers buy less of it, so the people you meant to help end up out of work.",
+    "is": "It probably costs some jobs and raises pay for far more people. The Congressional Budget Office's study of a $15 federal minimum had a middle estimate of 1.0 million jobs lost, in a range from about zero to 2.7 million. The same report found 17 million workers would get a raise. [1]",
+    "best": "A review of the published US studies found a clear majority of estimates showed job losses, more so for teens and less-educated workers. [2] Seattle's rise to $13 cut hours in low-wage jobs by 6 to 7%. And a national $15 was never tested in low-wage states.",
+    "point": "The risk grows the higher the minimum sits against local wages, and both sides agree on that. A study of 138 past state increases found no net loss of low-wage jobs, but those were mostly moderate raises. [3]",
+    "sources": [
+      {
+        "label": "Congressional Budget Office: the budgetary effects of a $15 minimum wage, 2021",
+        "url": "https://www.cbo.gov/system/files/2021-02/56975-Minimum-Wage.pdf",
+        "lean": "gov"
+      },
+      {
+        "label": "Neumark and Shirley: review of US studies",
+        "url": "https://www.nber.org/papers/w28388",
+        "lean": "study"
+      },
+      {
+        "label": "Cengiz, Dube, Lindner and Zipperer: 138 state increases",
+        "url": "https://www.nber.org/papers/w25434",
+        "lean": "study"
+      }
+    ]
+  },
+  {
+    "slug": "welfare-pays-more-than-work",
+    "side": "right",
+    "claim": "“Welfare pays more than work”",
+    "say": "The claim is that benefits fall away so fast when you earn more that taking a raise or a second shift leaves a family worse off, so people stay put.",
+    "is": "True for a small group. About 0.6 million low-income households with children, 2.5% of them, would lose more than they gain from a $2,000 raise. The typical US household loses 34% of a raise to taxes and smaller benefits. [1]",
+    "best": "For families stacking several programs it gets steep. A household with children on food aid, tax credits, Medicaid and housing aid together loses 63% of a raise. A family just above the poverty line keeps about half.",
+    "point": "Nobody on either side defends a raise that makes a family poorer. The fix is costly, though. Phasing benefits out more slowly covers more people and costs more money. Some conservatives say the cliff itself is overstated, because few people sit near the edge.",
+    "sources": [
+      {
+        "label": "Health and Human Services: marginal tax rates brief, 2019",
+        "url": "https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf",
+        "lean": "gov"
+      }
+    ]
+  },
+  {
+    "slug": "it-all-went-wrong-in-1971",
+    "side": "right",
+    "claim": "“It all went wrong when Nixon took the dollar off gold”",
+    "say": "A popular set of charts shows pay, prices and debt all bending around 1971, the year Nixon ended the exchange of dollars for gold. You hear this one mostly from libertarians.",
+    "is": "The timing fits, and nobody has shown it's the cause. Every rich country left the gold-linked system at the same moment. [1] The top's share of income then rose far more in the United States than in Germany, France or Japan. A shock all of them shared can't explain a difference between them.",
+    "best": "The years after 1971 brought price controls and then heavy inflation, and inflation is hard on people who live on wages. The same official who designed the 1971 gold plan, Paul Volcker, later ran the Federal Reserve and pushed interest rates to 20% to stop it. [2]",
+    "point": "Something did change in the 1970s. Researchers date the split between pay and output to 1973 or 1979. The candidates with evidence behind them are the college pay gap, tax law, unions, the minimum wage and trade. That test of the gold claim is my reasoning from the cross-country numbers. I didn't find a published study that tests it.",
+    "sources": [
+      {
+        "label": "Federal Reserve History: the end of gold convertibility",
+        "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+        "lean": "gov"
+      },
+      {
+        "label": "Federal Reserve History: Volcker's anti-inflation measures",
+        "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures",
+        "lean": "gov"
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+---
+import Wage from '../../../layouts/Wage.astro';
+import Sources from '../../../components/Sources.astro';
+import Wrong from '../../../components/wage/Wrong.astro';
+import WayBars from '../../../components/wage/WayBars.astro';
+import Reads from '../../../components/wage/Reads.astro';
+import numbers from '../../../data/wage/numbers.json';
+import { TOPICS, rich, plain, wurl } from '../../../lib/wage.js';
+export function getStaticPaths() {
+  return numbers.map((n, i) => ({ params: { slug: n.slug }, props: { n, prev: numbers[i - 1], next: numbers[i + 1] } }));
+}
+const { n, prev, next } = Astro.props;
+// The page's one highlight: the first sentence of the answer.
+const parts = n.answer.split(/(?<=[.?])\s/);
+const lead = parts[0];
+const rest = parts.slice(1).join(' ');
+---
+<Wage title={n.title} description={n.answer}>
+  <section class="band">
+    <div class="wrap">
+      <p class="crumb"><a href={wurl('/numbers/')}>← All numbers</a></p>
+      <h1>{n.title}</h1>
+      <span class="chip topic">{TOPICS[n.topic]}</span>
+      <p class="answer"><mark>{lead}</mark> {rest}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap art">
+      <div>
+        <div class="figure">
+          <p class="bignum">{n.big}</p>
+          <p>{n.bigLabel}</p>
+        </div>
+        <h2>How it's counted</h2>
+        <p set:html={rich(n.what, n.sources)} />
+        {n.ways && <WayBars ways={n.ways} title={n.waysTitle} />}
+        <h2>Same number, two readings</h2>
+        <Reads right={n.right} left={n.left} common={n.common} sources={n.sources} />
+        {n.careful && (<><h2>Where to be careful</h2><p set:html={rich(n.careful, n.sources)} /></>)}
+      </div>
+      <aside class="side">
+        <Sources sources={n.sources} />
+        <Wrong />
+      </aside>
+    </div>
+    <div class="wrap pager">
+      {prev ? <a class="btn ghost" href={wurl(`/numbers/${prev.slug}/`)}>← Previous</a> : <span></span>}
+      {next ? <a class="btn ghost" href={wurl(`/numbers/${next.slug}/`)}>Next →</a> : <span></span>}
+    </div>
+  </section>
+</Wage>

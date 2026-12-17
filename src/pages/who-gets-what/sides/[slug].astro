@@ -1,0 +1,60 @@
+---
+import Wage from '../../../layouts/Wage.astro';
+import Wrong from '../../../components/wage/Wrong.astro';
+import sides from '../../../data/wage/sides.json';
+import { SIDES, wurl } from '../../../lib/wage.js';
+export function getStaticPaths() {
+  return sides.cases.map((c) => ({ params: { slug: c.slug }, props: { c, other: sides.cases.find((x) => x.slug !== c.slug) } }));
+}
+const { c, other } = Astro.props;
+const [first, ...more] = c.lede.split(/(?<=\.)\s/);
+---
+<Wage title={c.title} description={c.lede}>
+  <section class="band">
+    <div class="wrap">
+      <p class="crumb"><a href={wurl('/sides/')}>← Both sides</a></p>
+      <h1>{c.title}</h1>
+      <span class={`chip ${SIDES[c.side].chip}`}>{c.side === 'right' ? 'Argued from the right' : 'Argued from the left'}</span>
+      <p class="answer"><mark>{first}</mark> {more.join(' ')}</p>
+      <p class="note">The opposite case gets the same treatment: <a href={wurl(`/sides/${other.slug}/`)}>{other.title.toLowerCase()}</a>.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>The findings</h2>
+      <ol class="findings">
+        {c.findings.map((f) => (
+          <li class="def">
+            <h3>{f.h}</h3>
+            <p>{f.body}</p>
+            <p class="careful"><b>Where to be careful.</b> {f.careful}</p>
+            {f.num && <p class="note"><a href={wurl(`/numbers/${f.num}/`)}>The number and its sources</a></p>}
+            {f.src && <p class="note">Source: <a href={f.src.url} rel="noopener">{f.src.label}</a></p>}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>What the other side will say</h2>
+      <p>A sharp opponent has a real reply to every point. Knowing the replies makes the rest of the case harder to knock down.</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>{c.side === 'right' ? 'The claim' : 'Their reply'}</th><th>What's true in it</th><th>{c.side === 'right' ? 'The reply' : 'The answer'}</th></tr></thead>
+          <tbody>{c.replies.map(([x, y, z]) => <tr><td>{x}</td><td>{y}</td><td>{z}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap narrow">
+      <h2>Claims this side should drop</h2>
+      <ul class="says">
+        {c.avoid.map(([x, y]) => <li><b>{x}</b>{y}</li>)}
+      </ul>
+      <p style="margin-top:var(--space-6)"><a class="btn" href={wurl(`/sides/${other.slug}/`)}>Now read the other case</a></p>
+      <Wrong />
+    </div>
+  </section>
+</Wage>

@@ -1,0 +1,85 @@
+---
+// The home page tool: one question, several honest ways to count it, on a grid of 100 squares.
+import numbers from '../../data/wage/numbers.json';
+import { wurl } from '../../lib/wage.js';
+const pick = [
+  ['women-84-cents', "Women's pay", 'cents earned by a woman for each dollar a man earns'],
+  ['kids-and-their-parents', 'Kids and parents', 'out of 100 kids grew up to earn more than their parents'],
+  ['the-top-1-percent-income', 'The top 1%', 'of every $100 of income went to the top 1% of households'],
+  ['the-shrinking-middle', 'The middle class', 'out of 100 Americans'],
+];
+const items = pick.map(([slug, tab, line]) => {
+  const n = numbers.find((x) => x.slug === slug);
+  return { slug, tab, line, title: n.title, ways: n.ways, right: n.right.replace(/\s?\[\d+\]/g, ''), left: n.left.replace(/\s?\[\d+\]/g, ''), href: wurl(`/numbers/${slug}/`) };
+});
+const first = items[0];
+const w0 = first.ways[0];
+---
+<div class="count" id="count" data-items={JSON.stringify(items)}>
+  <div class="pills" role="group" aria-label="Pick a question" id="count-q">
+    {items.map((it, i) => <button class="pill" type="button" data-q={i} aria-pressed={i === 0 ? 'true' : 'false'}>{it.tab}</button>)}
+  </div>
+  <div class="count__body">
+    <div class="count__pick">
+      <h2 id="count-title">{first.title}</h2>
+      <p class="kick">Count it by</p>
+      <div class="count__ways" role="group" aria-label="Ways to count it" id="count-w">
+        {first.ways.map((w, i) => <button class="pill" type="button" data-w={i} aria-pressed={i === 0 ? 'true' : 'false'}>{w.label}</button>)}
+      </div>
+    </div>
+    <div class="count__show">
+      <div class="waffle" id="count-grid" role="img" aria-label={`${w0.show}: ${first.line}`}>
+        {Array.from({ length: 100 }, (_, i) => <i class={i < w0.value ? 'on' : ''}></i>)}
+      </div>
+      <div class="count__read" aria-live="polite">
+        <p class="bignum" id="count-big">{w0.show}</p>
+        <p id="count-line">{first.line}</p>
+        <p class="note" id="count-note">{w0.note}</p>
+        <p class="note" id="count-key" hidden><i class="sq was"></i> the earlier year <i class="sq on"></i> added since</p>
+      </div>
+    </div>
+  </div>
+  <div class="reads" style="margin-top:var(--space-6)">
+    <div class="read"><span class="chip cap">Right-leaning reading</span><p id="count-right">{first.right}</p></div>
+    <div class="read"><span class="chip soc">Left-leaning reading</span><p id="count-left">{first.left}</p></div>
+  </div>
+  <p style="margin:var(--space-4) 0 0"><a class="btn ghost" id="count-more" href={first.href}>See the sources for this number</a></p>
+</div>
+<script>
+  const el = document.getElementById('count');
+  const items = JSON.parse(el.dataset.items);
+  const $ = (id) => document.getElementById(id);
+  const cells = [...$('count-grid').children];
+  let q = 0, w = 0;
+  const paint = () => {
+    const it = items[q], way = it.ways[w];
+    const from = way.from ?? null;
+    cells.forEach((c, i) => { c.className = from != null && i < from ? 'was' : i < Math.round(way.value) ? 'on' : ''; });
+    $('count-grid').setAttribute('aria-label', `${way.show}: ${it.line}`);
+    $('count-big').textContent = way.show;
+    $('count-line').textContent = it.line;
+    $('count-note').textContent = way.note || '';
+    $('count-key').hidden = from == null;
+  };
+  const build = () => {
+    const it = items[q];
+    $('count-title').textContent = it.title;
+    $('count-w').innerHTML = it.ways.map((x, i) => `<button class="pill" type="button" data-w="${i}" aria-pressed="${i === w}">${x.label}</button>`).join('');
+    $('count-right').textContent = it.right;
+    $('count-left').textContent = it.left;
+    $('count-more').href = it.href;
+    paint();
+  };
+  $('count-q').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    q = +b.dataset.q; w = 0;
+    [...$('count-q').children].forEach((x, i) => x.setAttribute('aria-pressed', i === q));
+    build();
+  });
+  $('count-w').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    w = +b.dataset.w;
+    [...$('count-w').children].forEach((x, i) => x.setAttribute('aria-pressed', i === w));
+    paint();
+  });
+</script>

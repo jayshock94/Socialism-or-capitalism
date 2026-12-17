@@ -1,0 +1,172 @@
+{
+  "timeline": [
+    {
+      "when": "Aug 1979",
+      "what": "Paul Volcker takes over the Federal Reserve",
+      "detail": "The Fed let interest rates climb to fight inflation. Its key rate hit a record 20% in late 1980.",
+      "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures",
+      "src": "Federal Reserve History"
+    },
+    {
+      "when": "Jan 1981",
+      "what": "The federal minimum wage is set at $3.35",
+      "detail": "It wasn't raised again until April 1990, while prices kept rising.",
+      "url": "https://www.ssa.gov/policy/docs/statcomps/supplement/2021/3b.html",
+      "src": "Social Security Administration"
+    },
+    {
+      "when": "1981",
+      "what": "The first Reagan tax cut",
+      "detail": "The top income tax rate fell from 70% to 50%.",
+      "url": "https://taxpolicycenter.org/publications/six-tax-laws-later",
+      "src": "Tax Policy Center"
+    },
+    {
+      "when": "1981 to 1982",
+      "what": "A deep recession",
+      "detail": "Unemployment peaked at 10.8%.",
+      "url": "https://fraser.stlouisfed.org/blog/?p=2106",
+      "src": "St. Louis Fed"
+    },
+    {
+      "when": "1983",
+      "what": "Union records begin",
+      "detail": "20.1% of workers were union members. By 2025 it was 10.0%, and 5.9% at private companies.",
+      "url": "https://www.bls.gov/news.release/union2.nr0.htm",
+      "src": "Bureau of Labor Statistics"
+    },
+    {
+      "when": "1986",
+      "what": "The Tax Reform Act",
+      "detail": "The top income tax rate fell from 50% to 28% by 1988. The corporate rate fell from 46% to 34%.",
+      "url": "https://benny.aeaweb.org/conference/2018/preliminary/powerpoint/D7eYD9bh",
+      "src": "Auten and Splinter slides"
+    },
+    {
+      "when": "After 1999",
+      "what": "Chinese imports surge",
+      "detail": "Researchers estimate 2.0 to 2.4 million US jobs were lost from 1999 to 2011.",
+      "url": "https://www.nber.org/papers/20395",
+      "src": "Acemoglu and others"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "skills",
+      "name": "Skills and technology",
+      "share": 75,
+      "shareLabel": "75% of the rise in wage inequality, 1980 to 2000",
+      "evidence": "The growing pay gap between college and non-college workers accounts for 75% of the rise in wage inequality from 1980 to 2000. Demand for educated workers kept rising, and around 1980 the supply of new graduates stopped keeping up.",
+      "objection": "The same authors find it explains only 38% from 2000 to 2017. It also explains the gap between workers better than it explains the top 1% pulling away from everyone.",
+      "sources": [
+        {
+          "label": "Autor, Goldin and Katz, 2020",
+          "url": "https://www.nber.org/papers/w26705"
+        },
+        {
+          "label": "Goldin and Katz",
+          "url": "https://www.nber.org/papers/w12984"
+        }
+      ]
+    },
+    {
+      "id": "taxes",
+      "name": "Tax cuts at the top",
+      "share": null,
+      "shareLabel": "The top rate fell from 70% to 28% in seven years",
+      "evidence": "Across 18 rich countries, the ones that cut top tax rates most saw the top 1%'s share rise most, with no faster growth. The authors' explanation is that lower rates made it more worthwhile for top earners to bargain hard for higher pay.",
+      "objection": "The 1986 law also changed where income gets reported. Owners had kept profits inside corporations when personal rates were 70%, and afterward that income moved onto personal returns. About a third of the measured rise in the top 1%'s share from 1962 to 2019 happened right around that reform.",
+      "sources": [
+        {
+          "label": "Piketty, Saez and Stantcheva",
+          "url": "https://www.nber.org/papers/w17616"
+        },
+        {
+          "label": "Auten and Splinter",
+          "url": "https://conference.nber.org/conf_papers/f100189/f100189.pdf"
+        }
+      ]
+    },
+    {
+      "id": "unions",
+      "name": "Weaker unions",
+      "share": 27,
+      "shareLabel": "A fifth to a third of the rise in wage inequality, 1973 to 2007",
+      "evidence": "Union membership halved after 1983. Its decline explains a fifth to a third of the rise in wage inequality from 1973 to 2007.",
+      "objection": "Scholars dispute which way the cause runs. Trade and technology may have shrunk unions, which would make union decline a symptom. Goldin and Katz give unions only a supporting role.",
+      "sources": [
+        {
+          "label": "Western and Rosenfeld",
+          "url": "https://www.hks.harvard.edu/publications/unions-norms-and-rise-us-wage-inequality"
+        },
+        {
+          "label": "Farber and others",
+          "url": "https://www.nber.org/papers/w24587"
+        }
+      ]
+    },
+    {
+      "id": "minimum",
+      "name": "A minimum wage that stood still",
+      "share": null,
+      "shareLabel": "Frozen at $3.35 from 1981 to 1990",
+      "evidence": "The federal minimum stayed at $3.35 for nine years while prices rose. Early research blamed it for two-thirds of the 1980s rise in inequality at the bottom.",
+      "objection": "A later reassessment found a real effect less than half that size and concluded most of the rise at the bottom came from market forces. A frozen minimum wage also can't explain anything at the top.",
+      "sources": [
+        {
+          "label": "Autor, Manning and Smith",
+          "url": "https://www.nber.org/papers/w16533.pdf"
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "name": "Trade",
+      "share": null,
+      "shareLabel": "2.0 to 2.4 million jobs, 1999 to 2011",
+      "evidence": "Chinese imports cost an estimated 2.0 to 2.4 million US jobs from 1999 to 2011, concentrated in particular towns.",
+      "objection": "The timing is late. The surge came two decades after 1979. For the earlier decades, the same researchers say technology mattered more than trade. One of the authors reportedly later called about 2 million an upper bound.",
+      "sources": [
+        {
+          "label": "Acemoglu and others",
+          "url": "https://www.nber.org/papers/20395"
+        },
+        {
+          "label": "Autor, Dorn and Hanson",
+          "url": "https://www.nber.org/system/files/working_papers/w18054/w18054.pdf"
+        },
+        {
+          "label": "Cato Institute on the estimate",
+          "url": "https://www.cato.org/blog/did-us-lose-24-million-jobs-china-imports.md",
+          "lean": "right"
+        }
+      ]
+    }
+  ],
+  "laws": [
+    {
+      "year": "1979",
+      "top": "35.1%",
+      "low": "9.3%",
+      "note": "Starting point"
+    },
+    {
+      "year": "1982",
+      "top": "26.8%",
+      "low": "9.8%",
+      "note": "The 1981 law takes effect"
+    },
+    {
+      "year": "1985",
+      "top": "26.1%",
+      "low": "11.8%",
+      "note": "Before the 1986 law"
+    },
+    {
+      "year": "1988",
+      "top": "28.6%",
+      "low": "10.2%",
+      "note": "The 1986 law takes effect"
+    }
+  ]
+}
