@@ -1,15 +1,17 @@
 /* ==========================================================
-   Who Owns It?  Site styles, built on Jay's Jolt design system.
+   Who Owns It?  Site styles, built on the Deed design system
+   (Jay's copy of Jolt, made for this site).
    Load order (see src/layouts/Base.astro):
-     1. jolt-tokens.css      colours, type, spacing, radius (don't edit)
-     2. jolt-components.css  Jolt's base and jt- components (don't edit)
-     3. this file            the site's own pieces, using Jolt tokens only
-   Jolt rules this file follows:
-   - Slate everywhere. Highlighter cyan (--mark) only behind dark ink,
+     1. deed-tokens.css      colours, type, spacing, radius (don't edit)
+     2. deed-components.css  Deed's base, jt- and dd- components (don't edit)
+     3. this file            the site's own pieces, using Deed tokens only
+   Deed rules this file follows:
+   - Slate chrome. The yellow highlighter (--mark) only behind dark ink,
      and only once per page.
-   - Categories are told apart by shape and words, never by colour:
-     capitalism = solid dot, socialism = ring, mixed = half-filled,
-     government pays or provides = square.
+   - A category is a colour, a shape and words, always all three:
+     capitalism = brown solid dot, socialism = teal ring,
+     mixed = half brown, half teal, government pays or provides = slate square.
+   - No red or blue for any category or side.
    - Cards are flat with a hairline. No coloured edges, no shadows.
    ========================================================== */
 
@@ -48,16 +50,20 @@ mark { background: var(--mark); color: var(--on-mark); border-radius: var(--radi
 
 /* category markers: shape carries the meaning, the label says it in words */
 .track i, .key i, .cheat dt i, .bins button i, .result h3 i, .chip::before, .tl li::before {
-  --_c: var(--text-2);
+  --_c: var(--pays-solid);
   display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--_c); flex: none;
 }
-.track i.wel, .key i.wel, .cheat i.wel, .bins i.wel, .result i.wel, .chip.wel::before, .chip.pub::before { border-radius: 2px; background: var(--text-3); width: 11px; height: 11px; }
-.track i.cap, .key i.cap, .cheat i.cap, .bins i.cap, .result i.cap, .chip.cap::before, .tl li::before { background: var(--text); }
-.track i.soc, .key i.soc, .cheat i.soc, .bins i.soc, .result i.soc, .chip.soc::before, .tl li.soc::before { background: var(--bg-surface); box-shadow: inset 0 0 0 3px var(--text); }
-.track i.mix, .key i.mix, .cheat i.mix, .bins i.mix, .result i.mix, .chip.mix::before { background: linear-gradient(90deg, var(--text) 50%, var(--bg-surface) 50%); box-shadow: inset 0 0 0 2px var(--text); }
+.track i.wel, .key i.wel, .cheat i.wel, .bins i.wel, .result i.wel, .chip.wel::before, .chip.pub::before { border-radius: 2px; background: var(--pays-solid); width: 11px; height: 11px; }
+.track i.cap, .key i.cap, .cheat i.cap, .bins i.cap, .result i.cap, .chip.cap::before, .tl li::before { background: var(--private-solid); }
+.track i.soc, .key i.soc, .cheat i.soc, .bins i.soc, .result i.soc, .chip.soc::before, .tl li.soc::before { background: var(--bg-surface); box-shadow: inset 0 0 0 3px var(--public-solid); }
+.track i.mix, .key i.mix, .cheat i.mix, .bins i.mix, .result i.mix, .chip.mix::before { background: linear-gradient(90deg, var(--private-solid) 50%, var(--public-solid) 50%); }
 
 /* chips are Jolt tags: words plus a shape */
 .chip { display: inline-flex; align-items: center; gap: var(--space-1-5); font-size: var(--text-sm); line-height: var(--lh-sm); font-weight: var(--weight-medium); padding: 3px var(--space-2); border-radius: var(--radius-mark); background: var(--neutral-tint); border: 1px solid var(--neutral-line); color: var(--text); }
+.chip.cap { background: var(--private-tint); border-color: var(--private-line); color: var(--private-text); }
+.chip.soc { background: var(--public-tint); border-color: var(--public-line); color: var(--public-text); }
+.chip.wel, .chip.pub { background: var(--pays-tint); border-color: var(--pays-line); color: var(--pays-text); }
+.chip.mix { background: var(--bg-surface); border-color: var(--line-control); }
 .chip::before { content: ''; width: 10px; height: 10px; }
 .chip.wel::before, .chip.pub::before { width: 9px; height: 9px; }
 
@@ -78,13 +84,13 @@ mark { background: var(--mark); color: var(--on-mark); border-radius: var(--radi
 .zones { padding: 0 var(--space-2) var(--space-2); border-bottom: 1px solid var(--line); margin-bottom: var(--space-1); }
 .zones div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: var(--text-sm); line-height: var(--lh-sm); font-weight: var(--weight-medium); color: var(--text-2); }
 .zones div span { text-align: center; }
-.zones div span:first-child { text-align: left; }
-.zones div span:last-child { text-align: right; }
+.zones div span:first-child { text-align: left; color: var(--private-text); }
+.zones div span:last-child { text-align: right; color: var(--public-text); }
 .row { align-items: center; width: 100%; min-height: var(--control-lg); padding: var(--space-1) var(--space-2); border: 0; border-radius: var(--radius-control); background: none; text-align: left; transition: background-color var(--dur-1) var(--ease); }
 .row:hover { background: var(--bg-hover); }
 .row[aria-expanded='true'] { background: var(--bg-selected); }
 .row .nm { font-size: var(--text-body); line-height: var(--lh-body); font-weight: var(--weight-medium); }
-.track { position: relative; display: block; height: 24px; background: linear-gradient(var(--line), var(--line)) 0 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 33.3% 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 66.6% 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 100% 0/1px 100% no-repeat; }
+.track { position: relative; display: block; height: 24px; background: linear-gradient(var(--line), var(--line)) 0 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 33.3% 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 66.6% 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 100% 0/1px 100% no-repeat, linear-gradient(90deg, var(--private-tint), var(--bg-surface) 40% 60%, var(--public-tint)); border-radius: var(--radius-mark); }
 .track i { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; }
 .track i.wel { width: 12px; height: 12px; margin: -6px 0 0 -6px; }
 .row[aria-expanded='true'] .track i { transform: scale(1.3); }

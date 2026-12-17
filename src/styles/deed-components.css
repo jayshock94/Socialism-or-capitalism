@@ -1,4 +1,4 @@
-/* Jolt components. Built on Whisker's base and components (jayshock94/barnaby, src/ds). Loaded after the tokens.
+/* Deed components. A copy of Jolt's (jayshock.com), with the ownership pieces added at the end. Loaded after the tokens.
    Every colour, size and radius here is a token. */
 
 :root { --ease: cubic-bezier(0.2, 0.8, 0.2, 1); --dur-1: 120ms; --dur-2: 200ms; --dur-3: 320ms; }
@@ -101,7 +101,7 @@ a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
 }
 
 /* ================= The mark ================= */
-/* Jolt's one loud thing: a cyan highlighter behind dark ink. One per page. */
+/* The one loud thing: a yellow highlighter behind dark ink. One per page. */
 mark, .jt-mark {
   background: var(--mark); color: var(--on-mark);
   padding: 0.06em 0.28em; margin: 0 -0.06em; border-radius: var(--radius-mark);
@@ -377,3 +377,40 @@ a.jt-listrow:hover { background: var(--bg-hover); }
   mark, .jt-mark, .jt-wordmark--marked { background: Highlight; color: HighlightText; forced-color-adjust: none; }
   .jt-dot { background: Highlight; forced-color-adjust: none; }
 }
+
+
+/* ================= Ownership: Deed's own pieces ================= */
+/* A category is always three things at once: a colour, a shape and words.
+   Capitalism: private colour, solid dot. Socialism: public colour, ring.
+   Mixed: half private, half public. Government pays or provides: pays colour, square. */
+
+.dd-shape { display: inline-block; flex: none; width: 12px; height: 12px; border-radius: var(--radius-full); }
+.dd-shape[data-cat="cap"] { background: var(--private-solid); }
+.dd-shape[data-cat="soc"] { background: var(--bg-surface); box-shadow: inset 0 0 0 3px var(--public-solid); }
+.dd-shape[data-cat="mix"] { background: linear-gradient(90deg, var(--private-solid) 50%, var(--public-solid) 50%); }
+.dd-shape[data-cat="pays"] { border-radius: 2px; width: 11px; height: 11px; background: var(--pays-solid); }
+
+/* CategoryTag: a Jolt tag in the category's tint, with its shape. */
+.dd-cat { display: inline-flex; align-items: center; gap: var(--space-1-5); padding: 3px var(--space-2); border-radius: var(--radius-mark); border: 1px solid var(--_line); background: var(--_tint); color: var(--_text); font-size: var(--text-sm); line-height: var(--lh-sm); font-weight: var(--weight-medium); --_tint: var(--pays-tint); --_line: var(--pays-line); --_text: var(--pays-text); }
+.dd-cat[data-cat="cap"] { --_tint: var(--private-tint); --_line: var(--private-line); --_text: var(--private-text); }
+.dd-cat[data-cat="soc"] { --_tint: var(--public-tint); --_line: var(--public-line); --_text: var(--public-text); }
+.dd-cat[data-cat="mix"] { --_tint: var(--bg-surface); --_line: var(--line-control); --_text: var(--text); }
+.dd-cat .dd-shape { width: 10px; height: 10px; }
+.dd-cat .dd-shape[data-cat="pays"] { width: 9px; height: 9px; }
+
+/* OwnershipScale: rows of examples, each placed from private (left) to public (right). */
+.dd-scale { background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: var(--space-4) var(--space-3) var(--space-3); }
+.dd-scale__zones, .dd-scale__row { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: var(--space-3); }
+.dd-scale__zones { padding: 0 var(--space-2) var(--space-2); border-bottom: 1px solid var(--line); font-size: var(--text-sm); line-height: var(--lh-sm); font-weight: var(--weight-medium); }
+.dd-scale__zones div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dd-scale__zones div span:nth-child(1) { color: var(--private-text); }
+.dd-scale__zones div span:nth-child(2) { color: var(--text-2); text-align: center; }
+.dd-scale__zones div span:nth-child(3) { color: var(--public-text); text-align: right; }
+.dd-scale__row { align-items: center; width: 100%; min-height: var(--control-lg); padding: var(--space-1) var(--space-2); border: 0; border-radius: var(--radius-control); background: none; text-align: left; font-size: var(--text-body); font-weight: var(--weight-medium); }
+.dd-scale__row:hover { background: var(--bg-hover); }
+.dd-scale__row[aria-expanded="true"] { background: var(--bg-selected); }
+.dd-scale__track { position: relative; height: 24px; background: linear-gradient(90deg, var(--private-tint), var(--bg-surface) 40% 60%, var(--public-tint)); border-radius: var(--radius-mark); }
+.dd-scale__track .dd-shape { position: absolute; top: 50%; width: 14px; height: 14px; transform: translate(-50%, -50%); }
+.dd-scale__track .dd-shape[data-cat="pays"] { width: 12px; height: 12px; }
+.dd-scale__row[aria-expanded="true"] .dd-shape { width: 18px; height: 18px; }
+@media (max-width: 560px) { .dd-scale__zones, .dd-scale__row { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); } .dd-scale__zones > span { display: none; } }

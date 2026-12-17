@@ -1,4 +1,4 @@
-/* Jolt: the icon set and the <jt-icon> element. Lucide strokes (ISC licence), the same set Whisker draws from. No framework. */
+/* Deed (from Jolt): the icon set and the <jt-icon> element. Lucide strokes (ISC licence), the same set Whisker draws from. No framework. */
 (function () {
   var ICONS = {
  "arrow-left": "<path d=\"m12 19-7-7 7-7\" /><path d=\"M19 12H5\" />",
@@ -56,5 +56,5 @@
     }
     window.customElements.define('jt-icon', JtIcon);
   }
-  window.Jolt = { ICONS: ICONS, icon: icon };
+  window.Deed = { ICONS: ICONS, icon: icon };
 })();

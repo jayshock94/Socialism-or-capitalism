@@ -26,7 +26,7 @@ Open the address it prints (usually http://localhost:4321). To make the finished
 | "Kinds you'll hear about" on the Learn page | `src/data/variants.json` |
 | Extra general sources for the Sources page | `src/data/sources.json` |
 | Site name, "Last updated" date, the "Spot something wrong?" link | `src/data/site.json` |
-| Look and feel | The site uses Jay's Jolt design system. `src/styles/jolt-tokens.css` and `src/styles/jolt-components.css` come from Jolt and shouldn't be edited here. The site's own pieces are in `src/styles/global.css`, using Jolt tokens only. Fonts and icons are in `public/jolt/`. |
+| Look and feel | The site uses Deed, Jay's copy of the Jolt design system made for this site (a Claude design system artifact). `src/styles/deed-tokens.css` and `src/styles/deed-components.css` come from Deed and shouldn't be edited here: change Deed, then copy them over. The site's own pieces are in `src/styles/global.css`, using Deed tokens only. Fonts and icons are in `public/deed/`. |
 | Page layouts | `src/pages/` |
 
 ## Add or edit an example

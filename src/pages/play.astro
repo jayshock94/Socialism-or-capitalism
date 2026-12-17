@@ -60,7 +60,7 @@ const shareUrl = new URL(url('/play/'), Astro.site).href;
   }
 
   function paint(ok, total) {
-    // The score card is a picture with no page around it, so it uses Jolt's marked wordmark.
+    // The score card is a picture with no page around it, so it uses Deed's marked wordmark.
     const c = document.getElementById('card'), x = c.getContext('2d');
     const css = getComputedStyle(document.documentElement);
     const v = (n) => css.getPropertyValue(n).trim();

@@ -1,6 +1,6 @@
 ---
-import '../styles/jolt-tokens.css';
-import '../styles/jolt-components.css';
+import '../styles/deed-tokens.css';
+import '../styles/deed-components.css';
 import '../styles/global.css';
 import site from '../data/site.json';
 import { url } from '../lib/site.js';
@@ -10,7 +10,7 @@ const fullTitle = title ? `${title} | ${site.name}` : `${site.name} ${site.tagli
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const og = new URL(url('/og.png'), Astro.site);
 const here = Astro.url.pathname;
-// Jolt: four sections at most, one word each. Play is linked from Home and Examples.
+// Deed (from Jolt): four sections at most, one word each. Play is linked from Home and Examples.
 const nav = [
   ['/learn/', 'Learn'],
   ['/explore/', 'Examples'],
@@ -41,8 +41,8 @@ const isHere = (p) => here === url(p) ? 'page' : here.startsWith(url(p)) ? 'true
     <meta name="twitter:image" content={og} />
     <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a101c" media="(prefers-color-scheme: dark)" />
-    <link rel="preload" href="/jolt/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <script is:inline src="/jolt/components.js" defer></script>
+    <link rel="preload" href="/deed/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script is:inline src="/deed/components.js" defer></script>
     <script is:inline>
       try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     </script>
