@@ -5,7 +5,7 @@ export const CATS = {
   mix: { name: 'Mixed', short: 'Some of each.' },
   wel: { name: 'Government pays or provides', short: 'Taxes fund it, but nobody new owns anything.' },
   pub: { name: 'Public service', short: 'Government runs it, taxes pay for it, nobody sells it.' },
-  soc: { name: 'Public or worker-owned business', short: 'The government, the workers or the members own a business.' },
+  soc: { name: 'Socialism', short: 'The government, the workers or the members own a business that sells things.' },
 };
 
 // Dot colour on the chart: public services share the grey of "government pays".

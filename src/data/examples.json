@@ -8,7 +8,7 @@
     "home": true,
     "own": "A private owner",
     "pay": "Customers",
-    "answer": "Yes. This is capitalism in its plainest form.",
+    "answer": "Yes, about as plainly as it gets.",
     "why": "Somebody owns it, sells you eggs or nails, and keeps whatever's left over. Private ownership of a business that's run for profit is the textbook definition of capitalism. [1]",
     "says": [],
     "game": { "name": "A family-owned hardware store", "hint": "A family owns it and sells to customers.", "answers": ["cap"], "why": "Private owners, selling for profit. Plain capitalism." },
@@ -38,10 +38,10 @@
     "own": "Private shareholders",
     "pay": "Customers",
     "answer": "Yes. It's huge and heavily regulated, but privately owned and run for profit.",
-    "why": "Jeff Bezos founded Amazon in 1994. It's publicly traded, Bezos still holds roughly 9% of it, and it's the second-largest private employer in the country. [1] Rules change how a company behaves. They don't change who owns it.",
+    "why": "Jeff Bezos founded Amazon in 1994. It's publicly traded, Bezos still holds roughly 9% of it, and it's the second-largest private employer in the country. [1]",
     "says": [
-      { "who": "A common critique from the left", "text": "A company this big has too much power over workers and sellers, and that's capitalism's fault." },
-      { "who": "A common reply from the right", "text": "It got big because customers kept choosing it, and that's how markets are supposed to work." }
+      { "who": "The left's complaint", "text": "A company this big has too much power over workers and sellers, and that's capitalism's fault." },
+      { "who": "The right's answer", "text": "It got big because customers kept choosing it, and that's how markets are supposed to work." }
     ],
     "game": { "name": "Amazon", "hint": "Huge, powerful and heavily regulated.", "answers": ["cap"], "why": "Size and regulation don't change who owns it. Private shareholders, run for profit." },
     "sources": [{ "label": "Wikipedia: Amazon (company)", "url": "https://en.wikipedia.org/wiki/Amazon_(company)" }]
@@ -57,8 +57,8 @@
     "answer": "Yes. A family and other shareholders own it, and it sells things for profit.",
     "why": "Walmart is publicly traded, with the Walton family holding about 45% of the shares. It has around 2.1 million employees, which makes it the largest private employer in the world. [1]",
     "says": [
-      { "who": "A common critique from the left", "text": "When workers at a profitable company rely on public benefits, taxpayers are subsidizing the owners." },
-      { "who": "A common reply from the right", "text": "Low prices help poor families most, and the jobs exist because the business works." }
+      { "who": "The left's complaint", "text": "When workers at a profitable company rely on public benefits, taxpayers are subsidizing the owners." },
+      { "who": "The right's answer", "text": "Low prices help poor families most, and the jobs exist because the business works." }
     ],
     "game": { "name": "Walmart", "hint": "The Walton family holds close to half the shares.", "answers": ["cap"], "why": "Private owners, selling for profit." },
     "sources": [{ "label": "Wikipedia: Walmart", "url": "https://en.wikipedia.org/wiki/Walmart" }]
@@ -72,7 +72,7 @@
     "pos": 12,
     "own": "Nothing changes hands. Employers stay privately owned",
     "pay": "Employers",
-    "answer": "No. It's a rule private businesses have to follow. Nobody's ownership changes.",
+    "answer": "No. It's a rule that private businesses have to follow.",
     "why": "Franklin Roosevelt signed the federal minimum wage into law in 1938. [1] The federal rate has been $7.25 an hour since July 2009, and many states set theirs higher. [2] A wage floor is regulation. The businesses paying it are still privately owned and still run for profit.",
     "says": [
       { "who": "Critics on the right", "text": "When government sets the price of labor, it distorts the market and can cost some people their jobs." },
@@ -93,12 +93,12 @@
     "own": "Private farmers and farm companies",
     "pay": "Customers, plus federal payments",
     "answer": "No. Farms stay private. The government sends them money.",
-    "why": "The USDA counted $27.9 billion in direct government payments to farms in 2025 and forecast $43.6 billion for 2026. [1] The farms are still privately owned and still sell crops for profit. This is the government paying, and the ownership stays where it was.",
+    "why": "The USDA counted $27.9 billion in direct government payments to farms in 2025 and forecast $43.6 billion for 2026. [1] The farms are still privately owned and still sell crops for profit.",
     "says": [
       { "who": "Free-market critics", "text": "It's corporate welfare. Farmers should live or die by the market like any other business." },
       { "who": "Supporters in both parties", "text": "Weather and trade fights can wipe out a good farmer, and a country needs a stable food supply." }
     ],
-    "game": { "name": "Farm subsidies", "hint": "Federal payments to private farms.", "answers": ["wel", "mix"], "why": "The farms stay private and the government sends money. Government pays, though mixed is fair too." },
+    "game": { "name": "Farm subsidies", "hint": "Federal payments to private farms.", "answers": ["wel", "mix"], "why": "The farms stay private and the government sends checks. You could argue for mixed, too." },
     "sources": [{ "label": "USDA Economic Research Service: farm sector income forecast", "url": "https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances/farm-sector-income-forecast" }]
   },
   {
@@ -169,7 +169,7 @@
     "own": "Private insurance companies",
     "pay": "Customers, with tax subsidies",
     "answer": "No. Private insurers sell the plans. The government sets rules and helps some people pay.",
-    "why": "On the Affordable Care Act marketplaces, insurers design and sell the plans, and a tax credit on a sliding scale lowers premiums for people who qualify. The bigger, temporary version of those credits expired at the end of 2025, and KFF found average premium payments rose 58% the next year. [1] More government involvement, same private owners.",
+    "why": "On the Affordable Care Act marketplaces, insurers design and sell the plans, and a tax credit on a sliding scale lowers premiums for people who qualify. The bigger, temporary version of those credits expired at the end of 2025, and KFF found average premium payments rose 58% the next year. [1]",
     "says": [
       { "who": "Critics on the right", "text": "Mandates and rules hand the government a lot of control over healthcare, even if it doesn't own anything." },
       { "who": "Critics on the left", "text": "It props up private insurers when a public plan would be simpler." }
@@ -200,7 +200,7 @@
     "own": "Mostly private hospitals, doctors and insurers",
     "pay": "Government covers about half. Households and employers cover the rest",
     "answer": "No. It's a mix, and people on the left and the right both say so.",
-    "why": "The US spent about $5.7 trillion on health in 2025. The federal government paid 32% of that and state and local governments another 16%. [1] Michael Cannon of the libertarian Cato Institute argues that government sets prices for more than half of the spending. [2] Paul Krugman, from the left, says no modern country leaves healthcare entirely to markets. [3] They want opposite fixes, but they agree on what it is now.",
+    "why": "The US spent about $5.7 trillion on health in 2025. The federal government paid 32% of that and state and local governments another 16%. [1] Michael Cannon of the libertarian Cato Institute argues that government sets prices for more than half of the spending. [2] Paul Krugman, from the left, says no modern country leaves healthcare entirely to markets. [3] They'd fix it in opposite ways.",
     "says": [
       { "who": "The free-market view", "text": "Costs are high because government distorts prices. Get it out of the way. [2]" },
       { "who": "The view from the left", "text": "Healthcare fails the conditions markets need, because patients can't judge what they're buying. Government should do more. [3]" }
@@ -222,7 +222,7 @@
     "own": "Mostly private doctors and hospitals. The insurance is federal",
     "pay": "Taxes and premiums",
     "answer": "No. The government is the insurer, but the doctors and hospitals are mostly private.",
-    "why": "Lyndon Johnson signed Medicare into law in 1965. Opponents had been calling the idea “socialized medicine” for years by then. [1] It now accounts for about a fifth of all US health spending. [2] What the government runs here is the insurance. It pays the bills, and mostly private doctors and hospitals do the work.",
+    "why": "Lyndon Johnson signed Medicare into law in 1965. Opponents had been calling the idea “socialized medicine” for years by then. [1] It now accounts for about a fifth of all US health spending. [2] The government's part is the insurance. The care itself mostly comes from private doctors and hospitals.",
     "says": [
       { "who": "Critics on the right", "text": "In a 1961 recording for the American Medical Association, Ronald Reagan warned programs like it would keep growing until the country woke up to socialism. [1]" },
       { "who": "Supporters on the left", "text": "It works, people like it, and it should cover everyone." }
@@ -259,12 +259,12 @@
     "own": "Nobody owns a business here. It's a federal program",
     "pay": "Payroll taxes",
     "answer": "No. It's a tax-funded benefit, and the government isn't running a business.",
-    "why": "Franklin Roosevelt signed the Social Security Act in August 1935. Payroll taxes go into trust funds, and checks come out to about 67 million people. [1] Money moves from workers to retirees. No factory, store or bank changes hands, which is why this counts as the welfare state.",
+    "why": "Franklin Roosevelt signed the Social Security Act in August 1935. Payroll taxes go into trust funds, and checks come out to about 67 million people. [1] It moves money from workers to retirees, and the government doesn't own a business anywhere in it. That's the welfare state.",
     "says": [
       { "who": "Critics on the right", "text": "People should be able to invest their own retirement money." },
       { "who": "Supporters on the left", "text": "It keeps millions of older people out of poverty, and it's earned through a lifetime of payroll taxes." }
     ],
-    "game": { "name": "Social Security", "hint": "Monthly checks for retirees.", "answers": ["wel"], "why": "Money goes in as taxes and comes out as checks. The government isn't running a business here. This is the welfare state." },
+    "game": { "name": "Social Security", "hint": "Monthly checks for retirees.", "answers": ["wel"], "why": "Money goes in as taxes and comes out as checks. Welfare state, not socialism." },
     "sources": [{ "label": "Wikipedia: Social Security (United States)", "url": "https://en.wikipedia.org/wiki/Social_Security_(United_States)" }]
   },
   {
@@ -277,12 +277,12 @@
     "own": "Food and products bought from private companies",
     "pay": "Taxes",
     "answer": "No. Schools buy things from private companies and hand them out.",
-    "why": "The National School Lunch Program served more than 4.8 billion lunches in 2024 at a cost of $17.7 billion. The USDA reimburses schools for the meals. [1] As of mid-2024, 21 states required schools to stock pads and tampons for students. [2] Taxes cover it, and no one's ownership changes.",
+    "why": "The National School Lunch Program served more than 4.8 billion lunches in 2024 at a cost of $17.7 billion. The USDA reimburses schools for the meals. [1] As of mid-2024, 21 states required schools to stock pads and tampons for students. [2]",
     "says": [
       { "who": "Critics on the right", "text": "Families should cover this, and universal programs spend money on kids who don't need the help." },
       { "who": "Supporters on the left", "text": "Kids can't learn hungry or while missing class, and making it universal removes the stigma." }
     ],
-    "game": { "name": "Free period products in schools", "hint": "Free for students.", "answers": ["wel"], "why": "Schools buy them from private companies and give them away. The government pays. Ownership doesn't change." },
+    "game": { "name": "Free period products in schools", "hint": "Free for students.", "answers": ["wel"], "why": "Schools buy them from private companies and give them away. The government pays for it." },
     "sources": [
       { "label": "USDA Economic Research Service: National School Lunch Program", "url": "https://www.ers.usda.gov/topics/food-nutrition-assistance/child-nutrition-programs/national-school-lunch-program" },
       { "label": "Education Week: states that require free period products in schools", "url": "https://www.edweek.org/leadership/states-that-require-period-products-for-free-in-schools/2024/06" }
@@ -293,14 +293,14 @@
     "name": "Green Bay Packers",
     "question": "Are the Green Bay Packers socialist?",
     "cat": "soc",
-    "label": "Owned by its fans",
+    "label": "Co-op, sort of",
     "pos": 62,
     "own": "About 539,000 fan shareholders, through a nonprofit corporation",
     "pay": "Tickets, TV money and merchandise",
     "answer": "Not exactly. Fans own the team through a nonprofit, which makes it closer to a co-op.",
-    "why": "The Packers belong to a publicly held nonprofit corporation with 538,967 stockholders as of 2022. The shares pay no dividends, can't be traded, and nobody can hold more than about 4%. NFL rules actually ban this kind of ownership. The Packers were grandfathered in. [1] The government isn't involved, and the team competes in a very commercial league, so calling it socialism is a stretch. It's closer to a co-op.",
+    "why": "The Packers belong to a publicly held nonprofit corporation with 538,967 stockholders as of 2022. The shares pay no dividends, can't be traded, and nobody can hold more than about 4%. NFL rules actually ban this kind of ownership. The Packers were grandfathered in. [1] The government isn't involved, and the team competes in a very commercial league, so calling it socialism is a stretch.",
     "says": [],
-    "game": { "name": "Green Bay Packers", "hint": "Owned by hundreds of thousands of fans. No dividends.", "answers": ["soc", "mix"], "why": "Community ownership with no profit for owners is the co-op idea. It competes in a commercial league, so mixed is fair too." },
+    "game": { "name": "Green Bay Packers", "hint": "Owned by hundreds of thousands of fans. No dividends.", "answers": ["soc", "mix"], "why": "Fans own it and nobody profits, which is how a co-op works. It plays in a very commercial league, so we'll take mixed too." },
     "sources": [{ "label": "Wikipedia: Green Bay Packers, Inc.", "url": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc." }]
   },
   {
@@ -308,14 +308,14 @@
     "name": "REI",
     "question": "Is REI a co-op, and is that socialism?",
     "cat": "soc",
-    "label": "Owned by its members",
+    "label": "Co-op",
     "pos": 64,
     "own": "Its members, who pay a one-time fee",
     "pay": "Customers",
     "answer": "It's a consumer co-op. Members own it, and it competes like any other store.",
     "why": "Lloyd and Mary Anderson started REI in Seattle in 1938 with a few fellow climbers. Today it has about 24.5 million members, who pay a $30 lifetime fee, vote for the board and usually get back 10% of what they spent on full-price gear. [1] No outside investors, no government.",
     "says": [],
-    "game": { "name": "REI", "hint": "Customers pay $30 once and become member-owners.", "answers": ["soc", "mix"], "why": "Member-owned, no outside investors. That's a co-op. It sells in a regular market, so mixed works too." },
+    "game": { "name": "REI", "hint": "Customers pay $30 once and become member-owners.", "answers": ["soc", "mix"], "why": "Members own it and there are no outside investors. It sells gear like any other store, so mixed counts too." },
     "sources": [{ "label": "Wikipedia: REI", "url": "https://en.wikipedia.org/wiki/REI" }]
   },
   {
@@ -323,14 +323,14 @@
     "name": "Credit unions",
     "question": "Are credit unions socialism?",
     "cat": "soc",
-    "label": "Owned by its members",
+    "label": "Co-op",
     "pos": 66,
     "own": "Their members, one vote each",
     "pay": "Borrowers and account holders",
     "answer": "They're member-owned and not-for-profit, which makes them co-ops.",
     "why": "If you have an account at a credit union, you're one of its owners, and you get one vote for the board no matter how much money you keep there. About 101 million Americans are members. Credit unions are not-for-profit, and the National Credit Union Administration charters and insures the federal ones. [1]",
     "says": [],
-    "game": { "name": "A credit union", "hint": "Account holders are the owners. One member, one vote.", "answers": ["soc", "mix"], "why": "Member ownership with no outside investors. Socialists count that as social ownership. It still competes with banks, so mixed is fair." },
+    "game": { "name": "A credit union", "hint": "Account holders are the owners. One member, one vote.", "answers": ["soc", "mix"], "why": "Members own it, one vote each. Socialists count that as social ownership, but it competes with banks for customers, so mixed is also right." },
     "sources": [{ "label": "Wikipedia: Credit union", "url": "https://en.wikipedia.org/wiki/Credit_union" }]
   },
   {
@@ -338,7 +338,7 @@
     "name": "Farm and electric co-ops",
     "question": "Are co-ops socialism?",
     "cat": "soc",
-    "label": "Owned by its members",
+    "label": "Co-op",
     "pos": 68,
     "home": true,
     "own": "Their members",
@@ -346,7 +346,7 @@
     "answer": "By the textbook, sort of. Members own them, but they compete in ordinary markets.",
     "why": "The people who use a co-op own it. Electric co-ops alone serve 42 million people in 48 states, through about 830 local distribution co-ops, all not-for-profit and owned by their customers. [1] Philosophers who study socialism count worker and member co-ops as one form of it, because there's no separate class of owners. [2] No government is involved, though, and a co-op still has to win customers like any other business.",
     "says": [],
-    "game": { "name": "A worker-owned co-op", "hint": "The employees own the business.", "answers": ["soc", "mix"], "why": "Socialists count worker ownership as social ownership. It still sells in a regular market, so mixed is a fair answer too." },
+    "game": { "name": "A worker-owned co-op", "hint": "The employees own the business.", "answers": ["soc", "mix"], "why": "Socialists count worker ownership as social ownership. It still has to sell in a regular market, so we'll take mixed." },
     "sources": [
       { "label": "NRECA: electric co-op fact sheet", "url": "https://www.electric.coop/electric-cooperative-fact-sheet" },
       { "label": "Stanford Encyclopedia of Philosophy: Socialism", "url": "https://plato.stanford.edu/entries/socialism/" }
@@ -362,12 +362,12 @@
     "own": "The state of Alaska, through a state-owned corporation",
     "pay": "Oil and mining revenue, plus investment returns",
     "answer": "It's public ownership of resource wealth, paid out to every resident.",
-    "why": "Alaska voters amended the state constitution in 1976, under Governor Jay Hammond, to put part of the state's oil and mining money into a permanent fund. A state-owned corporation manages it, and residents who've lived there a full year get a yearly dividend. It was $1,702 in 2024 and $1,000 in 2025. [1] The oil companies are still private. What's public is the state's share of the money.",
+    "why": "Alaska voters amended the state constitution in 1976, under Governor Jay Hammond, to put part of the state's oil and mining money into a permanent fund. A state-owned corporation manages it, and residents who've lived there a full year get a yearly dividend. It was $1,702 in 2024 and $1,000 in 2025. [1] The oil companies are still private. The public part is the state's cut of the money.",
     "says": [
-      { "who": "One reading", "text": "A government fund paying everyone a share of commonly owned wealth is about as socialist as American policy gets." },
-      { "who": "Another reading", "text": "It's the opposite. The state hands cash to individuals to spend however they like." }
+      { "who": "The case for calling it socialism", "text": "A government fund paying everyone a share of commonly owned wealth is about as socialist as American policy gets." },
+      { "who": "The case against", "text": "The state hands cash to individuals to spend however they like. That's closer to a tax rebate." }
     ],
-    "game": { "name": "Alaska Permanent Fund", "hint": "A state-owned fund pays residents a yearly oil dividend.", "answers": ["soc", "wel", "mix"], "why": "Publicly owned wealth is the socialist part. Cash to individuals looks like a benefit. This one has three fair answers." },
+    "game": { "name": "Alaska Permanent Fund", "hint": "A state-owned fund pays residents a yearly oil dividend.", "answers": ["soc", "wel", "mix"], "why": "The publicly owned fund is the socialist part, and the yearly check looks like a benefit. We'll take any of three answers." },
     "sources": [{ "label": "Wikipedia: Alaska Permanent Fund", "url": "https://en.wikipedia.org/wiki/Alaska_Permanent_Fund" }]
   },
   {
@@ -379,13 +379,13 @@
     "home": true,
     "own": "New York City, with private operators running them",
     "pay": "Shoppers. The city covers rent",
-    "answer": "For those five stores, yes. That's public ownership of a business.",
+    "answer": "For those five stores, yes. The city owns a business that sells groceries.",
     "why": "Mayor Zohran Mamdani, a member of the Democratic Socialists of America who took office in January 2026, plans five city-owned grocery stores, one in each borough. [2] The city is looking for private operators to run them rent-free in city buildings, with a set of staples priced 30% below typical retail. The first is supposed to open by the end of 2027. [1] The first site named was La Marqueta in East Harlem. [2]",
     "says": [
       { "who": "Critics", "text": "Subsidized stores could undercut the small grocers already there, and governments are bad at retail." },
       { "who": "The mayor's answer", "text": "A dense neighborhood has room for both. [1]" }
     ],
-    "game": { "name": "NYC's city-owned grocery stores", "hint": "The city owns them. Private operators run them.", "answers": ["soc", "mix"], "why": "City ownership makes it socialism for those five stores. Private operators running them makes mixed a fair call too." },
+    "game": { "name": "NYC's city-owned grocery stores", "hint": "The city owns them. Private operators run them.", "answers": ["soc", "mix"], "why": "The city owns them, so socialism. Private operators run them, so mixed counts too." },
     "sources": [
       { "label": "NPR: New York City's city-owned grocery stores", "url": "https://www.npr.org/2026/07/28/g-s1-135938/mamdani-nyc-grocery-stores" },
       { "label": "Wikipedia: Zohran Mamdani", "url": "https://en.wikipedia.org/wiki/Zohran_Mamdani" }
@@ -509,9 +509,9 @@
     "own": "Mostly city and local governments",
     "pay": "Customers, through water bills",
     "answer": "By the dictionary, mostly yes. Local governments own the business and sell the water.",
-    "why": "About 87% of Americans get their water from a publicly owned utility, and around 11% from a private one. [1] These utilities sell a product and send a bill, so they're businesses, and in most towns the owner is the public. Hardly anyone thinks of it as socialism, which says something about how the word gets used.",
+    "why": "About 87% of Americans get their water from a publicly owned utility, and around 11% from a private one. [1] These utilities sell a product and send a bill, so they're businesses, and in most towns the owner is the public. Hardly anyone calls it socialism, though.",
     "says": [],
-    "game": { "name": "Your city water utility", "hint": "The city owns it and bills you for water.", "answers": ["soc", "wel"], "why": "A government-owned business selling to customers fits the textbook definition. Plenty of people would call it a public service, and that's fair too." },
+    "game": { "name": "Your city water utility", "hint": "The city owns it and bills you for water.", "answers": ["soc", "wel"], "why": "A government-owned business selling to customers fits the textbook definition. Most people think of it as a public service, and we'll count that." },
     "sources": [{ "label": "Wikipedia: Water supply and sanitation in the United States", "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_the_United_States" }]
   },
   {
@@ -609,13 +609,13 @@
     "home": true,
     "own": "The federal government, which also employs the doctors",
     "pay": "Taxes",
-    "answer": "Yes. This is what “socialized medicine” actually means.",
-    "why": "The Veterans Health Administration runs 170 medical centers and nearly 1,200 outpatient sites for more than 9 million enrolled veterans. It calls itself the largest integrated health system in the country. [1] The government owns the hospitals and the doctors work for it. Britain's NHS hospitals work the same way. [2]",
+    "answer": "Yes. The government owns the hospitals and the doctors work for it.",
+    "why": "The Veterans Health Administration runs 170 medical centers and nearly 1,200 outpatient sites for more than 9 million enrolled veterans. It calls itself the largest integrated health system in the country. [1] That's socialized medicine in the strict sense. Britain's NHS hospitals work the same way. [2]",
     "says": [
       { "who": "Some on the right", "text": "Wait times and scandals show government-run care doesn't work, so veterans should get more private options." },
       { "who": "Some on the left", "text": "It shows a public system can deliver specialized care at scale." }
     ],
-    "game": { "name": "VA hospitals", "hint": "The government owns the hospitals and employs the doctors.", "answers": ["soc"], "why": "This one actually is socialized medicine." },
+    "game": { "name": "VA hospitals", "hint": "The government owns the hospitals and employs the doctors.", "answers": ["soc"], "why": "Government owns and runs it. That's socialized medicine." },
     "sources": [
       { "label": "US Department of Veterans Affairs: about VHA", "url": "https://department.va.gov/vha/about-us/" },
       { "label": "Wikipedia: National Health Service", "url": "https://en.wikipedia.org/wiki/National_Health_Service" }

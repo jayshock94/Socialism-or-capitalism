@@ -8,11 +8,11 @@ const cols = [
   ['left', 'What the left calls capitalism', 'Many of these involve a lot of government, or happen under every economic system.', 'l'],
 ];
 ---
-<Base title="Myths: where each side stretches the words" description="Five things the right calls socialism and five things the left calls capitalism. What each one actually is, and the best case for saying it anyway.">
+<Base title="Myths: where each side stretches the words" description="Five things the right calls socialism and five things the left calls capitalism. What each one is, and the best case for saying it anyway.">
   <section class="band sea">
     <div class="wrap">
       <h1>Where each side stretches the words</h1>
-      <p class="lede">On the right, government programs get called socialism. On the left, almost any economic problem gets blamed on capitalism. Each card below shows what the thing actually is, the best argument the people saying it have, and where they have a point. Five from each side, same treatment for both.</p>
+      <p class="lede">On the right, government programs get called socialism. On the left, almost anything wrong with the economy gets blamed on capitalism. Each page covers what the thing is, the best case for the claim, and where it holds up. Five from each side.</p>
     </div>
   </section>
   <section class="band">
@@ -23,7 +23,7 @@ const cols = [
           <p class="note" style="font-size:15px">{sub}</p>
           <ul class="grid" style="grid-template-columns:minmax(0,1fr)">
             {myths.filter((m) => m.side === side).map((m) => (
-              <li><a class={`card myth-${c}`} href={url(`/myths/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">See what it actually is →</span></a></li>
+              <li><a class={`card myth-${c}`} href={url(`/myths/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">Read more →</span></a></li>
             ))}
           </ul>
         </div>

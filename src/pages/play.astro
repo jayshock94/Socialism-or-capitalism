@@ -11,7 +11,7 @@ const shareUrl = new URL(url('/play/'), Astro.site).href;
   <section class="band">
     <div class="wrap">
       <h1>Sort it</h1>
-      <p class="lede">Put each one where you think it goes, then check the reasoning. A few have two fair answers. The order changes every round.</p>
+      <p class="lede">Sort each one, then read why. Some have more than one right answer, and the order shuffles every round.</p>
       <div class="game">
         <div class="gcard" id="game" data-items={JSON.stringify(items)} data-share={shareUrl} data-site={site.name}>
           <noscript><p>The game needs JavaScript. You can still <a href={url('/explore/')}>browse every example</a>.</p></noscript>

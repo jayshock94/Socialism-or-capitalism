@@ -10,7 +10,7 @@ const list = [...countries].sort((a, b) => a.pos - b.pos);
   <section class="band sea">
     <div class="wrap">
       <h1>Around the world</h1>
-      <p class="lede">The same question, asked of whole countries: who owns the businesses? Nobody sits at either end. The Nordic countries land close to the US, and a couple of cases are argued over by serious people.</p>
+      <p class="lede">Same question, whole countries: who owns the businesses? No country sits all the way at either end. Denmark and Sweden land closer to the US than their reputation suggests, and China and the Soviet Union are still argued about.</p>
       <ScaleChart items={list} folder="world" selected={0} countries />
       <p class="note" style="margin-top:14px">A dot is a rough judgment about ownership, not a grade. It says nothing about freedom, wealth or how well a country is run. <a href={url('/how-we-decide/')}>How we decide.</a></p>
     </div>

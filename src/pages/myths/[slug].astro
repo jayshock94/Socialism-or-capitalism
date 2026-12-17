@@ -9,7 +9,7 @@ export function getStaticPaths() {
 }
 const { m, prev, next } = Astro.props;
 const who = m.side === 'right' ? 'Heard on the right' : 'Heard on the left';
-const parts = [['What people say', m.say], ['What it actually is', m.is], ['The best case for saying it', m.best], ['Where they have a point', m.point]];
+const parts = [['What people say', m.say], ['What it is', m.is], ['The best case for saying it', m.best], ['Where they have a point', m.point]];
 ---
 <Base title={plain(m.claim).replace(/[“”]/g, '') + '? A fair look'} description={plain(m.is)}>
   <section class="band sea">

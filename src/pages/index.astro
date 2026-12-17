@@ -10,9 +10,9 @@ const home = examples.filter((x) => x.home).sort((a, b) => a.pos - b.pos);
 const start = home.findIndex((x) => x.slug === 'us-postal-service');
 const doors = [
   ['/learn/', 'Learn', 'The textbook definitions, the kinds people argue about, and where the two words came from.'],
-  ['/explore/', 'Explore the US', `${examples.length} American examples, from Walmart to the VA. Each one gets a straight answer.`],
-  ['/myths/', 'Myths', `${myths.length / 2} things the right calls socialism and ${myths.length / 2} things the left calls capitalism, checked.`],
-  ['/play/', 'Play', 'Sort real examples into the right pile and see how you do.'],
+  ['/explore/', 'Explore the US', `${examples.length} American examples, from Walmart to the VA.`],
+  ['/myths/', 'Myths', `Things the right calls socialism and things the left calls capitalism, ${myths.length / 2} of each.`],
+  ['/play/', 'Play', 'Sort real American examples into piles. It gets tricky around Medicare.'],
   ['/world/', 'Around the world', `${countries.length} countries on the same scale, from Singapore to North Korea.`],
 ];
 ---
@@ -20,7 +20,7 @@ const doors = [
   <section class="band sea">
     <div class="wrap">
       <h1>Socialism or capitalism? Start with who owns it.</h1>
-      <p class="lede">Strip away the yelling and both words answer one question: who owns the businesses that make and sell things? If private owners do, and they run them to make money, that's capitalism. If the public or the workers own them, that's socialism. Most of America sits somewhere in between. Tap a row to see why each example lands where it does.</p>
+      <p class="lede">Both words come down to one question: who owns the businesses that make and sell things? If private owners do, and they're in it for profit, that's capitalism. If the public or the workers own them, that's socialism. Most of what Americans fight about falls somewhere between the two. Tap a row to see where each example lands and why.</p>
       <ScaleChart items={home} folder="explore" selected={start} />
       <p class="note" style="margin-top:14px">Where a dot sits is a judgment call. <a href={url('/how-we-decide/')}>Here's how we make it.</a></p>
     </div>
@@ -30,7 +30,7 @@ const doors = [
       <h2>Where to go from here</h2>
       <ul class="grid">
         {doors.map(([p, t, d]) => (
-          <li><a class="card" href={url(p)}><h3>{t}</h3><p>{d}</p><span class="go">Open {t.toLowerCase()} →</span></a></li>
+          <li><a class="card" href={url(p)}><h3>{t}</h3><p>{d}</p><span class="go">Go →</span></a></li>
         ))}
       </ul>
     </div>
@@ -39,7 +39,7 @@ const doors = [
     <div class="wrap two">
       <div>
         <h2>Summary</h2>
-        <p>The US is a mixed economy. Most businesses are privately owned and run for profit. Around them sit public services, a few government-owned businesses and a big safety net. Both sides bend the words to help their case, so it pays to ask a couple of plain questions.</p>
+        <p>The US is a mixed economy. Most businesses are privately owned and run for profit, and around them you've got public services, a few government-owned businesses and a big safety net.</p>
         <Wrong />
       </div>
       <ul class="rules">
