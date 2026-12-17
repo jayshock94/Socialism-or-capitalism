@@ -26,7 +26,7 @@ Open the address it prints (usually http://localhost:4321). To make the finished
 | "Kinds you'll hear about" on the Learn page | `src/data/variants.json` |
 | Extra general sources for the Sources page | `src/data/sources.json` |
 | Site name, "Last updated" date, the "Spot something wrong?" link | `src/data/site.json` |
-| Colors and fonts | top of `src/styles/global.css` (the font is loaded in `src/layouts/Base.astro`) |
+| Look and feel | The site uses Jay's Jolt design system. `src/styles/jolt-tokens.css` and `src/styles/jolt-components.css` come from Jolt and shouldn't be edited here. The site's own pieces are in `src/styles/global.css`, using Jolt tokens only. Fonts and icons are in `public/jolt/`. |
 | Page layouts | `src/pages/` |
 
 ## Add or edit an example
@@ -71,4 +71,4 @@ Every page links to a GitHub issue form (`.github/ISSUE_TEMPLATE/correction.md`)
 
 ## The share picture
 
-`public/og.png` is the image that shows up when someone shares a link. To remake it, run `python3 scripts/make-og.py` (needs Python with Pillow).
+`public/og.png` is the image that shows up when someone shares a link, and `public/favicon.svg` is the tab icon. To remake both, run `python3 scripts/make-og.py` (needs Python with `pip install pillow fonttools brotli`).

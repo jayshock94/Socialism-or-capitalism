@@ -8,7 +8,7 @@ export const CATS = {
   soc: { name: 'Socialism', short: 'The government, the workers or the members own a business that sells things.' },
 };
 
-// Dot colour on the chart: public services share the grey of "government pays".
+// Marker shape on the chart: public services share the square of "government pays".
 export const dot = (cat) => (cat === 'pub' ? 'wel' : cat);
 export const chipLabel = (x) => x.label || CATS[x.cat].name;
 

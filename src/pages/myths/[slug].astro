@@ -10,13 +10,16 @@ export function getStaticPaths() {
 const { m, prev, next } = Astro.props;
 const who = m.side === 'right' ? 'Heard on the right' : 'Heard on the left';
 const parts = [['What people say', m.say], ['What it is', m.is], ['The best case for saying it', m.best], ['Where they have a point', m.point]];
+// The page's one highlight: the first sentence of "What it is".
+const lead = plain(m.is).split(/(?<=\.)\s/)[0];
 ---
 <Base title={plain(m.claim).replace(/[“”]/g, '') + '? A fair look'} description={plain(m.is)}>
-  <section class="band sea">
+  <section class="band">
     <div class="wrap">
       <p class="crumb"><a href={url('/myths/')}>← All myths</a></p>
-      <p class="kick">{who}</p>
       <h1>{m.claim}</h1>
+      <span class="chip">{who}</span>
+      <p class="answer"><mark>{lead}</mark></p>
     </div>
   </section>
   <section class="band">

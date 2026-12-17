@@ -9,7 +9,7 @@ const cols = [
 ];
 ---
 <Base title="Myths: where each side stretches the words" description="Five things the right calls socialism and five things the left calls capitalism. What each one is, and the best case for saying it anyway.">
-  <section class="band sea">
+  <section class="band">
     <div class="wrap">
       <h1>Where each side stretches the words</h1>
       <p class="lede">On the right, government programs get called socialism. On the left, almost anything wrong with the economy gets blamed on capitalism. Each page covers what the thing is, the best case for the claim, and where it holds up. Five from each side.</p>
@@ -20,10 +20,10 @@ const cols = [
       {cols.map(([side, h, sub, c]) => (
         <div>
           <h2>{h}</h2>
-          <p class="note" style="font-size:15px">{sub}</p>
+          <p class="note">{sub}</p>
           <ul class="grid" style="grid-template-columns:minmax(0,1fr)">
             {myths.filter((m) => m.side === side).map((m) => (
-              <li><a class={`card myth-${c}`} href={url(`/myths/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">Read more →</span></a></li>
+              <li><a class="card" href={url(`/myths/${m.slug}/`)}><h3>{m.claim}</h3><span class="go">What it is, and the best case for it</span></a></li>
             ))}
           </ul>
         </div>

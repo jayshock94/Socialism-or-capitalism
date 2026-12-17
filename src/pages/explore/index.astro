@@ -6,9 +6,9 @@ import { CATS, dot, chipLabel, url } from '../../lib/site.js';
 const list = [...examples].sort((a, b) => a.pos - b.pos);
 ---
 <Base title="Explore the US: is it socialism or capitalism?" description={`${examples.length} American examples sorted by who owns them and who pays, from Walmart and Medicare to the Post Office and the VA.`}>
-  <section class="band sea">
+  <section class="band">
     <div class="wrap">
-      <h1>Explore the US</h1>
+      <h1>Examples from the US</h1>
       <p class="lede">{examples.length} American examples people argue about, from Walmart to the VA, listed from most private to most public.</p>
       <div class="filters">
         <label class="sr" for="q">Search examples</label>
@@ -26,15 +26,16 @@ const list = [...examples].sort((a, b) => a.pos - b.pos);
       <ul class="grid" id="list" style="margin-top:8px">
         {list.map((x) => (
           <li data-cat={x.cat} data-text={`${x.name} ${x.question} ${chipLabel(x)}`.toLowerCase()}>
-            <a class={`card edge ${dot(x.cat)}`} href={url(`/explore/${x.slug}/`)}>
-              <span><span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span></span>
+            <a class="card" href={url(`/explore/${x.slug}/`)}>
               <h3>{x.question}</h3>
               <p>{x.answer}</p>
+              <span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span>
             </a>
           </li>
         ))}
       </ul>
-      <p id="none" hidden>Nothing matches that. Try a shorter search, or <a href={url('/how-we-decide/')}>suggest an example</a>.</p>
+      <p id="none" hidden>Nothing matches that. Try a shorter word, or <a href={url('/how-we-decide/')}>suggest an example</a>.</p>
+      <p style="margin-top:var(--space-6)"><a class="btn" href={url('/play/')}>Play the sorting game</a></p>
       <Wrong />
     </div>
   </section>

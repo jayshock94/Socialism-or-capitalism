@@ -17,7 +17,7 @@ const groups = [
 const total = uniq(groups.map((g) => g[1])).length;
 ---
 <Base title="Sources" description="Every source used on Who Owns It?, grouped by section, with links.">
-  <section class="band sea">
+  <section class="band">
     <div class="wrap narrow">
       <h1>Sources</h1>
       <p class="lede">{total} sources, all in one place. Each page also links its own sources right next to the claims they support.</p>
@@ -25,7 +25,7 @@ const total = uniq(groups.map((g) => g[1])).length;
   </section>
   <section class="band">
     <div class="wrap narrow srcs">
-      <p>We lean on government data, encyclopedias, original texts and news reports from outlets across the spectrum. Wikipedia links are there as readable starting points. Follow their footnotes for the primary material.</p>
+      <p>I lean on government data, encyclopedias, original texts and news reports from outlets across the spectrum. Wikipedia links are there as readable starting points. Follow their footnotes for the primary material.</p>
       {groups.map(([h, list]) => (
         <>
           <h2 style="margin-top:1.6em">{h}</h2>

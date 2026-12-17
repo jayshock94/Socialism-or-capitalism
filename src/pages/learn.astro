@@ -25,7 +25,7 @@ const groups = [['capitalism', 'Capitalism', '', 'Private people and companies o
       <div class="two" style="margin-top:20px">
         {groups.map(([key, name, cls, one, src]) => (
           <div class={`def ${cls}`}>
-            <h2 style={`color:var(--${cls ? 'pub' : 'pri'});font-size:26px`}>{name}</h2>
+            <h2>{name}</h2>
             <p class="one">{one}<a class="cite" href={src} rel="noopener" aria-label={`Source: Wikipedia, ${name}`}>[source]</a></p>
             <p class="kinds" id={`k-${key}`}>Kinds you'll hear about</p>
             <div class="pills" data-vars role="group" aria-labelledby={`k-${key}`}>
@@ -39,7 +39,7 @@ const groups = [['capitalism', 'Capitalism', '', 'Private people and companies o
     </div>
   </section>
 
-  <section class="band dark" id="label">
+  <section class="band" id="label">
     <div class="wrap">
       <h2>Label it yourself</h2>
       <p>Answer two questions, or tap an example to fill them in.</p>
@@ -51,7 +51,7 @@ const groups = [['capitalism', 'Capitalism', '', 'Private people and companies o
     <div class="wrap two" style="align-items:center">
       <div>
         <h2>What Americans think the word means has changed</h2>
-        <p>In 1949, about a third of Americans described socialism as government ownership or control. By 2018 only about one in six did, and “equality” had become the most common answer.</p>
+        <p>In 1949, about a third of Americans described socialism as government ownership or control. <mark>By 2018 only about one in six did, and “equality” had become the most common answer.</mark></p>
         <p class="note">Source: <a href={S.gallup} rel="noopener">Gallup, polls from 1949 and September 2018, written up by Frank Newport</a>.</p>
       </div>
       <div class="bars" role="img" aria-label="Bar chart. Government ownership or control: 34% in 1949, 17% in 2018. Equality: 12% in 1949, 23% in 2018.">
@@ -66,7 +66,7 @@ const groups = [['capitalism', 'Capitalism', '', 'Private people and companies o
     </div>
   </section>
 
-  <section class="band sea" id="history">
+  <section class="band" id="history">
     <div class="wrap narrow">
       <h2>Where the words came from</h2>
       <p>Both words are younger than the things they describe, and neither started out neutral. “Socialist” began with reformers describing themselves. “Capitalism” was coined mostly by its critics, and only later picked up by economists and by its own fans. <a class="cite" href={S.kocka} rel="noopener" aria-label="Source: Jürgen Kocka lecture">[source]</a></p>
@@ -79,13 +79,13 @@ const groups = [['capitalism', 'Capitalism', '', 'Private people and companies o
           </li>
         ))}
       </ol>
-      <p class="note">Brown dots are about the word capitalism. Teal dots are about socialism.</p>
+      <p class="note">Solid dots are about the word capitalism. Rings are about socialism.</p>
     </div>
   </section>
 
   <section class="band tight">
     <div class="wrap">
-      <h2>How we decide what goes where</h2>
+      <h2>How I decide what goes where</h2>
       <p>Every label on this site comes from two questions: who owns it, and who pays. <a href={url('/how-we-decide/')}>The method is written down here</a>, including the parts that are judgment calls.</p>
       <Wrong />
     </div>

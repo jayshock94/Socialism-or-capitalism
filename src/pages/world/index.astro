@@ -6,13 +6,13 @@ import countries from '../../data/countries.json';
 import { dot, url } from '../../lib/site.js';
 const list = [...countries].sort((a, b) => a.pos - b.pos);
 ---
-<Base title="Around the world: which countries are socialist?" description="Eleven countries on one ownership scale, from Singapore and Denmark to China, Cuba and the Soviet Union, with what their own leaders call it." sea>
-  <section class="band sea">
+<Base title="Around the world: which countries are socialist?" description="Eleven countries on one ownership scale, from Singapore and Denmark to China, Cuba and the Soviet Union, with what their own leaders call it.">
+  <section class="band">
     <div class="wrap">
       <h1>Around the world</h1>
       <p class="lede">Same question, whole countries: who owns the businesses? No country sits all the way at either end. Denmark and Sweden land closer to the US than their reputation suggests, and China and the Soviet Union are still argued about.</p>
       <ScaleChart items={list} folder="world" selected={0} countries />
-      <p class="note" style="margin-top:14px">A dot is a rough judgment about ownership, not a grade. It says nothing about freedom, wealth or how well a country is run. <a href={url('/how-we-decide/')}>How we decide.</a></p>
+      <p class="note" style="margin-top:var(--space-4)">A dot is a rough judgment about ownership, not a grade. It says nothing about freedom, wealth or how well a country is run. <a href={url('/how-we-decide/')}>How I decide.</a></p>
     </div>
   </section>
   <section class="band">
@@ -20,9 +20,9 @@ const list = [...countries].sort((a, b) => a.pos - b.pos);
       <h2>Country by country</h2>
       <ul class="grid">
         {list.map((c) => (
-          <li><a class={`card edge ${dot(c.cat)}`} href={url(`/world/${c.slug}/`)}>
-            <span><span class={`chip ${dot(c.cat)}`}>{c.label}</span></span>
+          <li><a class="card" href={url(`/world/${c.slug}/`)}>
             <h3>{c.question}</h3><p>{c.answer}</p>
+            <span class={`chip ${dot(c.cat)}`}>{c.label}</span>
           </a></li>
         ))}
       </ul>

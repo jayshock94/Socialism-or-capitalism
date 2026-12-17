@@ -14,8 +14,8 @@ const { items, folder, selected = 0, countries = false } = Astro.props;
           <span class="sr">{chipLabel(x)}</span>
         </button>
         <div class="inline" id={`d-${x.slug}`} hidden={i !== selected}>
-          <span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span>
           <h3>{x.name}</h3>
+          <p><span class={`chip ${dot(x.cat)}`}>{chipLabel(x)}</span></p>
           {countries ? (
             <p>{x.answer}</p>
           ) : (
@@ -30,7 +30,7 @@ const { items, folder, selected = 0, countries = false } = Astro.props;
       {countries ? (
         <><span><i class="mix"></i>Mixed or contested</span><span><i class="soc"></i>Mostly state-owned</span></>
       ) : (
-        <><span><i class="cap"></i>Capitalism</span><span><i class="mix"></i>Mixed</span><span><i></i>Government pays or provides</span><span><i class="soc"></i>Socialism</span></>
+        <><span><i class="cap"></i>Capitalism</span><span><i class="mix"></i>Mixed</span><span><i class="wel"></i>Government pays or provides</span><span><i class="soc"></i>Socialism</span></>
       )}
     </div>
   </div>

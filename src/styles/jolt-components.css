@@ -1,0 +1,379 @@
+/* Jolt components. Built on Whisker's base and components (jayshock94/barnaby, src/ds). Loaded after the tokens.
+   Every colour, size and radius here is a token. */
+
+:root { --ease: cubic-bezier(0.2, 0.8, 0.2, 1); --dur-1: 120ms; --dur-2: 200ms; --dur-3: 320ms; }
+
+/* ================= Base ================= */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-lg);
+  line-height: var(--lh-lg);
+  font-weight: var(--weight-regular);
+  color: var(--text);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-variant-numeric: slashed-zero;
+}
+
+h1, h2, h3, h4, p, ul, ol, figure, blockquote, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, svg, video { display: block; max-width: 100%; }
+button, input, textarea, select { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+
+/* A link is the same ink as the text around it. The underline says it is a link. */
+a { color: var(--text-link); text-decoration: underline; text-decoration-color: var(--line-control); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+::selection { background: var(--mark); color: var(--on-mark); }
+
+/* Focus: one ring, everywhere, only for keyboard users. Never remove it. */
+:where(a, button, input, textarea, select, summary, [tabindex], [role="button"]):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+:where([tabindex="-1"]):focus-visible { outline: none; }
+
+/* The skip link: the first thing a keyboard reaches, hidden until it has focus. It jumps past the header. */
+.jt-skip {
+  position: absolute; left: var(--space-4); top: var(--space-2); z-index: var(--z-pop);
+  padding: var(--space-2) var(--space-3); border-radius: var(--radius-control);
+  background: var(--bg-inverse); color: var(--on-inverse);
+  font-size: var(--text-md); line-height: var(--lh-md); font-weight: var(--weight-medium); text-decoration: none;
+  transform: translateY(-300%);
+}
+.jt-skip:focus-visible { transform: none; }
+
+/* ================= Type styles ================= */
+.jt-display-xl { font-size: clamp(var(--display), 1.6rem + 4.6vw, var(--display-xl)); line-height: 1.06; font-weight: var(--weight-black); letter-spacing: -0.03em; text-wrap: balance; }
+.jt-display { font-size: clamp(var(--title-lg), 1.4rem + 2.6vw, var(--display)); line-height: 1.1; font-weight: var(--weight-black); letter-spacing: -0.02em; text-wrap: balance; }
+.jt-title-lg { font-size: var(--title-lg); line-height: var(--lh-title-lg); font-weight: var(--weight-black); letter-spacing: -0.015em; text-wrap: balance; }
+.jt-title-md { font-size: var(--title-md); line-height: var(--lh-title-md); font-weight: var(--weight-bold); letter-spacing: -0.01em; text-wrap: balance; }
+.jt-title-sm { font-size: var(--title-sm); line-height: var(--lh-title-sm); font-weight: var(--weight-bold); letter-spacing: -0.005em; }
+.jt-lede { font-size: var(--text-lede); line-height: var(--lh-lede); text-wrap: pretty; }
+.jt-text-lg { font-size: var(--text-lg); line-height: var(--lh-lg); }
+.jt-body { font-size: var(--text-body); line-height: var(--lh-body); }
+.jt-text { font-size: var(--text-md); line-height: var(--lh-md); }
+.jt-small { font-size: var(--text-sm); line-height: var(--lh-sm); }
+.jt-xs { font-size: var(--text-xs); line-height: var(--lh-xs); }
+.jt-strong { font-weight: var(--weight-medium); }
+.jt-bold { font-weight: var(--weight-bold); }
+.jt-dim { color: var(--text-2); }
+.jt-faint { color: var(--text-3); }
+.jt-mono { font-family: var(--font-mono); font-size: 0.94em; font-variant-ligatures: none; }
+.jt-nums { font-variant-numeric: tabular-nums slashed-zero; }
+.jt-measure { max-width: var(--measure); }
+.jt-break { overflow-wrap: anywhere; }
+
+/* Read by screen readers, not shown. */
+.jt-sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
+/* ================= Small layout helpers ================= */
+.jt-stack { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; }
+.jt-stack[data-gap="1"] { gap: var(--space-1); }
+.jt-stack[data-gap="2"] { gap: var(--space-2); }
+.jt-stack[data-gap="3"] { gap: var(--space-3); }
+.jt-stack[data-gap="6"] { gap: var(--space-6); }
+.jt-stack[data-gap="8"] { gap: var(--space-8); }
+.jt-row { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+.jt-row[data-gap="1"] { gap: var(--space-1); }
+.jt-row[data-gap="3"] { gap: var(--space-3); }
+.jt-row[data-gap="4"] { gap: var(--space-4); }
+.jt-row[data-wrap] { flex-wrap: wrap; }
+.jt-row[data-align="start"] { align-items: flex-start; }
+.jt-row[data-align="baseline"] { align-items: baseline; }
+.jt-row[data-justify="between"] { justify-content: space-between; }
+.jt-grow { flex: 1 1 0; min-width: 0; }
+.jt-noshrink { flex-shrink: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* ================= The mark ================= */
+/* Jolt's one loud thing: a cyan highlighter behind dark ink. One per page. */
+mark, .jt-mark {
+  background: var(--mark); color: var(--on-mark);
+  padding: 0.06em 0.28em; margin: 0 -0.06em; border-radius: var(--radius-mark);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+mark a, .jt-mark a { color: inherit; text-decoration-color: currentColor; }
+a.jt-mark { text-decoration: none; transition: background-color var(--dur-1) var(--ease); }
+a.jt-mark:hover { background: var(--mark-hover); }
+
+.jt-status { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-md); line-height: var(--lh-md); color: var(--text-2); }
+.jt-dot { flex-shrink: 0; width: 8px; height: 8px; border-radius: var(--radius-full); background: var(--mark); box-shadow: 0 0 0 1px var(--mark-edge); }
+
+.jt-wordmark { display: inline-block; font-size: var(--text-prose); line-height: 1; font-weight: var(--weight-black); letter-spacing: -0.02em; color: var(--text); text-decoration: none; white-space: nowrap; }
+.jt-wordmark--marked { padding: 0.3em 0.5em 0.32em; background: var(--mark); color: var(--on-mark); border-radius: var(--radius-mark); box-shadow: inset 0 0 0 1px var(--mark-edge); }
+
+/* ================= Actions ================= */
+.jt-btn {
+  --_bg: var(--bg-surface); --_fg: var(--text); --_bd: var(--line-control); --_bg-hover: var(--bg-hover); --_bg-press: var(--bg-pressed);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: var(--control-md); padding: 0 var(--space-4);
+  border: 1px solid var(--_bd); border-radius: var(--radius-control);
+  background: var(--_bg); color: var(--_fg);
+  font-size: var(--text-md); line-height: var(--lh-md); font-weight: var(--weight-medium);
+  text-decoration: none; white-space: nowrap; user-select: none;
+  transition: background-color var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease);
+}
+.jt-btn:hover { background: var(--_bg-hover); }
+.jt-btn:active { background: var(--_bg-press); }
+.jt-btn--primary { --_bg: var(--action); --_fg: var(--on-action); --_bd: transparent; --_bg-hover: var(--action-hover); --_bg-press: var(--action-pressed); }
+.jt-btn--quiet { --_bg: transparent; --_bd: transparent; }
+.jt-btn--sm { min-height: var(--control-sm); padding: 0 var(--space-3); font-size: var(--text-sm); line-height: var(--lh-sm); gap: var(--space-1-5); }
+.jt-btn--lg { min-height: var(--control-lg); padding: 0 var(--space-5); font-size: var(--text-body); }
+.jt-btn--block { display: flex; width: 100%; }
+.jt-btn--icon { padding: 0; width: var(--control-md); }
+.jt-btn--icon.jt-btn--sm { width: var(--control-sm); }
+.jt-btn--icon.jt-btn--lg { width: var(--control-lg); }
+.jt-btn:disabled, .jt-btn[aria-disabled="true"] { background: var(--action-disabled); color: var(--on-action-disabled); border-color: transparent; cursor: not-allowed; }
+.jt-btn--quiet:disabled, .jt-btn--quiet[aria-disabled="true"] { background: transparent; }
+.jt-btn[aria-pressed="true"] { background: var(--bg-selected); }
+@media (pointer: coarse) {
+  .jt-btn { min-height: var(--control-lg); }
+  .jt-btn--icon { width: var(--control-lg); }
+}
+
+/* Icons: Lucide strokes on a 24px grid. <jt-icon name="…"> draws one; the box is reserved before the script runs. */
+jt-icon { display: inline-flex; flex-shrink: 0; width: var(--icon-md); height: var(--icon-md); vertical-align: -0.2em; }
+jt-icon[size="sm"] { width: var(--icon-sm); height: var(--icon-sm); }
+jt-icon[size="lg"] { width: var(--icon-lg); height: var(--icon-lg); }
+.jt-icon, jt-icon svg { width: 100%; height: 100%; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+jt-icon[size="sm"] svg { stroke-width: 2; }
+
+/* A link in running text. Under the pointer it becomes a highlight. */
+.jt-link { border-radius: 2px; transition: background-color var(--dur-1) var(--ease), box-shadow var(--dur-1) var(--ease); }
+.jt-link:hover { background: var(--mark); color: var(--on-mark); text-decoration-color: var(--on-mark); text-decoration-thickness: 1px; box-shadow: 0 0 0 0.15em var(--mark); }
+.jt-link--strong { display: inline-flex; align-items: center; gap: var(--space-1-5); font-size: var(--text-md); line-height: var(--lh-md); font-weight: var(--weight-medium); }
+.jt-link--strong jt-icon { transition: transform var(--dur-1) var(--ease); }
+.jt-link--strong:hover jt-icon { transform: translateX(2px); }
+
+/* A tooltip names an icon-only control. The same words are always in aria-label. */
+[data-tip] { position: relative; }
+[data-tip]::after {
+  content: attr(data-tip); position: absolute; z-index: var(--z-pop); top: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  padding: var(--space-1) var(--space-2); border-radius: var(--radius-sheet); background: var(--bg-inverse); color: var(--on-inverse);
+  font-size: var(--text-xs); line-height: var(--lh-xs); font-weight: var(--weight-medium); white-space: nowrap; pointer-events: none;
+  opacity: 0; transition: opacity var(--dur-1) var(--ease);
+}
+[data-tip]:hover::after, [data-tip]:focus-visible::after { opacity: 1; transition-delay: 350ms; }
+[data-tip][data-tip-side="left"]::after { top: 50%; left: auto; right: calc(100% + 6px); transform: translateY(-50%); }
+@media (pointer: coarse) { [data-tip]::after { display: none; } }
+
+/* ================= Forms ================= */
+.jt-field { display: flex; flex-direction: column; gap: var(--space-1-5); min-width: 0; }
+.jt-label { font-size: var(--text-sm); line-height: var(--lh-sm); font-weight: var(--weight-medium); color: var(--text); }
+.jt-label small { font-size: inherit; font-weight: var(--weight-regular); color: var(--text-2); }
+.jt-hint { font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--text-2); }
+.jt-error { display: flex; gap: var(--space-1-5); align-items: flex-start; font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--bad-text); }
+.jt-error jt-icon { margin-top: 1px; }
+
+.jt-input, .jt-textarea, .jt-select {
+  width: 100%; min-height: var(--control-md); padding: 0 var(--space-3);
+  background: var(--bg-surface); color: var(--text);
+  border: 1px solid var(--line-control); border-radius: var(--radius-control);
+  font-size: var(--text-md); line-height: var(--lh-md);
+  transition: border-color var(--dur-1) var(--ease);
+}
+.jt-textarea { padding: var(--space-2) var(--space-3); min-height: 7rem; resize: vertical; font-size: var(--text-body); line-height: var(--lh-body); }
+.jt-input::placeholder, .jt-textarea::placeholder { color: var(--text-3); opacity: 1; }
+.jt-input:hover, .jt-textarea:hover, .jt-select:hover { border-color: var(--text-2); }
+.jt-input:focus-visible, .jt-textarea:focus-visible, .jt-select:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; border-color: var(--focus); }
+.jt-input[aria-invalid="true"], .jt-textarea[aria-invalid="true"] { border-color: var(--bad-solid); }
+.jt-input:disabled, .jt-textarea:disabled, .jt-select:disabled { background: var(--bg-well); color: var(--text-disabled); border-color: var(--line); cursor: not-allowed; }
+.jt-select { appearance: none; padding-right: var(--space-8); background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: calc(100% - 17px) 55%, calc(100% - 12px) 55%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
+@media (pointer: coarse) { .jt-input, .jt-select { min-height: var(--control-lg); font-size: 1rem; } .jt-textarea { font-size: 1rem; } }
+
+/* ================= Status ================= */
+/* A tag always has words, so colour is never the only signal. */
+.jt-tag {
+  --_tint: var(--neutral-tint); --_line: var(--neutral-line); --_text: var(--neutral-text);
+  display: inline-flex; align-items: center; gap: var(--space-1); vertical-align: middle;
+  min-height: 1.375rem; padding: 0 var(--space-2);
+  background: var(--_tint); color: var(--_text); border: 1px solid var(--_line); border-radius: var(--radius-mark);
+  font-size: var(--text-xs); line-height: var(--lh-xs); font-weight: var(--weight-medium); white-space: nowrap;
+}
+.jt-tag jt-icon { width: 0.875rem; height: 0.875rem; margin-left: -2px; }
+.jt-tag[data-tone="mark"] { --_tint: var(--mark); --_line: var(--mark-edge); --_text: var(--on-mark); }
+.jt-tag[data-tone="ok"] { --_tint: var(--ok-tint); --_line: var(--ok-line); --_text: var(--ok-text); }
+.jt-tag[data-tone="wait"] { --_tint: var(--wait-tint); --_line: var(--wait-line); --_text: var(--wait-text); }
+.jt-tag[data-tone="bad"] { --_tint: var(--bad-tint); --_line: var(--bad-line); --_text: var(--bad-text); }
+
+/* ================= Containers ================= */
+.jt-card { background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); }
+.jt-card--pad { padding: var(--space-5); }
+.jt-divider { height: 1px; border: 0; margin: 0; background: var(--line); }
+.jt-well { background: var(--bg-well); border-radius: var(--radius-control); padding: var(--space-3) var(--space-4); }
+
+.jt-list { display: flex; flex-direction: column; }
+.jt-list > * + * { border-top: 1px solid var(--line); }
+.jt-listrow { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-5); min-width: 0; color: inherit; text-decoration: none; font-size: var(--text-md); line-height: var(--lh-md); }
+a.jt-listrow:hover { background: var(--bg-hover); }
+
+.jt-code { padding: 1px var(--space-1); background: var(--bg-well); border-radius: var(--radius-mark); color: var(--text-2); font-family: var(--font-mono); font-size: 0.8125em; font-variant-ligatures: none; overflow-wrap: anywhere; }
+.jt-pre { margin: 0; padding: var(--space-3) var(--space-4); background: var(--bg-well); border-radius: var(--radius-control); color: var(--text); font-family: var(--font-mono); font-size: var(--text-sm); line-height: 1.55; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.jt-kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 1.375rem; height: 1.375rem; padding: 0 var(--space-1); border: 1px solid var(--line-strong); border-bottom-width: 2px; border-radius: 4px; background: var(--bg-surface); color: var(--text-2); font-family: var(--font-mono); font-size: var(--text-xs); line-height: 1; }
+
+/* The table: a screenshot lies on it, a step clear of the edges, with the one shadow in the system. */
+.jt-figure { display: flex; flex-direction: column; gap: var(--space-3); margin: 0; }
+.jt-figure__table { background: var(--bg-table); border-radius: var(--radius-panel); padding: var(--space-8); }
+.jt-sheet { display: block; width: 100%; height: auto; border-radius: var(--radius-sheet); box-shadow: var(--shadow-sheet); background: var(--frame-canvas); }
+.jt-figure--bleed .jt-figure__table { padding-bottom: 0; overflow: hidden; }
+.jt-figure--bleed .jt-sheet { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.jt-figure__caption { max-width: var(--measure); font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--text-2); }
+/* A screenshot may be a link to its own file, so the small text in it can be read full size on a phone. */
+.jt-zoom { display: block; border-radius: var(--radius-sheet); cursor: zoom-in; }
+/* A phone screenshot sits in the middle of its table at phone size. */
+.jt-figure--phone .jt-figure__table { display: flex; justify-content: center; }
+.jt-figure--phone .jt-figure__table > * { width: min(100%, 20rem); }
+
+/* A project card: the screenshot on the table, bottom off the edge, then what it is in one line. The whole card is the link. */
+.jt-project { position: relative; display: flex; flex-direction: column; min-width: 0; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-panel); overflow: hidden; transition: border-color var(--dur-1) var(--ease); }
+.jt-project:hover { border-color: var(--line-control); }
+.jt-project:has(.jt-project__link:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.jt-project__table { display: flex; align-items: flex-start; aspect-ratio: 16 / 9; max-width: 100%; padding: var(--space-6) var(--space-6) 0; background: var(--bg-table); overflow: hidden; }
+.jt-project__table .jt-sheet { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.jt-project__body { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); }
+.jt-project__head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
+/* A long name breaks onto a second line instead of running under the card's edge (large text on a small phone). */
+.jt-project__head > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.jt-project__link { color: inherit; text-decoration: none; }
+.jt-project__link::after { content: ""; position: absolute; inset: 0; }
+.jt-project__link:focus-visible { outline: none; }
+.jt-project__text { max-width: 52ch; font-size: var(--text-body); line-height: var(--lh-body); color: var(--text-2); }
+.jt-project__facts { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin-top: var(--space-2); font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--text-3); }
+@media (min-width: 52rem) {
+  .jt-project--feature { flex-direction: row-reverse; align-items: stretch; }
+  .jt-project--feature .jt-project__table { flex: 1 1 56%; aspect-ratio: auto; min-height: 20rem; padding: var(--space-8) 0 0 var(--space-8); }
+  .jt-project--feature .jt-project__table .jt-sheet { border-top-right-radius: 0; }
+  .jt-project--feature .jt-project__body { flex: 1 1 44%; justify-content: center; gap: var(--space-3); padding: var(--space-8); }
+  .jt-project--feature .jt-project__head { flex-direction: column-reverse; align-items: flex-start; }
+}
+
+/* Writing: a list of posts, newest first. */
+.jt-posts { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.jt-post { position: relative; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: var(--space-1) var(--space-6); padding: var(--space-5) 0; border-bottom: 1px solid var(--line); }
+.jt-post__date { font-size: var(--text-sm); line-height: var(--lh-title-sm); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.jt-post__title { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.jt-post__title a { text-decoration: none; }
+.jt-post__title a::after { content: ""; position: absolute; inset: 0; }
+.jt-post:hover .jt-post__title a { text-decoration: underline; text-decoration-thickness: 2px; }
+.jt-post__text { grid-column: 2; max-width: var(--measure); font-size: var(--text-body); line-height: var(--lh-body); color: var(--text-2); }
+
+/* Facts: the short answers at the top of a case study. */
+.jt-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--space-5) var(--space-6); padding: var(--space-5) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.jt-facts dt { font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--text-2); }
+.jt-facts dd { margin-top: var(--space-1); font-size: var(--text-md); line-height: var(--lh-md); font-weight: var(--weight-medium); }
+
+/* ================= Reading ================= */
+.jt-prose { max-width: var(--measure); font-size: var(--text-prose); line-height: var(--lh-prose); color: var(--text); text-wrap: pretty; }
+.jt-prose > * + * { margin-top: var(--space-5); }
+.jt-prose > h2 { margin-top: var(--space-12); font-size: var(--title-md); line-height: var(--lh-title-md); font-weight: var(--weight-bold); letter-spacing: -0.01em; text-wrap: balance; }
+.jt-prose > h3 { margin-top: var(--space-8); font-size: var(--title-sm); line-height: var(--lh-title-sm); font-weight: var(--weight-bold); letter-spacing: -0.005em; }
+.jt-prose > h2 + *, .jt-prose > h3 + * { margin-top: var(--space-3); }
+.jt-prose > :first-child { margin-top: 0; }
+.jt-prose ul, .jt-prose ol { padding-left: 1.3em; }
+.jt-prose ul { list-style: disc; }
+.jt-prose ol { list-style: decimal; }
+.jt-prose li + li { margin-top: var(--space-2); }
+.jt-prose li::marker { color: var(--text-3); }
+.jt-prose strong { font-weight: var(--weight-medium); }
+.jt-prose a { border-radius: 2px; transition: background-color var(--dur-1) var(--ease), box-shadow var(--dur-1) var(--ease); }
+.jt-prose a:hover { background: var(--mark); color: var(--on-mark); text-decoration-color: var(--on-mark); text-decoration-thickness: 1px; box-shadow: 0 0 0 0.15em var(--mark); }
+.jt-prose blockquote { padding-left: var(--space-5); border-left: 2px solid var(--line-strong); color: var(--text-2); }
+.jt-prose hr { height: 1px; border: 0; margin: var(--space-10) 0; background: var(--line); }
+.jt-prose code { padding: 1px var(--space-1); background: var(--bg-well); border-radius: var(--radius-mark); color: var(--text-2); font-family: var(--font-mono); font-size: 0.8125em; font-variant-ligatures: none; overflow-wrap: anywhere; }
+.jt-prose > figure { margin-top: var(--space-8); margin-bottom: var(--space-8); }
+.jt-prose .jt-figure__caption { margin-top: 0; }
+.jt-prose .jt-notice { font-size: var(--text-md); line-height: var(--lh-md); }
+/* A block of code inside long text is set like the code block. */
+.jt-prose pre { margin-bottom: 0; padding: var(--space-3) var(--space-4); background: var(--bg-well); border-radius: var(--radius-control); font-family: var(--font-mono); font-size: var(--text-sm); line-height: var(--lh-sm); overflow-x: auto; }
+.jt-prose pre code { padding: 0; background: none; border-radius: 0; color: var(--text); font-size: inherit; overflow-wrap: normal; }
+/* A case study: the text keeps its measure, and a figure runs the width of the page. */
+.jt-prose--wide { max-width: none; }
+.jt-prose--wide > :not(figure) { max-width: var(--measure); }
+
+/* ================= Messages ================= */
+.jt-notice {
+  --_tint: var(--neutral-tint); --_line: var(--neutral-line); --_text: var(--text); --_icon: var(--neutral-icon);
+  display: flex; align-items: flex-start; gap: var(--space-3); padding: var(--space-3) var(--space-4);
+  background: var(--_tint); border: 1px solid var(--_line); border-radius: var(--radius-control); color: var(--_text);
+  font-size: var(--text-md); line-height: var(--lh-md);
+}
+.jt-notice > jt-icon { color: var(--_icon); margin-top: 0; }
+.jt-notice[data-tone="ok"] { --_tint: var(--ok-tint); --_line: var(--ok-line); --_icon: var(--ok-icon); }
+.jt-notice[data-tone="wait"] { --_tint: var(--wait-tint); --_line: var(--wait-line); --_icon: var(--wait-icon); }
+.jt-notice[data-tone="bad"] { --_tint: var(--bad-tint); --_line: var(--bad-line); --_icon: var(--bad-icon); }
+.jt-notice__title { font-weight: var(--weight-medium); }
+
+.jt-empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-3); padding: var(--space-10) var(--space-6); }
+.jt-empty__icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: var(--radius-control); background: var(--bg-well); color: var(--text-2); }
+.jt-empty__text { max-width: 44ch; color: var(--text-2); font-size: var(--text-body); line-height: var(--lh-body); }
+.jt-empty__actions { display: flex; gap: var(--space-2); margin-top: var(--space-2); flex-wrap: wrap; justify-content: center; }
+.jt-empty--left { align-items: flex-start; text-align: left; }
+.jt-empty--left .jt-empty__actions { justify-content: flex-start; }
+
+/* ================= Site ================= */
+.jt-header { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--bg-page); border-bottom: 1px solid var(--line); }
+.jt-header__in { display: flex; align-items: center; gap: var(--space-4); min-height: var(--header-height); max-width: var(--page-max); margin: 0 auto; padding: 0 var(--space-8); }
+.jt-nav { display: flex; align-items: center; gap: var(--space-1); margin-left: auto; min-width: 0; }
+.jt-nav__link { display: inline-flex; align-items: center; min-height: var(--control-md); padding: 0 var(--space-3); border-radius: var(--radius-control); color: var(--text-2); font-size: var(--text-md); line-height: var(--lh-md); font-weight: var(--weight-medium); text-decoration: none; white-space: nowrap; transition: background-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
+.jt-nav__link:hover { background: var(--bg-hover); color: var(--text); }
+/* "page" marks the page you are on. "true" marks its section when the page is deeper (a case study under Work). */
+.jt-nav__link[aria-current="page"], .jt-nav__link[aria-current="true"] { background: var(--bg-selected); color: var(--text); }
+
+.jt-page { width: 100%; max-width: var(--page-max); margin: 0 auto; padding: var(--space-12) var(--space-8) var(--space-16); display: flex; flex-direction: column; gap: var(--space-12); }
+.jt-page--reading { max-width: var(--reading-max); }
+.jt-section { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; }
+.jt-section__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.jt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-6); }
+
+.jt-intro { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-6); padding: var(--space-16) 0 var(--space-4); }
+.jt-intro__title { max-width: 18ch; }
+.jt-intro__lede { max-width: 40ch; color: var(--text-2); }
+.jt-intro__actions { display: flex; align-items: center; gap: var(--space-3) var(--space-5); flex-wrap: wrap; }
+
+/* The top of an inside page: title, lede, then buttons. */
+.jt-pagehead { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-5); max-width: var(--reading-max); }
+.jt-pagehead__lede { color: var(--text-2); }
+.jt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); }
+
+.jt-footer { border-top: 1px solid var(--line); background: var(--bg-page); }
+.jt-footer__in { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-6) var(--space-8); max-width: var(--page-max); margin: 0 auto; padding: var(--space-8); }
+.jt-footer__links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); font-size: var(--text-md); line-height: var(--lh-md); }
+.jt-footer__note { margin-top: var(--space-2); max-width: 52ch; font-size: var(--text-sm); line-height: var(--lh-sm); color: var(--text-3); }
+
+@media (max-width: 640px) {
+  .jt-header__in { flex-wrap: wrap; gap: 0 var(--space-3); padding: var(--space-2) var(--space-5) 0; }
+  .jt-header__in > .jt-wordmark { min-height: var(--control-lg); display: inline-flex; align-items: center; }
+  .jt-header__tools { margin-left: auto; }
+  .jt-nav { order: 3; flex: 0 0 100%; margin: 0 calc(-1 * var(--space-3)); padding-bottom: var(--space-2); overflow-x: auto; }
+  .jt-page { padding: var(--space-8) var(--space-5) var(--space-12); gap: var(--space-10); }
+  .jt-intro { padding-top: var(--space-10); }
+  .jt-figure__table { padding: var(--space-4); }
+  .jt-project__table { padding: var(--space-4) var(--space-4) 0; }
+  .jt-post { grid-template-columns: minmax(0, 1fr); }
+  .jt-post__date { line-height: var(--lh-sm); }
+  .jt-post__text { grid-column: 1; }
+  .jt-footer__in { padding: var(--space-6) var(--space-5); }
+  .jt-hide-sm { display: none !important; }
+}
+
+/* Windows high-contrast and similar: keep edges and the mark visible when colours are overridden. */
+@media (forced-colors: active) {
+  .jt-btn, .jt-tag, .jt-nav__link[aria-current="page"], .jt-nav__link[aria-current="true"] { border: 1px solid ButtonText; }
+  mark, .jt-mark, .jt-wordmark--marked { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+  .jt-dot { background: Highlight; forced-color-adjust: none; }
+}

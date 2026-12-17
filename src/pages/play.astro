@@ -17,11 +17,11 @@ const shareUrl = new URL(url('/play/'), Astro.site).href;
           <noscript><p>The game needs JavaScript. You can still <a href={url('/explore/')}>browse every example</a>.</p></noscript>
         </div>
         <aside class="cheat">
-          <h2 style="font-size:20px">Cheat sheet</h2>
+          <h2>Cheat sheet</h2>
           <dl>
             <dt><i class="cap"></i>Capitalism</dt><dd>Private owners, selling things for profit.</dd>
             <dt><i class="soc"></i>Socialism</dt><dd>The government, the workers or the members own a business.</dd>
-            <dt><i></i>Government pays or provides</dt><dd>Taxes fund it, but nobody new owns anything.</dd>
+            <dt><i class="wel"></i>Government pays or provides</dt><dd>Taxes fund it, but nobody new owns anything.</dd>
             <dt><i class="mix"></i>Mixed</dt><dd>Some of each.</dd>
           </dl>
           <p class="note" style="margin:16px 0 0">Want the two questions behind these? Try <a href={url('/learn/#label')}>Label it yourself</a>.</p>
@@ -50,31 +50,35 @@ const shareUrl = new URL(url('/play/'), Astro.site).href;
     const total = S.round.length, ok = S.picks.filter((p) => p.ok).length;
     const prog = `<div class="prog" aria-hidden="true">${S.round.map((_, i) => { const p = S.picks[i]; return `<i class="${p ? (p.ok ? 'ok' : 'no') : i === S.i ? 'now' : ''}"></i>`; }).join('')}</div>`;
     if (S.stage === 'done') {
-      el.innerHTML = `<div class="count"><span>Done</span><span>${ok} right</span></div>${prog}<div class="item" tabindex="-1" id="score">You got ${ok} of ${total}.</div><p class="hint">The usual mix-up is between the government paying for something and the government owning it.</p><canvas id="card" width="1200" height="630" role="img" aria-label="Score card: ${ok} of ${total} sorted correctly on ${esc(el.dataset.site)}"></canvas><div class="gacts"><button class="btn" id="copy">Copy result</button><a class="btn ghost" id="dl" download="who-owns-it-score.png" href="#">Download score card</a><button class="btn ghost" id="again">Play again</button></div><p class="note" id="copied" aria-live="polite" style="margin:10px 0 0"></p>`;
+      el.innerHTML = `<div class="count"><span>Done</span><span>${ok} right</span></div>${prog}<div class="item" tabindex="-1" id="score"><mark>You got ${ok} of ${total}.</mark></div><p class="hint">The usual mix-up is between the government paying for something and the government owning it.</p><canvas id="card" width="1200" height="630" role="img" aria-label="Score card: ${ok} of ${total} sorted correctly on ${esc(el.dataset.site)}"></canvas><div class="gacts"><button class="btn" id="copy">Copy result</button><a class="btn ghost" id="dl" download="who-owns-it-score.png" href="#">Download score card</a><button class="btn ghost" id="again">Play again</button></div><p class="note" id="copied" aria-live="polite" style="margin:10px 0 0"></p>`;
       paint(ok, total);
       document.getElementById('score').focus();
       return;
     }
     const it = S.round[S.i], pick = S.picks[S.i];
-    el.innerHTML = `<div class="count"><span>${S.i + 1} of ${total}</span><span>${ok} right</span></div>${prog}<h2 class="item">${esc(it.n)}</h2><p class="hint">${esc(it.h)}</p><div class="bins">${BINS.map((b) => `<button class="${b[0]}${pick && pick.b === b[0] ? ' picked' : ''}${pick && it.a.includes(b[0]) ? ' ans' : ''}" data-b="${b[0]}" ${pick ? 'disabled' : ''}>${b[1]}</button>`).join('')}</div>${pick ? `<div class="fb" aria-live="polite"><div class="v ${pick.ok ? 'ok' : 'no'}">${pick.ok ? 'Right.' : 'Not quite. Best answer: ' + it.a.map(binName).join(' or ')}</div><p>${esc(it.w)} <a href="${it.u}">Read more</a></p><div class="gacts"><button class="btn" id="next">${S.i + 1 < total ? 'Next' : 'See your score'}</button></div></div>` : ''}`;
+    el.innerHTML = `<div class="count"><span>${S.i + 1} of ${total}</span><span>${ok} right</span></div>${prog}<h2 class="item">${esc(it.n)}</h2><p class="hint">${esc(it.h)}</p><div class="bins">${BINS.map((b) => `<button class="${pick && pick.b === b[0] ? 'picked' : ''}${pick && it.a.includes(b[0]) ? ' ans' : ''}" data-b="${b[0]}" ${pick ? 'disabled' : ''}><i class="${b[0]}" aria-hidden="true"></i>${b[1]}</button>`).join('')}</div>${pick ? `<div class="fb" aria-live="polite"><div class="v ${pick.ok ? 'ok' : 'no'}">${pick.ok ? 'Right' : 'Not quite. Best answer: ' + it.a.map(binName).join(' or ')}</div><p>${esc(it.w)} <a href="${it.u}">Read the full answer</a></p><div class="gacts"><button class="btn" id="next">${S.i + 1 < total ? 'Next' : 'See your score'}</button></div></div>` : ''}`;
   }
 
   function paint(ok, total) {
+    // The score card is a picture with no page around it, so it uses Jolt's marked wordmark.
     const c = document.getElementById('card'), x = c.getContext('2d');
     const css = getComputedStyle(document.documentElement);
-    const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
-    const col = dark ? { bg: '#0d1c24', ink: '#e8eef0', sea: '#12323e', pri: '#e7975e', pub: '#5ec6df', acc: '#ff63b3' } : { bg: '#fbfbf2', ink: '#13242e', sea: '#bfe3ee', pri: '#a8551b', pub: '#0f6f86', acc: '#d6127e' };
-    const font = css.getPropertyValue('--font') || 'sans-serif';
-    x.fillStyle = col.sea; x.fillRect(0, 0, 1200, 630);
-    x.fillStyle = col.bg; x.beginPath(); x.roundRect(60, 60, 1080, 510, 28); x.fill();
-    x.fillStyle = col.pri; x.beginPath(); x.arc(140, 150, 34, Math.PI / 2, Math.PI * 1.5); x.fill();
-    x.fillStyle = col.pub; x.beginPath(); x.arc(140, 150, 34, -Math.PI / 2, Math.PI / 2); x.fill();
-    x.fillStyle = col.ink; x.textBaseline = 'middle';
-    x.font = `800 44px ${font}`; x.fillText(el.dataset.site, 195, 153);
-    x.font = `800 150px ${font}`; x.fillText(`${ok} of ${total}`, 105, 330);
-    x.font = `600 40px ${font}`; x.fillText('sorted right: socialism, capitalism or in between', 110, 440);
-    const w = 980 / total;
-    S.picks.forEach((p, i) => { x.fillStyle = p.ok ? col.pub : col.acc; x.beginPath(); x.roundRect(110 + i * w, 495, Math.max(w - 6, 4), 18, 6); x.fill(); });
+    const v = (n) => css.getPropertyValue(n).trim();
+    const col = { page: v('--bg-page'), surface: v('--bg-surface'), line: v('--line'), text: v('--text'), text2: v('--text-2'), mark: v('--mark'), onMark: v('--on-mark'), ok: v('--ok-solid'), bad: v('--bad-solid') };
+    const font = v('--font-sans') || 'sans-serif';
+    x.fillStyle = col.page; x.fillRect(0, 0, 1200, 630);
+    x.fillStyle = col.surface; x.strokeStyle = col.line; x.lineWidth = 2; x.beginPath(); x.roundRect(50, 50, 1100, 530, 12); x.fill(); x.stroke();
+    x.textBaseline = 'middle';
+    x.font = `800 44px ${font}`;
+    const w = x.measureText(el.dataset.site).width;
+    x.fillStyle = col.mark; x.beginPath(); x.roundRect(92, 100, w + 28, 60, 4); x.fill();
+    x.fillStyle = col.onMark; x.fillText(el.dataset.site, 106, 132);
+    x.fillStyle = col.text;
+    x.font = `800 150px ${font}`; x.fillText(`${ok} of ${total}`, 95, 315);
+    x.fillStyle = col.text2;
+    x.font = `600 38px ${font}`; x.fillText('sorted right: socialism, capitalism or in between', 100, 425);
+    const bw = 1000 / total;
+    S.picks.forEach((p, i) => { x.fillStyle = p.ok ? col.ok : col.bad; x.beginPath(); x.roundRect(100 + i * bw, 490, Math.max(bw - 6, 4), 16, 3); x.fill(); });
     try { document.getElementById('dl').href = c.toDataURL('image/png'); } catch (e) { document.getElementById('dl').hidden = true; }
   }
 

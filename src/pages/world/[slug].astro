@@ -12,12 +12,12 @@ export function getStaticPaths() {
 const { c, prev, next } = Astro.props;
 ---
 <Base title={c.question} description={`${c.answer} Where ${c.name} sits on the ownership scale, what its leaders call it and what each side argues.`}>
-  <section class="band sea">
+  <section class="band">
     <div class="wrap">
       <p class="crumb"><a href={url('/world/')}>← All countries</a></p>
+      <h1>{c.question}</h1>
+      <p class="answer"><mark>{c.answer}</mark></p>
       <span class={`chip ${dot(c.cat)}`}>{c.label}</span>{c.contested && <span class="flag">Experts disagree</span>}
-      <h1 style="margin-top:10px">{c.question}</h1>
-      <p class="answer">{c.answer}</p>
     </div>
   </section>
   <section class="band">
@@ -25,7 +25,7 @@ const { c, prev, next } = Astro.props;
       <div>
         <h2>Where it sits, and why</h2>
         <MiniScale item={c} />
-        <p style="margin-top:16px" set:html={rich(c.why, c.sources)} />
+        <p set:html={rich(c.why, c.sources)} />
         <h2>What it gets called</h2>
         <p set:html={rich(c.calls, c.sources)} />
         <h2>What each side argues</h2>

@@ -15,7 +15,7 @@ const RES = {
 };
 ---
 <div id="label-tool" data-res={JSON.stringify(RES)}>
-  <div class="pills presets"><span>Examples:</span>
+  <div class="pills presets"><span>Try one:</span>
     {PRESETS.map((p, i) => <button class="pill" type="button" data-own={p[1]} data-pay={p[2]} aria-pressed={i === 1 ? 'true' : 'false'}>{p[0]}</button>)}
   </div>
   <div class="tool">
@@ -28,7 +28,7 @@ const RES = {
       </div></fieldset>
     </div>
     <div class="result soc" id="label-result" aria-live="polite">
-      <p class="kick">That makes it</p><h3>{RES['gov-sells'][1]}</h3><p>{RES['gov-sells'][2]}</p><p class="ex">{RES['gov-sells'][3]}</p>
+      <p class="kick">That makes it</p><h3><i class="soc" aria-hidden="true"></i><span class="rt">{RES['gov-sells'][1]}</span></h3><p>{RES['gov-sells'][2]}</p><p class="ex">{RES['gov-sells'][3]}</p>
     </div>
   </div>
 </div>
@@ -43,7 +43,8 @@ const RES = {
       root.querySelectorAll('.presets button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.own === S.own && b.dataset.pay === S.pay && b === S.pre)));
       const r = RES[S.own + '-' + S.pay];
       out.className = 'result ' + r[0];
-      out.querySelector('h3').textContent = r[1];
+      out.querySelector('h3 i').className = r[0];
+      out.querySelector('.rt').textContent = r[1];
       out.querySelector('p:not(.kick):not(.ex)').textContent = r[2];
       out.querySelector('.ex').textContent = r[3];
     };

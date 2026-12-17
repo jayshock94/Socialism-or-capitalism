@@ -300,7 +300,7 @@
     "answer": "Not exactly. Fans own the team through a nonprofit, which makes it closer to a co-op.",
     "why": "The Packers belong to a publicly held nonprofit corporation with 538,967 stockholders as of 2022. The shares pay no dividends, can't be traded, and nobody can hold more than about 4%. NFL rules actually ban this kind of ownership. The Packers were grandfathered in. [1] The government isn't involved, and the team competes in a very commercial league, so calling it socialism is a stretch.",
     "says": [],
-    "game": { "name": "Green Bay Packers", "hint": "Owned by hundreds of thousands of fans. No dividends.", "answers": ["soc", "mix"], "why": "Fans own it and nobody profits, which is how a co-op works. It plays in a very commercial league, so we'll take mixed too." },
+    "game": { "name": "Green Bay Packers", "hint": "Owned by hundreds of thousands of fans. No dividends.", "answers": ["soc", "mix"], "why": "Fans own it and nobody profits, which is how a co-op works. It plays in a very commercial league, so I'll take mixed too." },
     "sources": [{ "label": "Wikipedia: Green Bay Packers, Inc.", "url": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc." }]
   },
   {
@@ -346,7 +346,7 @@
     "answer": "By the textbook, sort of. Members own them, but they compete in ordinary markets.",
     "why": "The people who use a co-op own it. Electric co-ops alone serve 42 million people in 48 states, through about 830 local distribution co-ops, all not-for-profit and owned by their customers. [1] Philosophers who study socialism count worker and member co-ops as one form of it, because there's no separate class of owners. [2] No government is involved, though, and a co-op still has to win customers like any other business.",
     "says": [],
-    "game": { "name": "A worker-owned co-op", "hint": "The employees own the business.", "answers": ["soc", "mix"], "why": "Socialists count worker ownership as social ownership. It still has to sell in a regular market, so we'll take mixed." },
+    "game": { "name": "A worker-owned co-op", "hint": "The employees own the business.", "answers": ["soc", "mix"], "why": "Socialists count worker ownership as social ownership. It still has to sell in a regular market, so I'll take mixed." },
     "sources": [
       { "label": "NRECA: electric co-op fact sheet", "url": "https://www.electric.coop/electric-cooperative-fact-sheet" },
       { "label": "Stanford Encyclopedia of Philosophy: Socialism", "url": "https://plato.stanford.edu/entries/socialism/" }
@@ -367,7 +367,7 @@
       { "who": "The case for calling it socialism", "text": "A government fund paying everyone a share of commonly owned wealth is about as socialist as American policy gets." },
       { "who": "The case against", "text": "The state hands cash to individuals to spend however they like. That's closer to a tax rebate." }
     ],
-    "game": { "name": "Alaska Permanent Fund", "hint": "A state-owned fund pays residents a yearly oil dividend.", "answers": ["soc", "wel", "mix"], "why": "The publicly owned fund is the socialist part, and the yearly check looks like a benefit. We'll take any of three answers." },
+    "game": { "name": "Alaska Permanent Fund", "hint": "A state-owned fund pays residents a yearly oil dividend.", "answers": ["soc", "wel", "mix"], "why": "The publicly owned fund is the socialist part, and the yearly check looks like a benefit. I'll take any of three answers." },
     "sources": [{ "label": "Wikipedia: Alaska Permanent Fund", "url": "https://en.wikipedia.org/wiki/Alaska_Permanent_Fund" }]
   },
   {
@@ -511,7 +511,7 @@
     "answer": "By the dictionary, mostly yes. Local governments own the business and sell the water.",
     "why": "About 87% of Americans get their water from a publicly owned utility, and around 11% from a private one. [1] These utilities sell a product and send a bill, so they're businesses, and in most towns the owner is the public. Hardly anyone calls it socialism, though.",
     "says": [],
-    "game": { "name": "Your city water utility", "hint": "The city owns it and bills you for water.", "answers": ["soc", "wel"], "why": "A government-owned business selling to customers fits the textbook definition. Most people think of it as a public service, and we'll count that." },
+    "game": { "name": "Your city water utility", "hint": "The city owns it and bills you for water.", "answers": ["soc", "wel"], "why": "A government-owned business selling to customers fits the textbook definition. Most people think of it as a public service, and I'll count that." },
     "sources": [{ "label": "Wikipedia: Water supply and sanitation in the United States", "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_the_United_States" }]
   },
   {
