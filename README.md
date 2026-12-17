@@ -59,25 +59,11 @@ House rules for copy: plain words, no long dashes, every fact gets a source you 
 
 When you change facts, update the date in `src/data/site.json`.
 
-## Put it online
+## Where it lives
 
-**Before you launch:** open `astro.config.mjs` and change `https://whoownsit.example` to your real web address. Share previews, the sitemap and the game's "Copy result" link all use it.
+The site is hosted on Vercel at https://jaysbord.com. Vercel watches this repo, so every push to `main` rebuilds and updates the live site within a minute or two.
 
-### Vercel (easiest)
-
-1. Go to vercel.com and sign in with GitHub.
-2. Choose "Add New Project" and pick this repo.
-3. Click Deploy. Vercel recognizes Astro, so there's nothing to set up.
-
-Every push to `main` updates the site.
-
-### GitHub Pages (also free)
-
-1. In the repo on GitHub, go to Settings, then Pages.
-2. Under Source, choose "GitHub Actions".
-3. Push to `main`. The workflow in `.github/workflows/deploy.yml` builds and publishes it.
-
-If you use a custom domain with GitHub Pages, set `site` in `astro.config.mjs` and delete the two `SITE_URL` and `BASE_PATH` lines in the workflow file.
+The web address is set in `astro.config.mjs`. If you ever move the site to another domain, change it there too, because share previews, the sitemap and the game's "Copy result" link all use it.
 
 ## Corrections
 
